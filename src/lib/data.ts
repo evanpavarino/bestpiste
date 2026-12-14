@@ -3,7 +3,7 @@ import scoresJson from '../data/scores.json';
 import { SCORING } from '../config/scoring.ts';
 import type { DayScore, Resort, ResortScores, ScoresFile } from './types.ts';
 
-export const resorts = resortsJson as Resort[];
+export const resorts = (resortsJson as Resort[]).filter((r) => r.active);
 const scores = scoresJson as ScoresFile;
 export const updatedAt = scores.updatedAt;
 export const dates = scores.resorts[0]!.days.map((d) => d.date);

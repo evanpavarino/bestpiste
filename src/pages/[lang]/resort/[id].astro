@@ -1,6 +1,7 @@
 ---
 import Layout from '../../../layouts/Layout.astro';
 import Rating from '../../../components/Rating.astro';
+import Weather from '../../../components/Weather.astro';
 import { LANGS, useLang, type Key, type Lang } from '../../../i18n';
 import { level, resorts, scoresFor } from '../../../lib/data.ts';
 import type { Resort } from '../../../lib/types.ts';
@@ -12,12 +13,12 @@ const lang = Astro.params.lang as Lang;
 const { t, num, pair, reason, weekday, dayMonth, dateTime, hour } = useLang(lang);
 const s = scoresFor(resort.id);
 const depth = s.days[0]!.snowDepthCm;
-const columns = [t('resort.day'), t('resort.rating'), t('stat.snow'), t('stat.sun'), t('stat.wind'), t('stat.temp'), t('stat.crowd')];
+const columns = [t('resort.day'), t('resort.rating'), t('stat.weather'), t('stat.snow'), t('stat.wind'), t('stat.temp'), t('stat.crowd')];
 const host = (url: string) => new URL(url).host.replace(/^www\./, '');
 ---
 
 <Layout lang={lang} title={resort.name} description={`${resort.name}: ${t('home.intro')}`} path={`resort/${resort.id}/`}>
-  <p class="eyebrow">{[resort.area, t('region'), t(`type.${resort.type}`)].filter(Boolean).join(' · ')}</p>
+  <p class="eyebrow">{[resort.area, t(`region.${resort.region}`), t(`type.${resort.type}`)].filter(Boolean).join(' · ')}</p>
   <h1>{resort.name}</h1>
   {s.days.some((d) => d.state === 'unknown') && <p class="notice">{t('resort.unknownHelp')}</p>}
 
@@ -37,10 +38,11 @@ const host = (url: string) => new URL(url).host.replace(/^www\./, '');
             <Rating stars={d.stars} lang={lang} />
             {d.reasons.length > 0 && <span class="why">{d.reasons.map((r) => <span>{reason(r)}</span>)}</span>}
           </td>
+          <td role="cell" data-label={columns[2]}><Weather kind={d.weather} lang={lang} /></td>
           {[
-            `${num(Math.round(d.fresh72Cm))} cm`, `${num(d.sunHours)} h`, `${num(d.gustKmh)} km/h`,
+            `${num(Math.round(d.fresh72Cm))} cm`, `${num(d.gustKmh)} km/h`,
             `${num(Math.round(d.tempC))} °C`, t(`crowd.${d.crowd}` as Key),
-          ].map((text, i) => <td role="cell" data-label={columns[i + 2]}>{text}</td>)}
+          ].map((text, i) => <td role="cell" data-label={columns[i + 3]}>{text}</td>)}
         </tr>
       ))}
     </tbody>
@@ -60,10 +62,11 @@ const host = (url: string) => new URL(url).host.replace(/^www\./, '');
       <ol class="hours">
         {d.hours.map((h) => {
           const b = d.best && !d.best.allDay ? d.best : null;
-          const detail = t('resort.hourDetail', { hour: hour(h.hour), n: h.stars, sun: h.sunMin, gust: h.gustKmh, temp: h.tempC });
+          const detail = t('resort.hourDetail', { hour: hour(h.hour), n: h.stars, weather: t(`weather.${h.weather}`).toLocaleLowerCase(lang), gust: h.gustKmh, temp: h.tempC });
           return (
             <li class:list={{ in: b && h.hour >= b.from && h.hour < b.to, first: b && h.hour === b.from, last: b && h.hour === b.to - 1 }} title={detail} tabindex="0">
               <span class="visually-hidden">{detail}</span>
+              <Weather kind={h.weather} lang={lang} size={26} decorative />
               <span class="block" data-level={level(h.stars)} aria-hidden="true">{num(h.stars)}</span>
               <span class="hour-label" aria-hidden="true">{String(h.hour).padStart(2, '0')}</span>
               <span class="tip" aria-hidden="true">{detail}</span>

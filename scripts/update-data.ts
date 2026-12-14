@@ -1,7 +1,7 @@
 // Fetches weather, lifts and avalanche danger, scores every resort,
 // and writes src/data/scores.json. Run with: npm run update-data
 import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
-import { dayHours, dayWeather, type Hourly } from '../src/lib/forecast.ts';
+import { dayHours, dayKind, dayWeather, type Hourly } from '../src/lib/forecast.ts';
 import { bestWindow, estimateCrowd, isHoliday, rate, rateHours, type Holidays } from '../src/lib/score.ts';
 import type { Avalanche, DayScore, HourlyDay, Lifts, OpenState, Resort, ResortScores, ScoresFile } from '../src/lib/types.ts';
 
@@ -28,7 +28,7 @@ async function fetchWeather(resorts: Resort[]) {
     latitude: points.map((p) => p.lat).join(','),
     longitude: points.map((p) => p.lon).join(','),
     elevation: points.map((p) => p.elevation).join(','),
-    hourly: 'temperature_2m,wind_gusts_10m,wind_speed_10m,sunshine_duration,rain,snowfall',
+    hourly: 'temperature_2m,wind_gusts_10m,wind_speed_10m,sunshine_duration,cloud_cover,rain,snowfall',
     models: 'meteoswiss_icon_seamless',
     timezone: 'Europe/Zurich',
     past_days: '3',
@@ -112,7 +112,7 @@ async function fetchAvalanche(): Promise<Map<string, Avalanche>> {
 }
 
 // ---- Put it together ----
-const resorts = await readJson<Resort[]>('src/data/resorts.json');
+const resorts = (await readJson<Resort[]>('src/data/resorts.json')).filter((r) => r.active);
 const holidays = await readJson<Holidays>('src/data/holidays.json');
 const today = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Zurich' }).format(new Date());
 const dates = Array.from({ length: 5 }, (_, i) => {
@@ -134,13 +134,13 @@ for (const r of resorts) {
     w.snowDepthCm = l.depthCm;
     const crowd = estimateCrowd({ date, type: r.type, weather: w, holidays });
     const state = openState(date, today, l);
-    if (state === 'closed') return { date, state, ...w, crowd, score: null, stars: null, reasons: [] };
+    if (state === 'closed') return { date, state, weather: dayKind(mid, date, w), ...w, crowd, score: null, stars: null, reasons: [] };
     if (i < 2) {
       const input = dayHours(mid, top, date);
       const hours = rateHours(input, w, crowd);
       hourly.push({ date, hours, best: bestWindow(hours, input) });
     }
-    return { date, state, ...w, crowd, ...rate(w, crowd, isHoliday({ date, type: r.type, holidays })) };
+    return { date, state, weather: dayKind(mid, date, w), ...w, crowd, ...rate(w, crowd, isHoliday({ date, type: r.type, holidays })) };
   });
   results.push({ id: r.id, days, hourly, lifts: l.lifts, avalanche: avalanche.get(r.avalancheRegion) ?? null });
 }

@@ -1,6 +1,6 @@
 import { SCORING as C } from '../config/scoring.ts';
 import type {
-  BestWindow, DayWeather, HourScore, Part, Reason, ResortType, WindowNote,
+  BestWindow, DayWeather, HourScore, Part, Reason, ResortType, WeatherKind, WindowNote,
 } from './types.ts';
 
 export interface HolidayRange { from: string; to: string }
@@ -63,8 +63,8 @@ function partReason(part: Part, w: DayWeather, crowd: number, holiday: boolean):
     case 'snow':
       return w.fresh72Cm >= 5 ? { key: 'freshSnow', good: true, value: r(w.fresh72Cm) } : { key: 'littleSnow', good: false };
     case 'sun':
-      return w.sunHours >= 4 ? { key: 'sunny', good: true, value: r(w.sunHours) }
-        : w.sunHours >= 1.5 ? { key: 'mixedSun', good: true, value: r(w.sunHours) }
+      return w.sunHours >= 4 ? { key: 'sunny', good: true }
+        : w.sunHours >= 1.5 ? { key: 'mixedSun', good: true }
         : { key: 'cloudy', good: false };
     case 'wind':
       return w.gustKmh >= 50 ? { key: 'windy', good: false, value: r(w.gustKmh) }
@@ -118,7 +118,7 @@ export function rate(w: DayWeather, crowd: number, holiday = false): Rating {
   return { score: Math.round(score), stars, reasons: reasons.slice(0, 2) };
 }
 
-export interface HourInput { hour: number; sunMin: number; gustKmh: number; tempC: number; rainMm: number }
+export interface HourInput { hour: number; sunMin: number; gustKmh: number; tempC: number; rainMm: number; weather: WeatherKind }
 
 export function rateHours(hours: HourInput[], day: DayWeather, crowd: number): HourScore[] {
   return hours.map((h) => {
@@ -129,7 +129,7 @@ export function rateHours(hours: HourInput[], day: DayWeather, crowd: number): H
       tempC: h.tempC,
       rainMm: h.rainMm >= 0.1 ? C.caps.rain.fromMm : 0,
     }, crowd);
-    return { hour: h.hour, stars: r.stars, score: r.score, gustKmh: Math.round(h.gustKmh), sunMin: Math.round(h.sunMin), tempC: Math.round(h.tempC) };
+    return { hour: h.hour, stars: r.stars, score: r.score, gustKmh: Math.round(h.gustKmh), weather: h.weather, tempC: Math.round(h.tempC) };
   });
 }
 

@@ -3,6 +3,7 @@
   --paper: #f4f7f9; --panel: #ffffff; --ink: #10222e; --muted: #4a5e6b; --line: #d3dde3;
   --link: #0f5a94; --pick: #10303f; --pick-ink: #ffffff; --head: #10303f; --head-ink: #ffffff; --notice: #fdf1d8; --notice-ink: #4d3500;
   /* Rating colours: rust = poor, grey = so-so, blue = good. Safe for colour-blind readers. */
+  --sun: #e09600; --cloud: #8497a3; --drop: #1f78b8;
   --l1: #a63d1f; --l1-ink: #fff; --l2: #e8b39e; --l2-ink: #3d1406; --l3: #cbd4d9; --l3-ink: #16262f;
   --l4: #7db6de; --l4-ink: #06263d; --l5: #15609c; --l5-ink: #fff;
 }
@@ -10,6 +11,7 @@
   :root {
     --paper: #0d171d; --panel: #15232b; --ink: #e8eff3; --muted: #a5b6c0; --line: #2c3e49;
     --link: #8cc6f0; --pick: #b9ddf6; --pick-ink: #08202e; --head: #0a2230; --notice: #3b2d0d; --notice-ink: #f6e3b4;
+    --sun: #f5b82e; --cloud: #93a6b1; --drop: #6db9ee;
     --l1: #d0603f; --l1-ink: #1d0500; --l2: #8c4a35; --l2-ink: #fff; --l3: #55656f; --l3-ink: #fff;
     --l4: #2e74a8; --l4-ink: #fff; --l5: #86c5f3; --l5-ink: #05243a;
   }
@@ -61,6 +63,13 @@ main { padding-block: 1.75rem 3rem !important; }
 [data-level="3"] { background: var(--l3); color: var(--l3-ink); }
 [data-level="4"] { background: var(--l4); color: var(--l4-ink); }
 [data-level="5"] { background: var(--l5); color: var(--l5-ink); }
+
+.weather { display: block; overflow: visible; }
+.w-sun { fill: var(--sun); stroke: var(--sun); stroke-width: 2.2; stroke-linecap: round; }
+.w-cloud { fill: var(--cloud); stroke: var(--paper); stroke-width: 1; }
+.w-snow { fill: var(--drop); }
+.w-rain { fill: none; stroke: var(--drop); stroke-width: 2.2; stroke-linecap: round; }
+.hours .weather { margin: 0 auto 3px; }
 
 .days { display: flex; gap: 0.5rem; margin: 1.25rem -1rem 0; padding: 0.25rem 1rem; overflow-x: auto; }
 .days button { flex: 0 0 auto; min-width: 6.25rem; padding: 0.5rem 0.75rem; text-align: left; font: inherit; color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 6px; cursor: pointer; }
@@ -160,7 +169,7 @@ tbody th { white-space: nowrap; } tbody th span { font-weight: 400; }
   .best > li { grid-template-rows: auto auto 1fr; }
   .best .stats { align-self: end; }
   .ranked > li { grid-template-columns: auto minmax(0, 1fr) minmax(0, 1.55fr); align-items: start; }
-  .ranked .stats { grid-column: auto; grid-template-columns: 1fr 0.6fr 1fr 1.2fr; }
+  .ranked .stats { grid-column: auto; grid-template-columns: 0.7fr 1fr 1fr 1.2fr; }
   .columns { grid-template-columns: 1fr 1fr; }
   .compare-table { display: block; overflow-x: auto; }
   .compare-cards { display: none; }

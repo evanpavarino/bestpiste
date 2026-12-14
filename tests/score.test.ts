@@ -58,14 +58,14 @@ test('crowds follow the calendar', () => {
 });
 test('best window stops when the wind picks up', () => {
   const input: HourInput[] = [8, 9, 10, 11, 12, 13, 14, 15, 16].map((hour) => ({
-    hour, sunMin: hour < 10 ? 5 : 60, gustKmh: hour >= 14 ? 70 : 20, tempC: -4, rainMm: 0,
+    hour, sunMin: hour < 10 ? 5 : 60, gustKmh: hour >= 14 ? 70 : 20, tempC: -4, rainMm: 0, weather: 'sunny',
   }));
   const best = bestWindow(rateHours(input, perfect, 1), input);
   assert.deepEqual(best, { from: 10, to: 14, allDay: false, note: 'windAfter', noteHour: 14 });
 });
 test('best window prefers two good hours over one good hour beside a poor one', () => {
   const sun = [30, 60, 0, 25, 25, 58, 58, 0, 0];
-  const input: HourInput[] = sun.map((sunMin, i) => ({ hour: 8 + i, sunMin, gustKmh: 30, tempC: -3, rainMm: 0 }));
+  const input: HourInput[] = sun.map((sunMin, i) => ({ hour: 8 + i, sunMin, gustKmh: 30, tempC: -3, rainMm: 0, weather: 'sunny' }));
   const best = bestWindow(rateHours(input, perfect, 1), input)!;
   assert.deepEqual([best.from, best.to, best.note], [13, 15, null]);
 });

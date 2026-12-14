@@ -1,6 +1,7 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import Rating from '../../components/Rating.astro';
+import Weather from '../../components/Weather.astro';
 import Stats from '../../components/Stats.astro';
 import { href, langPaths, useLang, type Key, type Lang } from '../../i18n';
 import { dates, resorts, scoresFor } from '../../lib/data.ts';
@@ -58,11 +59,10 @@ const { t, num, pair, weekday, dayMonth } = useLang(lang);
           <ul>
             {scoresFor(r.id).days.map((d) => (
               <li>
-                <div class="card-day"><strong>{weekday(d.date, 'short')} {dayMonth(d.date)}</strong><Rating stars={d.stars} lang={lang} /></div>
+                <div class="card-day"><strong>{weekday(d.date, 'short')} {dayMonth(d.date)}</strong><Weather kind={d.weather} lang={lang} size={40} /><Rating stars={d.stars} lang={lang} /></div>
                 {d.state === 'unknown' && <p class="flag">{t('unknown')}</p>}
                 <p>
                   {pair(t('stat.snow'), `${num(Math.round(d.fresh72Cm))} cm`)}<br />
-                  {pair(t('stat.sun'), `${num(d.sunHours)} h`)}<br />
                   {pair(t('stat.wind'), `${num(d.gustKmh)} km/h`)}<br />
                   {pair(t('stat.crowd'), t(`crowd.${d.crowd}` as Key))}
                 </p>

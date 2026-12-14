@@ -2,6 +2,9 @@ export type ResortType = 'big' | 'mid' | 'local';
 export interface Point { lat: number; lon: number; elevation: number }
 export interface Resort {
   id: string;
+  /** false = kept in the list but not shown on the site. */
+  active: boolean;
+  region: 'valais' | 'vaud';
   name: string;
   area: string | null;
   villages: string[];
@@ -27,6 +30,9 @@ export interface Reason { key: ReasonKey; good: boolean; value?: number }
 /** open: confirmed today. expected: should be open. unknown: not confirmed. */
 export type OpenState = 'open' | 'expected' | 'unknown' | 'closed';
 
+/** Which weather picture to show. */
+export type WeatherKind = 'sunny' | 'partly' | 'cloudy' | 'snow' | 'rain';
+
 export interface DayWeather {
   fresh72Cm: number;
   sunHours: number;
@@ -39,12 +45,13 @@ export interface DayWeather {
 export interface DayScore extends DayWeather {
   date: string;
   state: OpenState;
+  weather: WeatherKind;
   score: number | null;
   stars: number | null;
   crowd: number;
   reasons: Reason[];
 }
-export interface HourScore { hour: number; stars: number; score: number; gustKmh: number; sunMin: number; tempC: number }
+export interface HourScore { hour: number; stars: number; score: number; gustKmh: number; weather: WeatherKind; tempC: number }
 export type WindowNote = 'windAfter' | 'rainAfter' | 'cloudAfter';
 export interface BestWindow { from: number; to: number; allDay: boolean; note: WindowNote | null; noteHour: number | null }
 export interface HourlyDay { date: string; hours: HourScore[]; best: BestWindow | null }

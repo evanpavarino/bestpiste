@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { dayHours, dayWeather, gust, type Hourly } from '../src/lib/forecast.ts';
+import { dayHours, dayKind, dayWeather, gust, type Hourly } from '../src/lib/forecast.ts';
 
 function make(fill: Partial<Record<Exclude<keyof Hourly, 'time'>, number>> = {}): Hourly {
   const time: string[] = [];
@@ -9,7 +9,7 @@ function make(fill: Partial<Record<Exclude<keyof Hourly, 'time'>, number>> = {})
   return {
     time,
     temperature_2m: col(fill.temperature_2m), wind_gusts_10m: col(fill.wind_gusts_10m), wind_speed_10m: col(fill.wind_speed_10m),
-    sunshine_duration: col(fill.sunshine_duration), rain: col(fill.rain), snowfall: col(fill.snowfall),
+    sunshine_duration: col(fill.sunshine_duration), cloud_cover: col(fill.cloud_cover), rain: col(fill.rain), snowfall: col(fill.snowfall),
   };
 }
 
@@ -33,4 +33,19 @@ test('hourly slots run from 08:00 to 17:00', () => {
 });
 test('a day outside the forecast is an error, not a silent zero', () => {
   assert.throws(() => dayWeather(make(), make(), '2026-12-25'));
+});
+test('weather pictures match the day', () => {
+  const kind = (fill: Parameters<typeof make>[0]) => {
+    const mid = make(fill);
+    return dayKind(mid, '2026-12-15', dayWeather(mid, make(), '2026-12-15'));
+  };
+  assert.equal(kind({ sunshine_duration: 3600 }), 'sunny');
+  assert.equal(kind({ sunshine_duration: 1200 }), 'partly');
+  assert.equal(kind({}), 'cloudy');
+  assert.equal(kind({ snowfall: 0.5 }), 'snow');
+  assert.equal(kind({ rain: 0.5, snowfall: 0.5 }), 'rain');
+});
+test('a clear hour before the sun reaches the slope is not shown as cloudy', () => {
+  assert.equal(dayHours(make({ cloud_cover: 5 }), make(), '2026-12-15')[0]!.weather, 'sunny');
+  assert.equal(dayHours(make({ cloud_cover: 95 }), make(), '2026-12-15')[0]!.weather, 'cloudy');
 });

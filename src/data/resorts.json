@@ -1,7 +1,9 @@
 [
   {
     "id": "zermatt",
+    "active": true,
     "name": "Zermatt",
+    "region": "valais",
     "area": null,
     "villages": [
       "Zermatt"
@@ -36,7 +38,9 @@
   },
   {
     "id": "saas-fee",
+    "active": true,
     "name": "Saas-Fee",
+    "region": "valais",
     "area": null,
     "villages": [
       "Saas-Fee"
@@ -71,7 +75,9 @@
   },
   {
     "id": "saas-grund",
+    "active": false,
     "name": "Saas-Grund",
+    "region": "valais",
     "area": null,
     "villages": [
       "Saas-Grund"
@@ -106,7 +112,9 @@
   },
   {
     "id": "verbier",
+    "active": true,
     "name": "Verbier",
+    "region": "valais",
     "area": "4 Vallées",
     "villages": [
       "Verbier",
@@ -142,7 +150,9 @@
   },
   {
     "id": "nendaz-veysonnaz-thyon",
+    "active": true,
     "name": "Nendaz / Veysonnaz / Thyon",
+    "region": "valais",
     "area": "4 Vallées",
     "villages": [
       "Haute-Nendaz",
@@ -183,7 +193,9 @@
   },
   {
     "id": "crans-montana",
+    "active": true,
     "name": "Crans-Montana",
+    "region": "valais",
     "area": null,
     "villages": [
       "Crans",
@@ -219,7 +231,9 @@
   },
   {
     "id": "aletsch-arena",
+    "active": true,
     "name": "Aletsch Arena",
+    "region": "valais",
     "area": null,
     "villages": [
       "Riederalp",
@@ -256,7 +270,9 @@
   },
   {
     "id": "grimentz-zinal",
+    "active": true,
     "name": "Grimentz-Zinal",
+    "region": "valais",
     "area": null,
     "villages": [
       "Grimentz",
@@ -292,7 +308,9 @@
   },
   {
     "id": "saint-luc-chandolin",
+    "active": true,
     "name": "Saint-Luc / Chandolin",
+    "region": "valais",
     "area": null,
     "villages": [
       "Saint-Luc",
@@ -328,7 +346,9 @@
   },
   {
     "id": "anzere",
+    "active": false,
     "name": "Anzère",
+    "region": "valais",
     "area": null,
     "villages": [
       "Anzère"
@@ -363,7 +383,9 @@
   },
   {
     "id": "leukerbad",
+    "active": true,
     "name": "Leukerbad",
+    "region": "valais",
     "area": null,
     "villages": [
       "Leukerbad"
@@ -398,7 +420,9 @@
   },
   {
     "id": "belalp",
+    "active": false,
     "name": "Belalp",
+    "region": "valais",
     "area": null,
     "villages": [
       "Blatten bei Naters"
@@ -433,7 +457,9 @@
   },
   {
     "id": "lauchernalp",
+    "active": false,
     "name": "Lauchernalp",
+    "region": "valais",
     "area": "Lötschental",
     "villages": [
       "Wiler"
@@ -468,7 +494,9 @@
   },
   {
     "id": "graechen",
+    "active": false,
     "name": "Grächen",
+    "region": "valais",
     "area": null,
     "villages": [
       "Grächen"
@@ -503,7 +531,9 @@
   },
   {
     "id": "champery",
+    "active": true,
     "name": "Champéry",
+    "region": "valais",
     "area": "Portes du Soleil",
     "villages": [
       "Champéry"
@@ -538,7 +568,9 @@
   },
   {
     "id": "morgins",
+    "active": false,
     "name": "Morgins",
+    "region": "valais",
     "area": "Portes du Soleil",
     "villages": [
       "Morgins"
@@ -573,7 +605,9 @@
   },
   {
     "id": "ovronnaz",
+    "active": false,
     "name": "Ovronnaz",
+    "region": "valais",
     "area": null,
     "villages": [
       "Ovronnaz"
@@ -608,7 +642,9 @@
   },
   {
     "id": "bellwald",
+    "active": false,
     "name": "Bellwald",
+    "region": "valais",
     "area": null,
     "villages": [
       "Bellwald"
@@ -643,7 +679,9 @@
   },
   {
     "id": "les-marecottes",
+    "active": false,
     "name": "Les Marécottes",
+    "region": "valais",
     "area": null,
     "villages": [
       "Les Marécottes"
@@ -678,7 +716,9 @@
   },
   {
     "id": "torgon",
+    "active": false,
     "name": "Torgon",
+    "region": "valais",
     "area": "Portes du Soleil",
     "villages": [
       "Torgon"
@@ -708,5 +748,80 @@
     ],
     "liftRadarIds": [],
     "avalancheRegion": "CH-1311"
+  },
+  {
+    "id": "villars",
+    "active": true,
+    "name": "Villars-sur-Ollon",
+    "region": "vaud",
+    "area": null,
+    "villages": [
+      "Villars-sur-Ollon",
+      "Gryon"
+    ],
+    "type": "big",
+    "base": {
+      "lat": 46.30364,
+      "lon": 7.05496,
+      "elevation": 1268
+    },
+    "mid": {
+      "lat": 46.32699,
+      "lon": 7.07846,
+      "elevation": 1683
+    },
+    "top": {
+      "name": "Grand Chamossaire",
+      "lat": 46.32658,
+      "lon": 7.06178,
+      "elevation": 2098
+    },
+    "trainStation": "Villars-sur-Ollon",
+    "trainHub": "Aigle",
+    "website": "https://www.alpesvaudoises.ch/en/Z12/villars/destination-villars",
+    "webcams": [
+      "https://www.alpesvaudoises.ch/en/Z48/villars/webcam-villars"
+    ],
+    "liftRadarIds": [
+      "villars"
+    ],
+    "avalancheRegion": "CH-1114"
+  },
+  {
+    "id": "les-diablerets",
+    "active": true,
+    "name": "Les Diablerets",
+    "region": "vaud",
+    "area": null,
+    "villages": [
+      "Les Diablerets"
+    ],
+    "type": "big",
+    "base": {
+      "lat": 46.34563,
+      "lon": 7.15503,
+      "elevation": 1171
+    },
+    "mid": {
+      "lat": 46.3397,
+      "lon": 7.13159,
+      "elevation": 1559
+    },
+    "top": {
+      "name": "Meilleret",
+      "lat": 46.33329,
+      "lon": 7.12123,
+      "elevation": 1947
+    },
+    "trainStation": "Les Diablerets",
+    "trainHub": "Aigle",
+    "website": "https://www.alpesvaudoises.ch/en/Z76/les-diablerets/diablerets",
+    "webcams": [
+      "https://www.alpesvaudoises.ch/en/Z77/les-diablerets/webcam-diablerets"
+    ],
+    "liftRadarIds": [
+      "les-diablerets"
+    ],
+    "avalancheRegion": "CH-1114"
   }
 ]

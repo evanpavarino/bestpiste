@@ -1,6 +1,6 @@
-# [Site name]
+# BestPiste
 
-Where to ski in Valais each day: a 1 to 5 star score per resort. The full plan is in [SPEC.md](SPEC.md).
+Where to ski in Valais and the Vaud Alps each day: a 1 to 5 star score per resort. The full plan is in [SPEC.md](SPEC.md).
 
 | Command | What it does |
 | --- | --- |
@@ -14,6 +14,6 @@ Where to change things:
 
 - Site name: `src/config/site.ts`
 - Weights and limits: `src/config/scoring.ts`
-- Resorts: `src/data/resorts.json`
+- Resorts: `src/data/resorts.json` (set `active` to `true` or `false` to show or hide one)
 - School holidays (once per season): `src/data/holidays.json`
 - Texts: `src/i18n/`

@@ -1,6 +1,6 @@
 import { SCORING as C } from '../config/scoring.ts';
 import type { HourInput } from './score.ts';
-import type { DayWeather } from './types.ts';
+import type { DayWeather, WeatherKind } from './types.ts';
 
 /** Hourly values from Open-Meteo. Times are local Swiss time. */
 export interface Hourly {
@@ -9,6 +9,7 @@ export interface Hourly {
   wind_gusts_10m: (number | null)[];
   wind_speed_10m: (number | null)[];
   sunshine_duration: (number | null)[];
+  cloud_cover: (number | null)[];
   rain: (number | null)[];
   snowfall: (number | null)[];
 }
@@ -59,16 +60,37 @@ export function dayWeather(mid: Hourly, top: Hourly, date: string): DayWeather {
   };
 }
 
+/** The picture for the whole skiing day. */
+export function dayKind(mid: Hourly, date: string, w: DayWeather): WeatherKind {
+  const start = mid.time.indexOf(key(date, C.day.from));
+  let snowCm = 0;
+  for (let i = start + 1; i <= start + C.day.to - C.day.from; i++) snowCm += at(mid, 'snowfall', i);
+  if (w.rainMm >= 0.5) return 'rain';
+  if (snowCm >= 3 || (snowCm >= 0.5 && w.sunHours < 4)) return 'snow';
+  return w.sunHours >= 4 ? 'sunny' : w.sunHours >= 1.5 ? 'partly' : 'cloudy';
+}
+
+/** The picture for one hour. Cloud cover helps when the sun is still behind the mountains. */
+function hourKind(h: { sunMin: number; cloudPct: number; rainMm: number; snowCm: number }): WeatherKind {
+  if (h.rainMm >= 0.1) return 'rain';
+  if (h.snowCm >= 0.1) return 'snow';
+  if (h.sunMin >= 40 || h.cloudPct < 25) return 'sunny';
+  return h.sunMin >= 12 || h.cloudPct < 70 ? 'partly' : 'cloudy';
+}
+
 export function dayHours(mid: Hourly, top: Hourly, date: string): HourInput[] {
   const hours: HourInput[] = [];
   for (let hour: number = C.hourly.from; hour < C.hourly.to; hour++) {
     const i = mid.time.indexOf(key(date, hour));
+    const sunMin = at(mid, 'sunshine_duration', i + 1) / 60;
+    const rainMm = at(mid, 'rain', i + 1);
     hours.push({
       hour,
-      sunMin: at(mid, 'sunshine_duration', i + 1) / 60,
+      sunMin,
       gustKmh: gust(top, i + 1),
       tempC: at(mid, 'temperature_2m', i),
-      rainMm: at(mid, 'rain', i + 1),
+      rainMm,
+      weather: hourKind({ sunMin, rainMm, cloudPct: at(mid, 'cloud_cover', i), snowCm: at(mid, 'snowfall', i + 1) }),
     });
   }
   return hours;
