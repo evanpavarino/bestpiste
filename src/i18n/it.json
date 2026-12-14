@@ -169,5 +169,10 @@
   "pass.payoff": "Conviene dopo circa {n} giorni di sci qui. Vale anche in altri comprensori.",
   "pass.limited": "Qui sono comprese solo 4 visite a stagione. La versione «Unlimited» costa CHF {chf}.",
   "pass.exchange": "Prima va scambiato con un giornaliero alla cassa.",
-  "pass.check": "Rispetto al prezzo del giornaliero qui sopra. Controlla le condizioni prima di comprare."
+  "pass.check": "Rispetto al prezzo del giornaliero qui sopra. Controlla le condizioni prima di comprare.",
+  "parking.at.walk": "A pochi minuti a piedi dagli impianti",
+  "parking.at.centre": "In centro",
+  "parking.at.centre15": "A 15 minuti a piedi dal centro",
+  "parking.covered": "Coperto",
+  "parking.directions": "Indicazioni"
 }

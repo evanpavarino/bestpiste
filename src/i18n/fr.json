@@ -169,5 +169,10 @@
   "pass.payoff": "Rentable après environ {n} jours de ski ici. Il est aussi valable dans d’autres stations.",
   "pass.limited": "Seulement 4 visites par saison sont comprises ici. La version « Unlimited » coûte CHF {chf}.",
   "pass.exchange": "À échanger d’abord contre une carte journalière à la caisse.",
-  "pass.check": "Par rapport au prix du forfait journée ci-dessus. Vérifiez les conditions avant d’acheter."
+  "pass.check": "Par rapport au prix du forfait journée ci-dessus. Vérifiez les conditions avant d’acheter.",
+  "parking.at.walk": "À quelques minutes à pied des remontées",
+  "parking.at.centre": "Au centre",
+  "parking.at.centre15": "À 15 minutes à pied du centre",
+  "parking.covered": "Couvert",
+  "parking.directions": "Itinéraire"
 }

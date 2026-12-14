@@ -10,8 +10,6 @@ const parking = resort.parking!;
 const ticket = resort.dayTicket!;
 // Only passes that are valid here.
 const passes = PASSES.filter((p) => resort.passes!.includes(p.id));
-// Parking is still being improved: it shows on your own computer (npm run dev), not on the live site.
-const showParking = import.meta.env.DEV;
 /** How many day tickets cost as much as the pass: "13", or "12–16" when the ticket price varies. */
 const payoff = (pass: number) => {
   const [few, many] = [Math.ceil(pass / (ticket.max ?? ticket.min)), Math.ceil(pass / ticket.min)];
@@ -55,26 +53,30 @@ const price = (lot: CarPark) =>
     </ul>
     <p class="detail">{t('pass.check')}</p>
   </section>}
-  {showParking && <section>
-    <h3>{t('parking.title')}</h3>
-    {parking.carFree && <p>{t('parking.carFree')}</p>}
-    <ul class="lots">
-      {parking.lots.map((lot) => (
-        <li>
-          <p><strong>{lot.name}</strong></p>
-          <p>{price(lot)}</p>
-          <p class="detail">
-            {[
-              lot.access && t(`parking.at.${lot.access}`),
-              lot.spaces !== null && t('parking.spaces', { n: lot.spaces }),
-              !lot.overnight && t('parking.noNight'),
-            ].filter(Boolean).join(' · ')}
-          </p>
-          {!lot.official && <p class="detail">{t('parking.unofficial')}</p>}
-          <p class="detail"><a href={lot.url}>{t('parking.details')}<span class="visually-hidden">: {lot.name}</span></a></p>
-        </li>
-      ))}
-    </ul>
-    <p class="detail">{t('parking.checked', { date: fullDate(parking.checked) })}</p>
-  </section>}
 </div>
+<section class="parking">
+  <h3>{t('parking.title')}</h3>
+  {parking.carFree && <p>{t('parking.carFree')}</p>}
+  <ul class="car-parks">
+    {parking.lots.map((lot) => (
+      <li>
+        <p class="car-park-name">{lot.name}</p>
+        <p class="car-park-price">{price(lot)}</p>
+        <p class="detail">
+          {[
+            lot.access && t(`parking.at.${lot.access}`),
+            lot.spaces !== null && t('parking.spaces', { n: num(lot.spaces) }),
+            lot.covered && t('parking.covered'),
+            !lot.overnight && t('parking.noNight'),
+          ].filter(Boolean).join(' · ')}
+        </p>
+        {!lot.official && <p class="detail">{t('parking.unofficial')}</p>}
+        <p class="car-park-links">
+          {lot.geo && <a href={`https://www.google.com/maps/dir/?api=1&destination=${lot.geo.join(',')}`}>{t('parking.directions')}<span class="visually-hidden">: {lot.name}</span></a>}
+          <a href={lot.url}>{t('parking.details')}<span class="visually-hidden">: {lot.name}</span></a>
+        </p>
+      </li>
+    ))}
+  </ul>
+  <p class="detail">{t('parking.checked', { date: fullDate(parking.checked) })}</p>
+</section>

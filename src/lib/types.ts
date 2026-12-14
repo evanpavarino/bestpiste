@@ -54,10 +54,14 @@ export interface CarPark {
   spaces: number | null;
   /** Winter price in CHF for a ski day of about 8 hours. 0 = free, null = not known. */
   chf8h: number | null;
-  access: 'lift' | 'train' | 'shuttle' | 'village' | null;
+  access: 'lift' | 'walk' | 'train' | 'shuttle' | 'village' | 'centre' | 'centre15' | null;
+  /** false = parking at night is forbidden. */
   overnight: boolean;
+  covered: boolean;
   /** false = the details come from a parking directory, not from the resort. */
   official: boolean;
+  /** [latitude, longitude] for the directions link, null = not known. */
+  geo: [number, number] | null;
   url: string;
 }
 

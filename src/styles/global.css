@@ -141,6 +141,13 @@ p.ticket { margin-bottom: 0.75rem; color: var(--muted); }
 .lots { margin: 0.5rem 0 0.75rem; border-top: 1px solid var(--line); }
 .lots li { padding: 0.6rem 0; border-bottom: 1px solid var(--line); }
 .lots p + p { margin-top: 0; }
+.parking { margin-top: 1.5rem; }
+.car-parks { display: grid; gap: 0.75rem; margin: 0.6rem 0 0.75rem; padding: 0; list-style: none; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); }
+.car-parks li { display: flex; flex-direction: column; padding: 0.9rem 1rem; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); }
+.car-parks p { margin: 0; }
+.car-park-name { font-weight: 650; }
+.car-park-price { font-size: 1.125rem; }
+.car-park-links { display: flex; gap: 1.25rem; margin-top: auto; padding-top: 0.5rem; }
 .choices { display: flex; flex-wrap: wrap; gap: 0.5rem; }
 .choices label { position: relative; cursor: pointer; }
 .choices input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }

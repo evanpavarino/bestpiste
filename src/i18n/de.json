@@ -169,5 +169,10 @@
   "pass.payoff": "Lohnt sich nach etwa {n} Skitagen hier. Gilt auch in weiteren Skigebieten.",
   "pass.limited": "Hier sind nur 4 Besuche pro Saison inbegriffen. Die Version «Unlimited» kostet CHF {chf}.",
   "pass.exchange": "Zuerst an der Kasse der Bahn gegen eine Tageskarte eintauschen.",
-  "pass.check": "Verglichen mit dem Preis der Tageskarte oben. Prüfen Sie die Bedingungen vor dem Kauf."
+  "pass.check": "Verglichen mit dem Preis der Tageskarte oben. Prüfen Sie die Bedingungen vor dem Kauf.",
+  "parking.at.walk": "Wenige Gehminuten von der Bahn",
+  "parking.at.centre": "Im Zentrum",
+  "parking.at.centre15": "15 Gehminuten vom Zentrum",
+  "parking.covered": "Gedeckt",
+  "parking.directions": "Route"
 }

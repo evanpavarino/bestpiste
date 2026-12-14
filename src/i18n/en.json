@@ -169,5 +169,10 @@
   "pass.payoff": "Pays for itself after about {n} ski days here. It also covers other resorts.",
   "pass.limited": "Only 4 visits a season count here. The Unlimited version costs CHF {chf}.",
   "pass.exchange": "Swap it for a day ticket at the lift ticket office first.",
-  "pass.check": "Compared with the adult day ticket price above. Check the conditions before you buy."
+  "pass.check": "Compared with the adult day ticket price above. Check the conditions before you buy.",
+  "parking.at.walk": "A short walk from the lift",
+  "parking.at.centre": "In the centre",
+  "parking.at.centre15": "15 minutes’ walk from the centre",
+  "parking.covered": "Covered",
+  "parking.directions": "Directions"
 }

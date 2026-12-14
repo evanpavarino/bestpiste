@@ -50,7 +50,12 @@
           "access": "train",
           "overnight": true,
           "official": true,
-          "url": "https://www.matterhorngotthardbahn.ch/en/stories/parking-matterhorn-terminal-taesch"
+          "url": "https://www.matterhorngotthardbahn.ch/en/stories/parking-matterhorn-terminal-taesch",
+          "geo": [
+            46.06784,
+            7.77554
+          ],
+          "covered": true
         }
       ]
     },
@@ -115,7 +120,12 @@
           "access": "village",
           "overnight": true,
           "official": true,
-          "url": "https://www.saas-fee.ch/en/arrival/car-park-saas-fee"
+          "url": "https://www.saas-fee.ch/en/arrival/car-park-saas-fee",
+          "geo": [
+            46.10978,
+            7.93129
+          ],
+          "covered": true
         }
       ]
     },
@@ -217,7 +227,40 @@
           "access": "lift",
           "overnight": false,
           "official": true,
-          "url": "https://www.verbier.ch/en/practice/shop-stores-and-boutique/curala-parking-le-chable-en-2793482/"
+          "url": "https://www.verbier.ch/en/practice/shop-stores-and-boutique/curala-parking-le-chable-en-2793482/",
+          "geo": [
+            46.07814,
+            7.21515
+          ],
+          "covered": false
+        },
+        {
+          "name": "Périn, Verbier",
+          "spaces": 400,
+          "chf8h": 0,
+          "access": "centre15",
+          "overnight": true,
+          "covered": false,
+          "official": true,
+          "geo": [
+            46.09927,
+            7.21867
+          ],
+          "url": "https://www.verbier.ch/en/practice/shop-stores-and-boutique/perin-parking-verbier-en-2923551/"
+        },
+        {
+          "name": "Marais Verts, Verbier",
+          "spaces": 230,
+          "chf8h": 16,
+          "access": "centre",
+          "overnight": true,
+          "covered": true,
+          "official": true,
+          "geo": [
+            46.09706,
+            7.22917
+          ],
+          "url": "https://www.verbier.ch/en/practice/shop-stores-and-boutique/marais-verts-parking-verbier-en-2923728/"
         }
       ]
     },
@@ -287,7 +330,12 @@
           "access": "lift",
           "overnight": true,
           "official": true,
-          "url": "https://www.nendaz.ch/en/P75924/car-park-in-siviez"
+          "url": "https://www.nendaz.ch/en/P75924/car-park-in-siviez",
+          "geo": [
+            46.13573,
+            7.31638
+          ],
+          "covered": false
         },
         {
           "name": "Piste de l'Ours, Veysonnaz",
@@ -296,7 +344,12 @@
           "access": "lift",
           "overnight": false,
           "official": true,
-          "url": "https://www.veysonnaz.ch/en/P75350/the-ours-car-park"
+          "url": "https://www.veysonnaz.ch/en/P75350/the-ours-car-park",
+          "geo": [
+            46.19725,
+            7.36195
+          ],
+          "covered": false
         },
         {
           "name": "Tracouet, Nendaz",
@@ -305,7 +358,12 @@
           "access": "lift",
           "overnight": false,
           "official": true,
-          "url": "https://www.nendaz.ch/en/P89213/car-park-at-the-gondola-departure-station"
+          "url": "https://www.nendaz.ch/en/P89213/car-park-at-the-gondola-departure-station",
+          "geo": [
+            46.18061,
+            7.29203
+          ],
+          "covered": false
         }
       ]
     },
@@ -370,7 +428,12 @@
           "access": "lift",
           "overnight": false,
           "official": false,
-          "url": "https://www.parking.ch/en/parkings/crans-montana/parking-talstation-crans-cry-d-er"
+          "url": "https://www.parking.ch/en/parkings/crans-montana/parking-talstation-crans-cry-d-er",
+          "geo": [
+            46.30808,
+            7.46609
+          ],
+          "covered": false
         },
         {
           "name": "Violettes, Barzettes",
@@ -379,7 +442,12 @@
           "access": "lift",
           "overnight": true,
           "official": false,
-          "url": "https://www.parking.ch/en/parkings/crans-montana/parking-violettes"
+          "url": "https://www.parking.ch/en/parkings/crans-montana/parking-violettes",
+          "geo": [
+            46.32026,
+            7.49961
+          ],
+          "covered": false
         }
       ]
     },
@@ -445,7 +513,12 @@
           "access": "lift",
           "overnight": true,
           "official": true,
-          "url": "https://www.aletscharena.ch/en/about-the-region/poi/parking-cable-cars-fiesch-eggishorn"
+          "url": "https://www.aletscharena.ch/en/about-the-region/poi/parking-cable-cars-fiesch-eggishorn",
+          "geo": [
+            46.40594,
+            8.13624
+          ],
+          "covered": false
         },
         {
           "name": "Bettmeralp Talstation, Betten",
@@ -454,7 +527,12 @@
           "access": "lift",
           "overnight": true,
           "official": true,
-          "url": "https://www.aletscharena.ch/en/about-the-region/poi/car-park-bettmeralp-valley-station"
+          "url": "https://www.aletscharena.ch/en/about-the-region/poi/car-park-bettmeralp-valley-station",
+          "geo": [
+            46.37127,
+            8.07686
+          ],
+          "covered": false
         },
         {
           "name": "Mörel",
@@ -463,7 +541,12 @@
           "access": "lift",
           "overnight": true,
           "official": true,
-          "url": "https://www.aletscharena.ch/en/about-the-region/poi/car-park-moerel-riederalp-ag"
+          "url": "https://www.aletscharena.ch/en/about-the-region/poi/car-park-moerel-riederalp-ag",
+          "geo": [
+            46.35662,
+            8.04604
+          ],
+          "covered": true
         }
       ]
     },
@@ -523,13 +606,32 @@
       "checked": "2026-12-14",
       "lots": [
         {
-          "name": "Grimentz, Zinal",
+          "name": "Télécabine, Zinal",
           "spaces": null,
           "chf8h": 10,
-          "access": null,
+          "access": "lift",
           "overnight": true,
+          "covered": false,
           "official": true,
-          "url": "https://www.valdanniviers.ch/en/Z15461/parkings-publics"
+          "geo": [
+            46.13807,
+            7.62403
+          ],
+          "url": "https://www.anniviers.org/data/documents/5_Pratique/Parking/250813_Parking_Zinal.pdf"
+        },
+        {
+          "name": "Grimentz Sud, Grimentz",
+          "spaces": null,
+          "chf8h": 10,
+          "access": "walk",
+          "overnight": true,
+          "covered": false,
+          "official": true,
+          "geo": [
+            46.17511,
+            7.57379
+          ],
+          "url": "https://www.anniviers.org/data/documents/5_Pratique/Parking/250813_Parking_Grimentz.pdf"
         }
       ]
     },
@@ -589,13 +691,29 @@
       "checked": "2026-12-14",
       "lots": [
         {
-          "name": "Saint-Luc, Chandolin",
+          "name": "Télésiège du Tsapé, Chandolin",
+          "spaces": null,
+          "chf8h": 10,
+          "access": "lift",
+          "overnight": true,
+          "covered": false,
+          "official": true,
+          "geo": [
+            46.24755,
+            7.60429
+          ],
+          "url": "https://www.anniviers.org/data/documents/5_Pratique/Parking/250813_Parking_Chandolin.pdf"
+        },
+        {
+          "name": "Saint-Luc",
           "spaces": null,
           "chf8h": 10,
           "access": null,
           "overnight": true,
+          "covered": false,
           "official": true,
-          "url": "https://www.valdanniviers.ch/en/Z15461/parkings-publics"
+          "geo": null,
+          "url": "https://www.anniviers.org/data/documents/5_Pratique/Parking/250813_Parking_St-Luc.pdf"
         }
       ]
     },
@@ -697,7 +815,26 @@
           "access": "lift",
           "overnight": true,
           "official": false,
-          "url": "https://www.parking.ch/en/parkings/leukerbad/parking-talstation-torrentbahn-leukerbad"
+          "url": "https://www.parking.ch/en/parkings/leukerbad/parking-talstation-torrentbahn-leukerbad",
+          "geo": [
+            46.37401,
+            7.62858
+          ],
+          "covered": false
+        },
+        {
+          "name": "Parkhaus Rathaus",
+          "spaces": 500,
+          "chf8h": 14,
+          "access": "centre",
+          "overnight": true,
+          "covered": true,
+          "official": false,
+          "geo": [
+            46.3799,
+            7.62635
+          ],
+          "url": "https://www.parking.ch/en/parkings/leukerbad/parkhaus-rathaus"
         }
       ]
     },
@@ -872,7 +1009,12 @@
           "access": "lift",
           "overnight": false,
           "official": true,
-          "url": "https://www.regiondentsdumidi.ch/en/551655-car-park-champery-cable-car-5645/"
+          "url": "https://www.regiondentsdumidi.ch/en/551655-car-park-champery-cable-car-5645/",
+          "geo": [
+            46.17489,
+            6.86971
+          ],
+          "covered": false
         },
         {
           "name": "Grand Paradis",
@@ -881,7 +1023,12 @@
           "access": "shuttle",
           "overnight": false,
           "official": true,
-          "url": "https://www.regiondentsdumidi.ch/en/551660-car-park-champery-grand-paradis-5654/"
+          "url": "https://www.regiondentsdumidi.ch/en/551660-car-park-champery-grand-paradis-5654/",
+          "geo": [
+            46.1629,
+            6.86115
+          ],
+          "covered": false
         }
       ]
     },
@@ -1123,13 +1270,18 @@
       "checked": "2026-12-14",
       "lots": [
         {
-          "name": "Roc d'Orsay",
-          "spaces": 130,
-          "chf8h": null,
+          "name": "Place du Rendez-Vous, Roc d'Orsay",
+          "spaces": 150,
+          "chf8h": 7,
           "access": "lift",
           "overnight": true,
-          "official": false,
-          "url": "https://map.magicpass.ch/fr/mobilites/parking-station-inferieure-roc-dorsay-villars-gryon"
+          "covered": false,
+          "official": true,
+          "geo": [
+            46.30143,
+            7.05068
+          ],
+          "url": "https://www.ollon.ch/data/dataimages/Upload/Plan-tarifaire-stationnement_2023.pdf"
         }
       ]
     },
@@ -1193,7 +1345,12 @@
           "access": null,
           "overnight": true,
           "official": false,
-          "url": "https://www.parking.ch/en/parkings/les-diablerets/parking-ski-les-diablerets"
+          "url": "https://www.parking.ch/en/parkings/les-diablerets/parking-ski-les-diablerets",
+          "geo": [
+            46.34985,
+            7.15592
+          ],
+          "covered": false
         }
       ]
     },
