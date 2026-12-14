@@ -1,0 +1,52 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { langPaths, useLang, type Lang } from '../../i18n';
+import { SCORING as C } from '../../config/scoring.ts';
+
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const { t } = useLang(lang);
+const rows = [
+  [t('stat.snow'), C.weights.snow, t('how.snow.full', { cm: C.snow.fullCm }), t('how.snow.low', { n: C.snow.floor })],
+  [t('stat.sun'), C.weights.sun, t('how.sun.full', { h: C.sun.fullHours }), t('how.sun.low')],
+  [t('stat.crowd'), C.weights.crowd, t('crowd.1'), t('crowd.5')],
+  [t('stat.wind'), C.weights.wind, t('how.wind.full', { kmh: C.wind.calm }), t('how.wind.low', { kmh: C.wind.strong })],
+  [t('stat.temp'), C.weights.temp, t('how.temp.full', { a: C.temp.idealMin, b: C.temp.idealMax }), t('how.temp.low', { a: C.temp.zeroCold, b: C.temp.zeroWarm })],
+] as const;
+---
+
+<Layout lang={lang} title={t('how.title')} description={t('how.p1')} path="how-it-works/">
+  <div class="prose">
+    <h1>{t('how.title')}</h1>
+    <p class="lead">{t('how.p1')}</p>
+    <p class="notice">{t('disclaimer')}</p>
+    <h2>{t('how.parts')}</h2>
+    <div class="table-scroll" tabindex="0" role="region" aria-label={t('how.parts')}>
+      <table>
+        <thead><tr><th scope="col">{t('how.part')}</th><th scope="col">{t('how.weight')}</th><th scope="col">{t('how.full')}</th><th scope="col">{t('how.low')}</th></tr></thead>
+        <tbody>{rows.map(([name, w, full, low]) => <tr><th scope="row">{name}</th><td>{Math.round(w * 100)}%</td><td>{full}</td><td>{low}</td></tr>)}</tbody>
+      </table>
+    </div>
+    <h2>{t('how.rules')}</h2>
+    <ul>
+      <li>{t('how.rule.closed')}</li>
+      <li>{t('how.rule.gusts', { kmh: C.caps.gusts.overKmh, n: C.caps.gusts.maxStars })}</li>
+      <li>{t('how.rule.rain', { n: C.caps.rain.maxStars })}</li>
+      <li>{t('how.rule.depth', { cm: C.caps.snowDepth.underCm, n: C.caps.snowDepth.maxStars })}</li>
+    </ul>
+    <h2>{t('how.measure')}</h2>
+    <p>{t('how.measureText')}</p>
+    <h2>{t('how.crowds')}</h2>
+    <p>{t('how.crowdsText')}</p>
+    <h2>{t('how.credits')}</h2>
+    <ul>
+      <li><a href="https://open-meteo.com/">{t('credit.weather')}</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</li>
+      <li><a href="https://www.meteoswiss.admin.ch/">{t('credit.meteoswiss')}</a></li>
+      <li><a href="https://www.slf.ch">{t('credit.slf')}</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</li>
+      <li><a href="https://liftradar.eu">{t('credit.lifts')}</a> <a href="https://infosnow.ch/">infosnow.ch</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</li>
+      <li><a href="https://www.openstreetmap.org/copyright">{t('credit.map')}</a></li>
+      <li><a href="https://openholidaysapi.org">{t('credit.holidays')}</a></li>
+    </ul>
+    <p>{t('credit.changes')}</p>
+  </div>
+</Layout>

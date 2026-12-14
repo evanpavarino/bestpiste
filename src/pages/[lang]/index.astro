@@ -1,0 +1,135 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Rating from '../../components/Rating.astro';
+import Stats from '../../components/Stats.astro';
+import { href, langPaths, useLang, type Lang } from '../../i18n';
+import { dates, ranking } from '../../lib/data.ts';
+
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const { t, reason, weekday, dayMonth } = useLang(lang);
+const link = (id: string) => href(lang, `resort/${id}/`);
+const label = (date: string, i: number) => (i === 0 ? t('day.today') : i === 1 ? t('day.tomorrow') : weekday(date));
+---
+
+<Layout lang={lang} title={t('home.title')} description={t('home.intro')} path="">
+  <h1>{t('home.title')}</h1>
+  <p class="lead">{t('home.intro')}</p>
+  <p class="notice" id="stale" hidden>{t('home.stale')}</p>
+
+  <div class="days" role="tablist" aria-label={t('day.choose')} data-today={t('day.today')} data-tomorrow={t('day.tomorrow')}>
+    {dates.map((date, i) => (
+      <button type="button" role="tab" id={`tab-${i}`} aria-controls={`day-${i}`} aria-selected={i === 0 ? 'true' : 'false'}
+        tabindex={i === 0 ? 0 : -1} data-date={date} data-weekday={weekday(date)}>
+        <span class="day-name">{label(date, i)}</span>
+        <span class="day-date">{weekday(date, 'short')} {dayMonth(date)}</span>
+      </button>
+    ))}
+  </div>
+
+  {dates.map((date, i) => {
+    const r = ranking(i);
+    return (
+      <section class="day-panel" role="tabpanel" id={`day-${i}`} aria-labelledby={`tab-${i}`} hidden={i > 0}>
+        <h2 data-best-title data-best-today={t('home.best.today')} data-best-day={t('home.best.day', { day: weekday(date) })}>
+          {i === 0 ? t('home.best.today') : t('home.best.day', { day: weekday(date) })}
+        </h2>
+        {r.best.length === 0 && <p>{t('home.noBest')}</p>}
+        <ol class="best">
+          {r.best.map(({ resort, day }) => (
+            <li>
+              <Rating stars={day.stars} lang={lang} big />
+              <h3><a href={link(resort.id)}>{resort.name}</a></h3>
+              <ul class="reasons">{day.reasons.map((x) => <li>{reason(x)}</li>)}</ul>
+              <Stats day={day} lang={lang} />
+            </li>
+          ))}
+        </ol>
+
+        <h2>{t('home.avoid')}</h2>
+        {r.avoid.length === 0 ? <p>{t('home.avoidNone')}</p> : (
+          <>
+            <p>{t('home.avoidIntro')}</p>
+            <ul class="avoid">
+              {r.avoid.map(({ resort, day }) => (
+                <li>
+                  <Rating stars={day.stars} lang={lang} />
+                  <a href={link(resort.id)}>{resort.name}</a>
+                  <span>{reason(day.reasons[0]!)}</span>
+                </li>
+              ))}
+            </ul>
+          </>
+        )}
+
+        <h2>{t('home.all')}</h2>
+        <ol class="ranked">
+          {r.open.map(({ resort, day }) => (
+            <li>
+              <Rating stars={day.stars} lang={lang} />
+              <div class="who">
+                <h3><a href={link(resort.id)}>{resort.name}</a></h3>
+                {day.state === 'unknown' && <p class="flag">{t('unknown')}</p>}
+                <ul class="reasons">{day.reasons.map((x) => <li>{reason(x)}</li>)}</ul>
+              </div>
+              <Stats day={day} lang={lang} />
+            </li>
+          ))}
+        </ol>
+
+        {r.closed.length > 0 && (
+          <>
+            <h2>{t('home.closed')}</h2>
+            <ul class="closed-list">{r.closed.map(({ resort }) => <li><a href={link(resort.id)}>{resort.name}</a></li>)}</ul>
+          </>
+        )}
+      </section>
+    );
+  })}
+</Layout>
+
+<script>
+  const list = document.querySelector<HTMLElement>('.days')!;
+  const tabs = [...list.querySelectorAll<HTMLButtonElement>('[role=tab]')];
+  const panel = (tab: HTMLElement) => document.getElementById(tab.getAttribute('aria-controls')!)!;
+
+  function select(tab: HTMLButtonElement, focus = false) {
+    for (const other of tabs) {
+      const on = other === tab;
+      other.setAttribute('aria-selected', String(on));
+      other.tabIndex = on ? 0 : -1;
+      panel(other).hidden = !on;
+    }
+    if (focus) tab.focus();
+  }
+
+  // The page may be a few hours old: work out what "today" is right now in Switzerland.
+  const today = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Zurich' }).format(new Date());
+  const next = new Date(`${today}T12:00:00Z`);
+  next.setUTCDate(next.getUTCDate() + 1);
+  const tomorrow = next.toISOString().slice(0, 10);
+  for (const tab of tabs) {
+    const { date, weekday } = tab.dataset as { date: string; weekday: string };
+    tab.hidden = date < today;
+    tab.querySelector('.day-name')!.textContent =
+      date === today ? list.dataset.today! : date === tomorrow ? list.dataset.tomorrow! : weekday;
+    const title = panel(tab).querySelector<HTMLElement>('[data-best-title]')!;
+    title.textContent = date === today ? title.dataset.bestToday! : title.dataset.bestDay!;
+  }
+  const usable = tabs.filter((tab) => !tab.hidden);
+  if (usable.length) select(usable[0]!);
+  else {
+    tabs.forEach((tab) => (tab.hidden = false));
+    document.getElementById('stale')!.hidden = false;
+  }
+  const shown = usable.length ? usable : tabs;
+  shown.forEach((tab, i) => {
+    tab.addEventListener('click', () => select(tab));
+    tab.addEventListener('keydown', (e) => {
+      const to = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: shown.length - 1 }[e.key];
+      if (to === undefined) return;
+      e.preventDefault();
+      select(shown[(to + shown.length) % shown.length]!, true);
+    });
+  });
+</script>

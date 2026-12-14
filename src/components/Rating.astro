@@ -1,0 +1,16 @@
+---
+import { useLang, type Lang } from '../i18n';
+import { level } from '../lib/data.ts';
+interface Props { stars: number | null; lang: Lang; big?: boolean }
+const { stars, lang, big = false } = Astro.props;
+const { t, num } = useLang(lang);
+---
+{stars === null ? (
+  <span class="rating closed">{t('closed')}</span>
+) : (
+  <span class:list={['rating', { big }]} data-level={level(stars)}>
+    <span class="visually-hidden">{t('stars', { n: stars })}</span>
+    <span class="number" aria-hidden="true">{num(stars)}</span>
+    <span class="stars" aria-hidden="true" style={`--fill:${stars * 20}%`}></span>
+  </span>
+)}

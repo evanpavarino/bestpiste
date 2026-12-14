@@ -1,0 +1,73 @@
+---
+import '../styles/global.css';
+import { SITE_NAME } from '../config/site.ts';
+import { LANGS, href, useLang, type Lang } from '../i18n';
+import { updatedAt } from '../lib/data.ts';
+
+interface Props {
+  lang: Lang;
+  title: string;
+  description: string;
+  /** Path without the language, e.g. "compare/". */
+  path: string;
+}
+const { lang, title, description, path } = Astro.props;
+const { t, dateTime } = useLang(lang);
+const nav = [
+  { path: '', label: t('nav.home') },
+  { path: 'compare/', label: t('nav.compare') },
+  { path: 'how-it-works/', label: t('nav.how') },
+];
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg`} />
+    {LANGS.map((l) => <link rel="alternate" hreflang={l} href={Astro.site ? new URL(href(l, path), Astro.site).href : href(l, path)} />)}
+    <title>{`${title} | ${SITE_NAME}`}</title>
+  </head>
+  <body>
+    <a class="skip" href="#content">{t('skip')}</a>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href={href(lang)}>{SITE_NAME}</a>
+        <nav class="langs" aria-label={t('nav.language')}>
+          {LANGS.map((l) => (
+            <a href={href(l, path)} lang={l} hreflang={l} data-lang={l} aria-current={l === lang ? 'true' : undefined}
+              aria-label={useLang(l).t('lang.name')}>{l.toUpperCase()}</a>
+          ))}
+        </nav>
+        <nav class="menu" aria-label={t('nav.label')}>
+          {nav.map((n) => <a href={href(lang, n.path)} aria-current={n.path === path ? 'page' : undefined}>{n.label}</a>)}
+        </nav>
+      </div>
+    </header>
+    <main id="content" class="wrap">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <p><time datetime={updatedAt}>{t('updated', { time: dateTime(updatedAt) })}</time></p>
+        <p>{t('disclaimer')}</p>
+        <p>
+          <a href="https://open-meteo.com/">{t('credit.weather')}</a> ·
+          <a href="https://www.meteoswiss.admin.ch/">{t('credit.meteoswiss')}</a> ·
+          <a href="https://www.slf.ch">SLF</a> ·
+          <a href="https://liftradar.eu">LiftRadar</a> ·
+          <a href="https://infosnow.ch/">infosnow.ch</a>
+        </p>
+      </div>
+    </footer>
+    <script>
+      // Remember the language when someone picks one.
+      document.querySelectorAll<HTMLAnchorElement>('.langs a').forEach((a) =>
+        a.addEventListener('click', () => { try { localStorage.setItem('lang', a.dataset.lang!); } catch { /* private mode */ } }));
+    </script>
+  </body>
+</html>

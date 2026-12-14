@@ -1,0 +1,5673 @@
+{
+ "updatedAt": "2026-12-14T15:22:18.250Z",
+ "resorts": [
+  {
+   "id": "zermatt",
+   "days": [
+    {
+     "date": "2026-12-14",
+     "state": "open",
+     "fresh72Cm": 1.5,
+     "sunHours": 0.1,
+     "gustKmh": 100,
+     "tempC": -3.7,
+     "rainMm": 0,
+     "snowDepthCm": 64,
+     "crowd": 1,
+     "score": 38,
+     "stars": 1.5,
+     "reasons": [
+      {
+       "key": "liftsMayClose",
+       "good": false,
+       "value": 100
+      },
+      {
+       "key": "cloudy",
+       "good": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "state": "expected",
+     "fresh72Cm": 1.5,
+     "sunHours": 5.9,
+     "gustKmh": 19,
+     "tempC": 2,
+     "rainMm": 0,
+     "snowDepthCm": 64,
+     "crowd": 1,
+     "score": 73,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 6
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "state": "expected",
+     "fresh72Cm": 1.5,
+     "sunHours": 7,
+     "gustKmh": 58,
+     "tempC": 1.8,
+     "rainMm": 0,
+     "snowDepthCm": 64,
+     "crowd": 1,
+     "score": 64,
+     "stars": 3,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 7
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "state": "expected",
+     "fresh72Cm": 0,
+     "sunHours": 3.1,
+     "gustKmh": 85,
+     "tempC": -3.9,
+     "rainMm": 0,
+     "snowDepthCm": 64,
+     "crowd": 1,
+     "score": 49,
+     "stars": 1.5,
+     "reasons": [
+      {
+       "key": "liftsMayClose",
+       "good": false,
+       "value": 85
+      },
+      {
+       "key": "littleSnow",
+       "good": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "state": "expected",
+     "fresh72Cm": 4.6,
+     "sunHours": 2,
+     "gustKmh": 84,
+     "tempC": -7.3,
+     "rainMm": 0,
+     "snowDepthCm": 64,
+     "crowd": 1,
+     "score": 50,
+     "stars": 1.5,
+     "reasons": [
+      {
+       "key": "liftsMayClose",
+       "good": false,
+       "value": 84
+      },
+      {
+       "key": "littleSnow",
+       "good": false
+      }
+     ]
+    }
+   ],
+   "hourly": [
+    {
+     "date": "2026-12-14",
+     "hours": [
+      {
+       "hour": 8,
+       "stars": 1.5,
+       "score": 38,
+       "gustKmh": 99,
+       "sunMin": 0,
+       "tempC": -6
+      },
+      {
+       "hour": 9,
+       "stars": 1.5,
+       "score": 38,
+       "gustKmh": 98,
+       "sunMin": 0,
+       "tempC": -6
+      },
+      {
+       "hour": 10,
+       "stars": 1.5,
+       "score": 38,
+       "gustKmh": 97,
+       "sunMin": 0,
+       "tempC": -5
+      },
+      {
+       "hour": 11,
+       "stars": 1.5,
+       "score": 41,
+       "gustKmh": 95,
+       "sunMin": 6,
+       "tempC": -4
+      },
+      {
+       "hour": 12,
+       "stars": 1.5,
+       "score": 38,
+       "gustKmh": 98,
+       "sunMin": 0,
+       "tempC": -4
+      },
+      {
+       "hour": 13,
+       "stars": 1.5,
+       "score": 38,
+       "gustKmh": 100,
+       "sunMin": 0,
+       "tempC": -3
+      },
+      {
+       "hour": 14,
+       "stars": 1.5,
+       "score": 38,
+       "gustKmh": 95,
+       "sunMin": 0,
+       "tempC": -3
+      },
+      {
+       "hour": 15,
+       "stars": 1.5,
+       "score": 38,
+       "gustKmh": 90,
+       "sunMin": 0,
+       "tempC": -3
+      },
+      {
+       "hour": 16,
+       "stars": 1.5,
+       "score": 38,
+       "gustKmh": 92,
+       "sunMin": 0,
+       "tempC": -4
+      }
+     ],
+     "best": {
+      "from": 8,
+      "to": 17,
+      "allDay": true,
+      "note": null,
+      "noteHour": null
+     }
+    },
+    {
+     "date": "2026-12-15",
+     "hours": [
+      {
+       "hour": 8,
+       "stars": 2.5,
+       "score": 53,
+       "gustKmh": 21,
+       "sunMin": 0,
+       "tempC": -1
+      },
+      {
+       "hour": 9,
+       "stars": 3.5,
+       "score": 73,
+       "gustKmh": 19,
+       "sunMin": 41,
+       "tempC": 0
+      },
+      {
+       "hour": 10,
+       "stars": 4,
+       "score": 77,
+       "gustKmh": 15,
+       "sunMin": 60,
+       "tempC": 1
+      },
+      {
+       "hour": 11,
+       "stars": 4,
+       "score": 75,
+       "gustKmh": 11,
+       "sunMin": 60,
+       "tempC": 1
+      },
+      {
+       "hour": 12,
+       "stars": 3.5,
+       "score": 74,
+       "gustKmh": 8,
+       "sunMin": 60,
+       "tempC": 2
+      },
+      {
+       "hour": 13,
+       "stars": 3.5,
+       "score": 73,
+       "gustKmh": 6,
+       "sunMin": 60,
+       "tempC": 2
+      },
+      {
+       "hour": 14,
+       "stars": 3.5,
+       "score": 72,
+       "gustKmh": 4,
+       "sunMin": 60,
+       "tempC": 3
+      },
+      {
+       "hour": 15,
+       "stars": 2.5,
+       "score": 54,
+       "gustKmh": 6,
+       "sunMin": 14,
+       "tempC": 3
+      },
+      {
+       "hour": 16,
+       "stars": 2.5,
+       "score": 48,
+       "gustKmh": 10,
+       "sunMin": 0,
+       "tempC": 3
+      }
+     ],
+     "best": {
+      "from": 9,
+      "to": 15,
+      "allDay": false,
+      "note": null,
+      "noteHour": null
+     }
+    }
+   ],
+   "lifts": {
+    "open": 20,
+    "total": 36,
+    "checkedAt": "2026-12-14T13:41:27.703697+01:00"
+   },
+   "avalanche": {
+    "level": 3,
+    "regionName": "Zermatt",
+    "validUntil": "2026-12-14T16:00:00Z"
+   }
+  },
+  {
+   "id": "saas-fee",
+   "days": [
+    {
+     "date": "2026-12-14",
+     "state": "open",
+     "fresh72Cm": 0.2,
+     "sunHours": 5.8,
+     "gustKmh": 48,
+     "tempC": -3.7,
+     "rainMm": 0,
+     "snowDepthCm": 34,
+     "crowd": 1,
+     "score": 69,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 6
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "state": "expected",
+     "fresh72Cm": 0.2,
+     "sunHours": 6.3,
+     "gustKmh": 14,
+     "tempC": 2,
+     "rainMm": 0,
+     "snowDepthCm": 34,
+     "crowd": 1,
+     "score": 72,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 6
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "state": "expected",
+     "fresh72Cm": 0.2,
+     "sunHours": 3.9,
+     "gustKmh": 65,
+     "tempC": -0.6,
+     "rainMm": 0,
+     "snowDepthCm": 34,
+     "crowd": 1,
+     "score": 54,
+     "stars": 2.5,
+     "reasons": [
+      {
+       "key": "quiet",
+       "good": true
+      },
+      {
+       "key": "littleSnow",
+       "good": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "state": "expected",
+     "fresh72Cm": 0,
+     "sunHours": 3.9,
+     "gustKmh": 59,
+     "tempC": -6.2,
+     "rainMm": 0,
+     "snowDepthCm": 34,
+     "crowd": 1,
+     "score": 56,
+     "stars": 3,
+     "reasons": [
+      {
+       "key": "quiet",
+       "good": true
+      },
+      {
+       "key": "littleSnow",
+       "good": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "state": "expected",
+     "fresh72Cm": 8.3,
+     "sunHours": 3.9,
+     "gustKmh": 49,
+     "tempC": -6.8,
+     "rainMm": 0,
+     "snowDepthCm": 34,
+     "crowd": 2,
+     "score": 65,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "goodTemp",
+       "good": true,
+       "value": -7
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    }
+   ],
+   "hourly": [
+    {
+     "date": "2026-12-14",
+     "hours": [
+      {
+       "hour": 8,
+       "stars": 2.5,
+       "score": 47,
+       "gustKmh": 46,
+       "sunMin": 4,
+       "tempC": -6
+      },
+      {
+       "hour": 9,
+       "stars": 3.5,
+       "score": 72,
+       "gustKmh": 41,
+       "sunMin": 55,
+       "tempC": -5
+      },
+      {
+       "hour": 10,
+       "stars": 3.5,
+       "score": 74,
+       "gustKmh": 37,
+       "sunMin": 60,
+       "tempC": -5
+      },
+      {
+       "hour": 11,
+       "stars": 3.5,
+       "score": 72,
+       "gustKmh": 41,
+       "sunMin": 60,
+       "tempC": -4
+      },
+      {
+       "hour": 12,
+       "stars": 3.5,
+       "score": 72,
+       "gustKmh": 42,
+       "sunMin": 60,
+       "tempC": -4
+      },
+      {
+       "hour": 13,
+       "stars": 3.5,
+       "score": 72,
+       "gustKmh": 43,
+       "sunMin": 60,
+       "tempC": -3
+      },
+      {
+       "hour": 14,
+       "stars": 3.5,
+       "score": 70,
+       "gustKmh": 43,
+       "sunMin": 48,
+       "tempC": -3
+      },
+      {
+       "hour": 15,
+       "stars": 2.5,
+       "score": 47,
+       "gustKmh": 48,
+       "sunMin": 5,
+       "tempC": -3
+      },
+      {
+       "hour": 16,
+       "stars": 2.5,
+       "score": 46,
+       "gustKmh": 45,
+       "sunMin": 0,
+       "tempC": -3
+      }
+     ],
+     "best": {
+      "from": 9,
+      "to": 15,
+      "allDay": false,
+      "note": null,
+      "noteHour": null
+     }
+    },
+    {
+     "date": "2026-12-15",
+     "hours": [
+      {
+       "hour": 8,
+       "stars": 2.5,
+       "score": 54,
+       "gustKmh": 18,
+       "sunMin": 6,
+       "tempC": 0
+      },
+      {
+       "hour": 9,
+       "stars": 4,
+       "score": 75,
+       "gustKmh": 14,
+       "sunMin": 60,
+       "tempC": 1
+      },
+      {
+       "hour": 10,
+       "stars": 3.5,
+       "score": 75,
+       "gustKmh": 11,
+       "sunMin": 60,
+       "tempC": 1
+      },
+      {
+       "hour": 11,
+       "stars": 3.5,
+       "score": 74,
+       "gustKmh": 8,
+       "sunMin": 60,
+       "tempC": 1
+      },
+      {
+       "hour": 12,
+       "stars": 3.5,
+       "score": 73,
+       "gustKmh": 8,
+       "sunMin": 60,
+       "tempC": 2
+      },
+      {
+       "hour": 13,
+       "stars": 3.5,
+       "score": 71,
+       "gustKmh": 9,
+       "sunMin": 60,
+       "tempC": 3
+      },
+      {
+       "hour": 14,
+       "stars": 3.5,
+       "score": 71,
+       "gustKmh": 8,
+       "sunMin": 60,
+       "tempC": 2
+      },
+      {
+       "hour": 15,
+       "stars": 2.5,
+       "score": 55,
+       "gustKmh": 6,
+       "sunMin": 19,
+       "tempC": 3
+      },
+      {
+       "hour": 16,
+       "stars": 2.5,
+       "score": 46,
+       "gustKmh": 7,
+       "sunMin": 0,
+       "tempC": 3
+      }
+     ],
+     "best": {
+      "from": 9,
+      "to": 15,
+      "allDay": false,
+      "note": null,
+      "noteHour": null
+     }
+    }
+   ],
+   "lifts": {
+    "open": 11,
+    "total": 23,
+    "checkedAt": "2026-12-14T13:41:27.703412+01:00"
+   },
+   "avalanche": {
+    "level": 3,
+    "regionName": "Saas Fee",
+    "validUntil": "2026-12-14T16:00:00Z"
+   }
+  },
+  {
+   "id": "saas-grund",
+   "days": [
+    {
+     "date": "2026-12-14",
+     "state": "closed",
+     "fresh72Cm": 0.5,
+     "sunHours": 3.4,
+     "gustKmh": 52,
+     "tempC": -1,
+     "rainMm": 0,
+     "snowDepthCm": null,
+     "crowd": 1,
+     "score": null,
+     "stars": null,
+     "reasons": []
+    },
+    {
+     "date": "2026-12-15",
+     "state": "closed",
+     "fresh72Cm": 0.5,
+     "sunHours": 4.7,
+     "gustKmh": 8,
+     "tempC": 2.6,
+     "rainMm": 0,
+     "snowDepthCm": null,
+     "crowd": 1,
+     "score": null,
+     "stars": null,
+     "reasons": []
+    },
+    {
+     "date": "2026-12-16",
+     "state": "closed",
+     "fresh72Cm": 0.5,
+     "sunHours": 6.8,
+     "gustKmh": 48,
+     "tempC": 2.7,
+     "rainMm": 0,
+     "snowDepthCm": null,
+     "crowd": 1,
+     "score": null,
+     "stars": null,
+     "reasons": []
+    },
+    {
+     "date": "2026-12-17",
+     "state": "closed",
+     "fresh72Cm": 0,
+     "sunHours": 4.9,
+     "gustKmh": 65,
+     "tempC": -0.6,
+     "rainMm": 0,
+     "snowDepthCm": null,
+     "crowd": 1,
+     "score": null,
+     "stars": null,
+     "reasons": []
+    },
+    {
+     "date": "2026-12-18",
+     "state": "closed",
+     "fresh72Cm": 6.9,
+     "sunHours": 3.7,
+     "gustKmh": 55,
+     "tempC": -4,
+     "rainMm": 0,
+     "snowDepthCm": null,
+     "crowd": 2,
+     "score": null,
+     "stars": null,
+     "reasons": []
+    }
+   ],
+   "hourly": [],
+   "lifts": {
+    "open": 0,
+    "total": 9,
+    "checkedAt": "2026-12-14T13:41:27.703426+01:00"
+   },
+   "avalanche": {
+    "level": 3,
+    "regionName": "Saas Fee",
+    "validUntil": "2026-12-14T16:00:00Z"
+   }
+  },
+  {
+   "id": "verbier",
+   "days": [
+    {
+     "date": "2026-12-14",
+     "state": "open",
+     "fresh72Cm": 2.9,
+     "sunHours": 3.7,
+     "gustKmh": 34,
+     "tempC": -2.5,
+     "rainMm": 0,
+     "snowDepthCm": 155,
+     "crowd": 1,
+     "score": 68,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "quiet",
+       "good": true
+      },
+      {
+       "key": "breezy",
+       "good": true,
+       "value": 34
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "state": "expected",
+     "fresh72Cm": 1.9,
+     "sunHours": 6.8,
+     "gustKmh": 13,
+     "tempC": 1.8,
+     "rainMm": 0,
+     "snowDepthCm": 155,
+     "crowd": 1,
+     "score": 75,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 7
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "state": "expected",
+     "fresh72Cm": 1.9,
+     "sunHours": 7,
+     "gustKmh": 49,
+     "tempC": 3.1,
+     "rainMm": 0,
+     "snowDepthCm": 155,
+     "crowd": 1,
+     "score": 65,
+     "stars": 3,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 7
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "state": "expected",
+     "fresh72Cm": 0,
+     "sunHours": 6.2,
+     "gustKmh": 59,
+     "tempC": -1.2,
+     "rainMm": 0,
+     "snowDepthCm": 155,
+     "crowd": 1,
+     "score": 65,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 6
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "state": "expected",
+     "fresh72Cm": 0,
+     "sunHours": 6.3,
+     "gustKmh": 59,
+     "tempC": -4.1,
+     "rainMm": 0,
+     "snowDepthCm": 155,
+     "crowd": 2,
+     "score": 60,
+     "stars": 3,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 6
+      },
+      {
+       "key": "littleSnow",
+       "good": false
+      }
+     ]
+    }
+   ],
+   "hourly": [
+    {
+     "date": "2026-12-14",
+     "hours": [
+      {
+       "hour": 8,
+       "stars": 3,
+       "score": 58,
+       "gustKmh": 30,
+       "sunMin": 7,
+       "tempC": -4
+      },
+      {
+       "hour": 9,
+       "stars": 4,
+       "score": 79,
+       "gustKmh": 30,
+       "sunMin": 60,
+       "tempC": -3
+      },
+      {
+       "hour": 10,
+       "stars": 2.5,
+       "score": 54,
+       "gustKmh": 31,
+       "sunMin": 0,
+       "tempC": -4
+      },
+      {
+       "hour": 11,
+       "stars": 3,
+       "score": 59,
+       "gustKmh": 29,
+       "sunMin": 10,
+       "tempC": -3
+      },
+      {
+       "hour": 12,
+       "stars": 3.5,
+       "score": 71,
+       "gustKmh": 32,
+       "sunMin": 35,
+       "tempC": -3
+      },
+      {
+       "hour": 13,
+       "stars": 4,
+       "score": 78,
+       "gustKmh": 34,
+       "sunMin": 60,
+       "tempC": -2
+      },
+      {
+       "hour": 14,
+       "stars": 4,
+       "score": 78,
+       "gustKmh": 33,
+       "sunMin": 55,
+       "tempC": -2
+      },
+      {
+       "hour": 15,
+       "stars": 2.5,
+       "score": 54,
+       "gustKmh": 30,
+       "sunMin": 0,
+       "tempC": -2
+      },
+      {
+       "hour": 16,
+       "stars": 2.5,
+       "score": 54,
+       "gustKmh": 32,
+       "sunMin": 0,
+       "tempC": -2
+      }
+     ],
+     "best": {
+      "from": 12,
+      "to": 15,
+      "allDay": false,
+      "note": null,
+      "noteHour": null
+     }
+    },
+    {
+     "date": "2026-12-15",
+     "hours": [
+      {
+       "hour": 8,
+       "stars": 3,
+       "score": 56,
+       "gustKmh": 17,
+       "sunMin": 7,
+       "tempC": 0
+      },
+      {
+       "hour": 9,
+       "stars": 4,
+       "score": 77,
+       "gustKmh": 13,
+       "sunMin": 60,
+       "tempC": 1
+      },
+      {
+       "hour": 10,
+       "stars": 4,
+       "score": 76,
+       "gustKmh": 8,
+       "sunMin": 60,
+       "tempC": 1
+      },
+      {
+       "hour": 11,
+       "stars": 4,
+       "score": 75,
+       "gustKmh": 5,
+       "sunMin": 60,
+       "tempC": 1
+      },
+      {
+       "hour": 12,
+       "stars": 3.5,
+       "score": 75,
+       "gustKmh": 5,
+       "sunMin": 60,
+       "tempC": 2
+      },
+      {
+       "hour": 13,
+       "stars": 3.5,
+       "score": 74,
+       "gustKmh": 8,
+       "sunMin": 60,
+       "tempC": 2
+      },
+      {
+       "hour": 14,
+       "stars": 3.5,
+       "score": 74,
+       "gustKmh": 9,
+       "sunMin": 60,
+       "tempC": 2
+      },
+      {
+       "hour": 15,
+       "stars": 3.5,
+       "score": 72,
+       "gustKmh": 12,
+       "sunMin": 48,
+       "tempC": 2
+      },
+      {
+       "hour": 16,
+       "stars": 2.5,
+       "score": 50,
+       "gustKmh": 14,
+       "sunMin": 0,
+       "tempC": 2
+      }
+     ],
+     "best": {
+      "from": 9,
+      "to": 16,
+      "allDay": false,
+      "note": null,
+      "noteHour": null
+     }
+    }
+   ],
+   "lifts": {
+    "open": 11,
+    "total": 17,
+    "checkedAt": "2026-12-14T13:41:27.703620+01:00"
+   },
+   "avalanche": {
+    "level": 3,
+    "regionName": "Martigny - Verbier",
+    "validUntil": "2026-12-14T16:00:00Z"
+   }
+  },
+  {
+   "id": "nendaz-veysonnaz-thyon",
+   "days": [
+    {
+     "date": "2026-12-14",
+     "state": "open",
+     "fresh72Cm": 0.6,
+     "sunHours": 4.5,
+     "gustKmh": 26,
+     "tempC": 0.1,
+     "rainMm": 0,
+     "snowDepthCm": 54,
+     "crowd": 1,
+     "score": 70,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "quiet",
+       "good": true
+      },
+      {
+       "key": "littleSnow",
+       "good": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "state": "expected",
+     "fresh72Cm": 0.6,
+     "sunHours": 7,
+     "gustKmh": 14,
+     "tempC": 4.1,
+     "rainMm": 0,
+     "snowDepthCm": 54,
+     "crowd": 1,
+     "score": 69,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 7
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "state": "expected",
+     "fresh72Cm": 0.6,
+     "sunHours": 6.9,
+     "gustKmh": 26,
+     "tempC": 3.8,
+     "rainMm": 0,
+     "snowDepthCm": 54,
+     "crowd": 1,
+     "score": 69,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 7
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "state": "expected",
+     "fresh72Cm": 0,
+     "sunHours": 5.6,
+     "gustKmh": 24,
+     "tempC": 0.6,
+     "rainMm": 0,
+     "snowDepthCm": 54,
+     "crowd": 1,
+     "score": 73,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 6
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "state": "expected",
+     "fresh72Cm": 0,
+     "sunHours": 5.5,
+     "gustKmh": 23,
+     "tempC": -1.4,
+     "rainMm": 0,
+     "snowDepthCm": 54,
+     "crowd": 2,
+     "score": 69,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 6
+      },
+      {
+       "key": "littleSnow",
+       "good": false
+      }
+     ]
+    }
+   ],
+   "hourly": [
+    {
+     "date": "2026-12-14",
+     "hours": [
+      {
+       "hour": 8,
+       "stars": 2.5,
+       "score": 53,
+       "gustKmh": 28,
+       "sunMin": 2,
+       "tempC": -1
+      },
+      {
+       "hour": 9,
+       "stars": 4,
+       "score": 77,
+       "gustKmh": 26,
+       "sunMin": 60,
+       "tempC": -1
+      },
+      {
+       "hour": 10,
+       "stars": 3,
+       "score": 56,
+       "gustKmh": 25,
+       "sunMin": 9,
+       "tempC": -1
+      },
+      {
+       "hour": 11,
+       "stars": 3.5,
+       "score": 70,
+       "gustKmh": 23,
+       "sunMin": 38,
+       "tempC": 0
+      },
+      {
+       "hour": 12,
+       "stars": 4,
+       "score": 77,
+       "gustKmh": 21,
+       "sunMin": 59,
+       "tempC": 0
+      },
+      {
+       "hour": 13,
+       "stars": 4,
+       "score": 76,
+       "gustKmh": 18,
+       "sunMin": 60,
+       "tempC": 0
+      },
+      {
+       "hour": 14,
+       "stars": 3.5,
+       "score": 72,
+       "gustKmh": 17,
+       "sunMin": 45,
+       "tempC": 1
+      },
+      {
+       "hour": 15,
+       "stars": 2.5,
+       "score": 50,
+       "gustKmh": 21,
+       "sunMin": 0,
+       "tempC": 1
+      },
+      {
+       "hour": 16,
+       "stars": 2.5,
+       "score": 51,
+       "gustKmh": 17,
+       "sunMin": 0,
+       "tempC": 1
+      }
+     ],
+     "best": {
+      "from": 11,
+      "to": 15,
+      "allDay": false,
+      "note": null,
+      "noteHour": null
+     }
+    },
+    {
+     "date": "2026-12-15",
+     "hours": [
+      {
+       "hour": 8,
+       "stars": 2.5,
+       "score": 46,
+       "gustKmh": 16,
+       "sunMin": 1,
+       "tempC": 3
+      },
+      {
+       "hour": 9,
+       "stars": 3.5,
+       "score": 70,
+       "gustKmh": 14,
+       "sunMin": 60,
+       "tempC": 3
+      },
+      {
+       "hour": 10,
+       "stars": 3.5,
+       "score": 70,
+       "gustKmh": 11,
+       "sunMin": 60,
+       "tempC": 4
+      },
+      {
+       "hour": 11,
+       "stars": 3.5,
+       "score": 69,
+       "gustKmh": 9,
+       "sunMin": 60,
+       "tempC": 4
+      },
+      {
+       "hour": 12,
+       "stars": 3.5,
+       "score": 69,
+       "gustKmh": 4,
+       "sunMin": 60,
+       "tempC": 4
+      },
+      {
+       "hour": 13,
+       "stars": 3.5,
+       "score": 68,
+       "gustKmh": 3,
+       "sunMin": 60,
+       "tempC": 4
+      },
+      {
+       "hour": 14,
+       "stars": 3.5,
+       "score": 68,
+       "gustKmh": 6,
+       "sunMin": 60,
+       "tempC": 4
+      },
+      {
+       "hour": 15,
+       "stars": 3.5,
+       "score": 68,
+       "gustKmh": 8,
+       "sunMin": 57,
+       "tempC": 5
+      },
+      {
+       "hour": 16,
+       "stars": 2,
+       "score": 44,
+       "gustKmh": 9,
+       "sunMin": 2,
+       "tempC": 5
+      }
+     ],
+     "best": {
+      "from": 9,
+      "to": 16,
+      "allDay": false,
+      "note": null,
+      "noteHour": null
+     }
+    }
+   ],
+   "lifts": {
+    "open": 14,
+    "total": 38,
+    "checkedAt": "2026-12-14T13:41:27.703360+01:00"
+   },
+   "avalanche": {
+    "level": 3,
+    "regionName": "Martigny - Verbier",
+    "validUntil": "2026-12-14T16:00:00Z"
+   }
+  },
+  {
+   "id": "crans-montana",
+   "days": [
+    {
+     "date": "2026-12-14",
+     "state": "open",
+     "fresh72Cm": 3.8,
+     "sunHours": 1.4,
+     "gustKmh": 44,
+     "tempC": -1,
+     "rainMm": 0,
+     "snowDepthCm": 120,
+     "crowd": 1,
+     "score": 56,
+     "stars": 3,
+     "reasons": [
+      {
+       "key": "quiet",
+       "good": true
+      },
+      {
+       "key": "cloudy",
+       "good": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "state": "expected",
+     "fresh72Cm": 1.5,
+     "sunHours": 6.9,
+     "gustKmh": 10,
+     "tempC": 4.2,
+     "rainMm": 0,
+     "snowDepthCm": 120,
+     "crowd": 1,
+     "score": 69,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 7
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "state": "expected",
+     "fresh72Cm": 1.5,
+     "sunHours": 7,
+     "gustKmh": 49,
+     "tempC": 4.7,
+     "rainMm": 0,
+     "snowDepthCm": 120,
+     "crowd": 1,
+     "score": 61,
+     "stars": 3,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 7
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "state": "expected",
+     "fresh72Cm": 0,
+     "sunHours": 6.1,
+     "gustKmh": 64,
+     "tempC": 0.1,
+     "rainMm": 0,
+     "snowDepthCm": 120,
+     "crowd": 1,
+     "score": 63,
+     "stars": 3,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 6
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "state": "expected",
+     "fresh72Cm": 0,
+     "sunHours": 4.2,
+     "gustKmh": 69,
+     "tempC": -2.6,
+     "rainMm": 0,
+     "snowDepthCm": 120,
+     "crowd": 1,
+     "score": 54,
+     "stars": 2.5,
+     "reasons": [
+      {
+       "key": "quiet",
+       "good": true
+      },
+      {
+       "key": "littleSnow",
+       "good": false
+      }
+     ]
+    }
+   ],
+   "hourly": [
+    {
+     "date": "2026-12-14",
+     "hours": [
+      {
+       "hour": 8,
+       "stars": 3,
+       "score": 58,
+       "gustKmh": 37,
+       "sunMin": 10,
+       "tempC": -3
+      },
+      {
+       "hour": 9,
+       "stars": 3.5,
+       "score": 73,
+       "gustKmh": 38,
+       "sunMin": 42,
+       "tempC": -3
+      },
+      {
+       "hour": 10,
+       "stars": 2.5,
+       "score": 52,
+       "gustKmh": 38,
+       "sunMin": 0,
+       "tempC": -2
+      },
+      {
+       "hour": 11,
+       "stars": 2.5,
+       "score": 54,
+       "gustKmh": 35,
+       "sunMin": 1,
+       "tempC": -1
+      },
+      {
+       "hour": 12,
+       "stars": 2.5,
+       "score": 53,
+       "gustKmh": 39,
+       "sunMin": 1,
+       "tempC": -1
+      },
+      {
+       "hour": 13,
+       "stars": 3.5,
+       "score": 69,
+       "gustKmh": 44,
+       "sunMin": 39,
+       "tempC": 0
+      },
+      {
+       "hour": 14,
+       "stars": 2.5,
+       "score": 53,
+       "gustKmh": 37,
+       "sunMin": 0,
+       "tempC": 0
+      },
+      {
+       "hour": 15,
+       "stars": 2.5,
+       "score": 52,
+       "gustKmh": 40,
+       "sunMin": 0,
+       "tempC": 0
+      },
+      {
+       "hour": 16,
+       "stars": 2.5,
+       "score": 54,
+       "gustKmh": 34,
+       "sunMin": 0,
+       "tempC": -1
+      }
+     ],
+     "best": {
+      "from": 8,
+      "to": 10,
+      "allDay": false,
+      "note": null,
+      "noteHour": null
+     }
+    },
+    {
+     "date": "2026-12-15",
+     "hours": [
+      {
+       "hour": 8,
+       "stars": 2.5,
+       "score": 52,
+       "gustKmh": 16,
+       "sunMin": 7,
+       "tempC": 2
+      },
+      {
+       "hour": 9,
+       "stars": 3.5,
+       "score": 73,
+       "gustKmh": 10,
+       "sunMin": 60,
+       "tempC": 2
+      },
+      {
+       "hour": 10,
+       "stars": 3.5,
+       "score": 72,
+       "gustKmh": 7,
+       "sunMin": 60,
+       "tempC": 3
+      },
+      {
+       "hour": 11,
+       "stars": 3.5,
+       "score": 71,
+       "gustKmh": 5,
+       "sunMin": 60,
+       "tempC": 3
+      },
+      {
+       "hour": 12,
+       "stars": 3.5,
+       "score": 69,
+       "gustKmh": 5,
+       "sunMin": 60,
+       "tempC": 4
+      },
+      {
+       "hour": 13,
+       "stars": 3.5,
+       "score": 69,
+       "gustKmh": 6,
+       "sunMin": 60,
+       "tempC": 5
+      },
+      {
+       "hour": 14,
+       "stars": 3.5,
+       "score": 68,
+       "gustKmh": 7,
+       "sunMin": 60,
+       "tempC": 5
+      },
+      {
+       "hour": 15,
+       "stars": 3.5,
+       "score": 68,
+       "gustKmh": 9,
+       "sunMin": 55,
+       "tempC": 5
+      },
+      {
+       "hour": 16,
+       "stars": 2,
+       "score": 44,
+       "gustKmh": 12,
+       "sunMin": 0,
+       "tempC": 4
+      }
+     ],
+     "best": {
+      "from": 9,
+      "to": 16,
+      "allDay": false,
+      "note": null,
+      "noteHour": null
+     }
+    }
+   ],
+   "lifts": {
+    "open": 8,
+    "total": 24,
+    "checkedAt": "2026-12-14T13:41:27.702864+01:00"
+   },
+   "avalanche": {
+    "level": 3,
+    "regionName": "Montana",
+    "validUntil": "2026-12-14T16:00:00Z"
+   }
+  },
+  {
+   "id": "aletsch-arena",
+   "days": [
+    {
+     "date": "2026-12-14",
+     "state": "open",
+     "fresh72Cm": 1.1,
+     "sunHours": 0,
+     "gustKmh": 76,
+     "tempC": -3.1,
+     "rainMm": 0,
+     "snowDepthCm": 79,
+     "crowd": 1,
+     "score": 37,
+     "stars": 2,
+     "reasons": [
+      {
+       "key": "cloudy",
+       "good": false
+      },
+      {
+       "key": "littleSnow",
+       "good": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "state": "expected",
+     "fresh72Cm": 1,
+     "sunHours": 6.7,
+     "gustKmh": 3,
+     "tempC": 2.5,
+     "rainMm": 0,
+     "snowDepthCm": 79,
+     "crowd": 1,
+     "score": 72,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 7
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "state": "expected",
+     "fresh72Cm": 1,
+     "sunHours": 6.9,
+     "gustKmh": 17,
+     "tempC": 0.9,
+     "rainMm": 0,
+     "snowDepthCm": 79,
+     "crowd": 1,
+     "score": 75,
+     "stars": 4,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 7
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "state": "expected",
+     "fresh72Cm": 0,
+     "sunHours": 5.8,
+     "gustKmh": 17,
+     "tempC": -3,
+     "rainMm": 0,
+     "snowDepthCm": 79,
+     "crowd": 1,
+     "score": 75,
+     "stars": 4,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 6
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "state": "expected",
+     "fresh72Cm": 2.4,
+     "sunHours": 0.3,
+     "gustKmh": 28,
+     "tempC": -4.9,
+     "rainMm": 0,
+     "snowDepthCm": 79,
+     "crowd": 1,
+     "score": 55,
+     "stars": 3,
+     "reasons": [
+      {
+       "key": "cloudy",
+       "good": false
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    }
+   ],
+   "hourly": [
+    {
+     "date": "2026-12-14",
+     "hours": [
+      {
+       "hour": 8,
+       "stars": 2,
+       "score": 38,
+       "gustKmh": 69,
+       "sunMin": 0,
+       "tempC": -4
+      },
+      {
+       "hour": 9,
+       "stars": 2,
+       "score": 39,
+       "gustKmh": 66,
+       "sunMin": 0,
+       "tempC": -4
+      },
+      {
+       "hour": 10,
+       "stars": 2,
+       "score": 40,
+       "gustKmh": 63,
+       "sunMin": 0,
+       "tempC": -3
+      },
+      {
+       "hour": 11,
+       "stars": 2.5,
+       "score": 47,
+       "gustKmh": 45,
+       "sunMin": 0,
+       "tempC": -4
+      },
+      {
+       "hour": 12,
+       "stars": 2,
+       "score": 41,
+       "gustKmh": 60,
+       "sunMin": 0,
+       "tempC": -3
+      },
+      {
+       "hour": 13,
+       "stars": 2,
+       "score": 37,
+       "gustKmh": 76,
+       "sunMin": 0,
+       "tempC": -4
+      },
+      {
+       "hour": 14,
+       "stars": 2,
+       "score": 40,
+       "gustKmh": 64,
+       "sunMin": 0,
+       "tempC": -3
+      },
+      {
+       "hour": 15,
+       "stars": 2.5,
+       "score": 52,
+       "gustKmh": 24,
+       "sunMin": 0,
+       "tempC": -3
+      },
+      {
+       "hour": 16,
+       "stars": 2.5,
+       "score": 52,
+       "gustKmh": 30,
+       "sunMin": 0,
+       "tempC": -3
+      }
+     ],
+     "best": {
+      "from": 15,
+      "to": 17,
+      "allDay": false,
+      "note": null,
+      "noteHour": null
+     }
+    },
+    {
+     "date": "2026-12-15",
+     "hours": [
+      {
+       "hour": 8,
+       "stars": 2.5,
+       "score": 53,
+       "gustKmh": 4,
+       "sunMin": 1,
+       "tempC": 0
+      },
+      {
+       "hour": 9,
+       "stars": 4,
+       "score": 77,
+       "gustKmh": 3,
+       "sunMin": 56,
+       "tempC": 0
+      },
+      {
+       "hour": 10,
+       "stars": 4,
+       "score": 76,
+       "gustKmh": 1,
+       "sunMin": 60,
+       "tempC": 1
+      },
+      {
+       "hour": 11,
+       "stars": 3.5,
+       "score": 75,
+       "gustKmh": 1,
+       "sunMin": 60,
+       "tempC": 1
+      },
+      {
+       "hour": 12,
+       "stars": 3.5,
+       "score": 74,
+       "gustKmh": 2,
+       "sunMin": 60,
+       "tempC": 2
+      },
+      {
+       "hour": 13,
+       "stars": 3.5,
+       "score": 72,
+       "gustKmh": 3,
+       "sunMin": 60,
+       "tempC": 3
+      },
+      {
+       "hour": 14,
+       "stars": 3.5,
+       "score": 70,
+       "gustKmh": 3,
+       "sunMin": 60,
+       "tempC": 4
+      },
+      {
+       "hour": 15,
+       "stars": 3.5,
+       "score": 68,
+       "gustKmh": 3,
+       "sunMin": 48,
+       "tempC": 4
+      },
+      {
+       "hour": 16,
+       "stars": 2,
+       "score": 45,
+       "gustKmh": 5,
+       "sunMin": 0,
+       "tempC": 4
+      }
+     ],
+     "best": {
+      "from": 9,
+      "to": 15,
+      "allDay": false,
+      "note": null,
+      "noteHour": null
+     }
+    }
+   ],
+   "lifts": {
+    "open": 21,
+    "total": 35,
+    "checkedAt": "2026-12-14T13:41:27.703813+01:00"
+   },
+   "avalanche": {
+    "level": 3,
+    "regionName": "Riederalp",
+    "validUntil": "2026-12-14T16:00:00Z"
+   }
+  },
+  {
+   "id": "grimentz-zinal",
+   "days": [
+    {
+     "date": "2026-12-14",
+     "state": "open",
+     "fresh72Cm": 4.1,
+     "sunHours": 4.1,
+     "gustKmh": 32,
+     "tempC": -0.9,
+     "rainMm": 0,
+     "snowDepthCm": 70,
+     "crowd": 1,
+     "score": 72,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "quiet",
+       "good": true
+      },
+      {
+       "key": "breezy",
+       "good": true,
+       "value": 32
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "state": "expected",
+     "fresh72Cm": 3.5,
+     "sunHours": 5.9,
+     "gustKmh": 10,
+     "tempC": 4.5,
+     "rainMm": 0,
+     "snowDepthCm": 70,
+     "crowd": 1,
+     "score": 71,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 6
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "state": "expected",
+     "fresh72Cm": 3.4,
+     "sunHours": 7,
+     "gustKmh": 28,
+     "tempC": 4.4,
+     "rainMm": 0,
+     "snowDepthCm": 70,
+     "crowd": 1,
+     "score": 71,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 7
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "state": "expected",
+     "fresh72Cm": 0,
+     "sunHours": 5.3,
+     "gustKmh": 41,
+     "tempC": 1.1,
+     "rainMm": 0,
+     "snowDepthCm": 70,
+     "crowd": 1,
+     "score": 67,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "quiet",
+       "good": true
+      },
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 5
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "state": "expected",
+     "fresh72Cm": 0,
+     "sunHours": 5,
+     "gustKmh": 42,
+     "tempC": -1.8,
+     "rainMm": 0,
+     "snowDepthCm": 70,
+     "crowd": 2,
+     "score": 62,
+     "stars": 3,
+     "reasons": [
+      {
+       "key": "littleSnow",
+       "good": false
+      },
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 5
+      }
+     ]
+    }
+   ],
+   "hourly": [
+    {
+     "date": "2026-12-14",
+     "hours": [
+      {
+       "hour": 8,
+       "stars": 3,
+       "score": 62,
+       "gustKmh": 22,
+       "sunMin": 13,
+       "tempC": -3
+      },
+      {
+       "hour": 9,
+       "stars": 4,
+       "score": 81,
+       "gustKmh": 22,
+       "sunMin": 60,
+       "tempC": -3
+      },
+      {
+       "hour": 10,
+       "stars": 3.5,
+       "score": 69,
+       "gustKmh": 22,
+       "sunMin": 27,
+       "tempC": -2
+      },
+      {
+       "hour": 11,
+       "stars": 3.5,
+       "score": 72,
+       "gustKmh": 20,
+       "sunMin": 34,
+       "tempC": -1
+      },
+      {
+       "hour": 12,
+       "stars": 3.5,
+       "score": 74,
+       "gustKmh": 26,
+       "sunMin": 38,
+       "tempC": -1
+      },
+      {
+       "hour": 13,
+       "stars": 4,
+       "score": 80,
+       "gustKmh": 32,
+       "sunMin": 60,
+       "tempC": 0
+      },
+      {
+       "hour": 14,
+       "stars": 3.5,
+       "score": 68,
+       "gustKmh": 28,
+       "sunMin": 25,
+       "tempC": 0
+      },
+      {
+       "hour": 15,
+       "stars": 3,
+       "score": 56,
+       "gustKmh": 21,
+       "sunMin": 0,
+       "tempC": 0
+      },
+      {
+       "hour": 16,
+       "stars": 3,
+       "score": 56,
+       "gustKmh": 20,
+       "sunMin": 0,
+       "tempC": -1
+      }
+     ],
+     "best": {
+      "from": 11,
+      "to": 14,
+      "allDay": false,
+      "note": null,
+      "noteHour": null
+     }
+    },
+    {
+     "date": "2026-12-15",
+     "hours": [
+      {
+       "hour": 8,
+       "stars": 3,
+       "score": 56,
+       "gustKmh": 13,
+       "sunMin": 14,
+       "tempC": 3
+      },
+      {
+       "hour": 9,
+       "stars": 3.5,
+       "score": 74,
+       "gustKmh": 10,
+       "sunMin": 60,
+       "tempC": 3
+      },
+      {
+       "hour": 10,
+       "stars": 3.5,
+       "score": 73,
+       "gustKmh": 8,
+       "sunMin": 60,
+       "tempC": 4
+      },
+      {
+       "hour": 11,
+       "stars": 3.5,
+       "score": 72,
+       "gustKmh": 6,
+       "sunMin": 60,
+       "tempC": 4
+      },
+      {
+       "hour": 12,
+       "stars": 3.5,
+       "score": 71,
+       "gustKmh": 5,
+       "sunMin": 60,
+       "tempC": 5
+      },
+      {
+       "hour": 13,
+       "stars": 3.5,
+       "score": 71,
+       "gustKmh": 4,
+       "sunMin": 60,
+       "tempC": 5
+      },
+      {
+       "hour": 14,
+       "stars": 3.5,
+       "score": 70,
+       "gustKmh": 5,
+       "sunMin": 51,
+       "tempC": 5
+      },
+      {
+       "hour": 15,
+       "stars": 2.5,
+       "score": 46,
+       "gustKmh": 7,
+       "sunMin": 0,
+       "tempC": 5
+      },
+      {
+       "hour": 16,
+       "stars": 2.5,
+       "score": 46,
+       "gustKmh": 8,
+       "sunMin": 0,
+       "tempC": 4
+      }
+     ],
+     "best": {
+      "from": 9,
+      "to": 15,
+      "allDay": false,
+      "note": null,
+      "noteHour": null
+     }
+    }
+   ],
+   "lifts": {
+    "open": 9,
+    "total": 21,
+    "checkedAt": "2026-12-14T13:41:27.703026+01:00"
+   },
+   "avalanche": {
+    "level": 3,
+    "regionName": "Val d'Anniviers",
+    "validUntil": "2026-12-14T16:00:00Z"
+   }
+  },
+  {
+   "id": "saint-luc-chandolin",
+   "days": [
+    {
+     "date": "2026-12-14",
+     "state": "closed",
+     "fresh72Cm": 3.6,
+     "sunHours": 4.2,
+     "gustKmh": 23,
+     "tempC": -1.8,
+     "rainMm": 0,
+     "snowDepthCm": null,
+     "crowd": 1,
+     "score": null,
+     "stars": null,
+     "reasons": []
+    },
+    {
+     "date": "2026-12-15",
+     "state": "unknown",
+     "fresh72Cm": 3.2,
+     "sunHours": 6.3,
+     "gustKmh": 8,
+     "tempC": 4.2,
+     "rainMm": 0,
+     "snowDepthCm": null,
+     "crowd": 1,
+     "score": 71,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 6
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "state": "unknown",
+     "fresh72Cm": 3.2,
+     "sunHours": 6.1,
+     "gustKmh": 25,
+     "tempC": 2.6,
+     "rainMm": 0,
+     "snowDepthCm": null,
+     "crowd": 1,
+     "score": 75,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 6
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "state": "unknown",
+     "fresh72Cm": 0,
+     "sunHours": 4.8,
+     "gustKmh": 20,
+     "tempC": -0.8,
+     "rainMm": 0,
+     "snowDepthCm": null,
+     "crowd": 1,
+     "score": 71,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "quiet",
+       "good": true
+      },
+      {
+       "key": "littleSnow",
+       "good": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "state": "unknown",
+     "fresh72Cm": 0,
+     "sunHours": 4.9,
+     "gustKmh": 16,
+     "tempC": -3.2,
+     "rainMm": 0,
+     "snowDepthCm": null,
+     "crowd": 2,
+     "score": 66,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "littleSnow",
+       "good": false
+      },
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 5
+      }
+     ]
+    }
+   ],
+   "hourly": [
+    {
+     "date": "2026-12-15",
+     "hours": [
+      {
+       "hour": 8,
+       "stars": 2.5,
+       "score": 51,
+       "gustKmh": 8,
+       "sunMin": 0,
+       "tempC": 2
+      },
+      {
+       "hour": 9,
+       "stars": 3,
+       "score": 59,
+       "gustKmh": 8,
+       "sunMin": 18,
+       "tempC": 2
+      },
+      {
+       "hour": 10,
+       "stars": 3.5,
+       "score": 74,
+       "gustKmh": 7,
+       "sunMin": 60,
+       "tempC": 3
+      },
+      {
+       "hour": 11,
+       "stars": 3.5,
+       "score": 73,
+       "gustKmh": 5,
+       "sunMin": 60,
+       "tempC": 3
+      },
+      {
+       "hour": 12,
+       "stars": 3.5,
+       "score": 71,
+       "gustKmh": 5,
+       "sunMin": 60,
+       "tempC": 4
+      },
+      {
+       "hour": 13,
+       "stars": 3.5,
+       "score": 71,
+       "gustKmh": 3,
+       "sunMin": 60,
+       "tempC": 5
+      },
+      {
+       "hour": 14,
+       "stars": 3.5,
+       "score": 70,
+       "gustKmh": 3,
+       "sunMin": 60,
+       "tempC": 5
+      },
+      {
+       "hour": 15,
+       "stars": 3.5,
+       "score": 70,
+       "gustKmh": 4,
+       "sunMin": 58,
+       "tempC": 5
+      },
+      {
+       "hour": 16,
+       "stars": 2.5,
+       "score": 48,
+       "gustKmh": 5,
+       "sunMin": 3,
+       "tempC": 4
+      }
+     ],
+     "best": {
+      "from": 10,
+      "to": 16,
+      "allDay": false,
+      "note": null,
+      "noteHour": null
+     }
+    }
+   ],
+   "lifts": {
+    "open": 0,
+    "total": 16,
+    "checkedAt": "2026-12-14T13:41:27.703510+01:00"
+   },
+   "avalanche": {
+    "level": 3,
+    "regionName": "Val d'Anniviers",
+    "validUntil": "2026-12-14T16:00:00Z"
+   }
+  },
+  {
+   "id": "anzere",
+   "days": [
+    {
+     "date": "2026-12-14",
+     "state": "open",
+     "fresh72Cm": 4,
+     "sunHours": 0.1,
+     "gustKmh": 58,
+     "tempC": 0,
+     "rainMm": 0,
+     "snowDepthCm": 130,
+     "crowd": 1,
+     "score": 46,
+     "stars": 2.5,
+     "reasons": [
+      {
+       "key": "cloudy",
+       "good": false
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "state": "expected",
+     "fresh72Cm": 2.5,
+     "sunHours": 6.9,
+     "gustKmh": 15,
+     "tempC": 4.7,
+     "rainMm": 0,
+     "snowDepthCm": 130,
+     "crowd": 1,
+     "score": 70,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 7
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "state": "expected",
+     "fresh72Cm": 2.5,
+     "sunHours": 7,
+     "gustKmh": 36,
+     "tempC": 5.8,
+     "rainMm": 0,
+     "snowDepthCm": 130,
+     "crowd": 1,
+     "score": 67,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 7
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "state": "expected",
+     "fresh72Cm": 0,
+     "sunHours": 6.1,
+     "gustKmh": 26,
+     "tempC": 1.5,
+     "rainMm": 0,
+     "snowDepthCm": 130,
+     "crowd": 1,
+     "score": 73,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 6
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "state": "expected",
+     "fresh72Cm": 0,
+     "sunHours": 5.5,
+     "gustKmh": 34,
+     "tempC": -1,
+     "rainMm": 0,
+     "snowDepthCm": 130,
+     "crowd": 2,
+     "score": 67,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 6
+      },
+      {
+       "key": "littleSnow",
+       "good": false
+      }
+     ]
+    }
+   ],
+   "hourly": [
+    {
+     "date": "2026-12-14",
+     "hours": [
+      {
+       "hour": 8,
+       "stars": 2,
+       "score": 45,
+       "gustKmh": 59,
+       "sunMin": 0,
+       "tempC": -1
+      },
+      {
+       "hour": 9,
+       "stars": 2.5,
+       "score": 47,
+       "gustKmh": 52,
+       "sunMin": 0,
+       "tempC": -1
+      },
+      {
+       "hour": 10,
+       "stars": 2.5,
+       "score": 50,
+       "gustKmh": 45,
+       "sunMin": 0,
+       "tempC": 0
+      },
+      {
+       "hour": 11,
+       "stars": 2.5,
+       "score": 53,
+       "gustKmh": 39,
+       "sunMin": 0,
+       "tempC": -1
+      },
+      {
+       "hour": 12,
+       "stars": 2.5,
+       "score": 49,
+       "gustKmh": 48,
+       "sunMin": 0,
+       "tempC": 0
+      },
+      {
+       "hour": 13,
+       "stars": 2.5,
+       "score": 48,
+       "gustKmh": 58,
+       "sunMin": 5,
+       "tempC": 0
+      },
+      {
+       "hour": 14,
+       "stars": 2.5,
+       "score": 47,
+       "gustKmh": 52,
+       "sunMin": 0,
+       "tempC": 0
+      },
+      {
+       "hour": 15,
+       "stars": 2.5,
+       "score": 50,
+       "gustKmh": 42,
+       "sunMin": 0,
+       "tempC": 1
+      },
+      {
+       "hour": 16,
+       "stars": 2.5,
+       "score": 51,
+       "gustKmh": 37,
+       "sunMin": 0,
+       "tempC": 1
+      }
+     ],
+     "best": {
+      "from": 8,
+      "to": 17,
+      "allDay": true,
+      "note": null,
+      "noteHour": null
+     }
+    },
+    {
+     "date": "2026-12-15",
+     "hours": [
+      {
+       "hour": 8,
+       "stars": 2.5,
+       "score": 50,
+       "gustKmh": 18,
+       "sunMin": 5,
+       "tempC": 3
+      },
+      {
+       "hour": 9,
+       "stars": 3.5,
+       "score": 73,
+       "gustKmh": 15,
+       "sunMin": 60,
+       "tempC": 3
+      },
+      {
+       "hour": 10,
+       "stars": 3.5,
+       "score": 72,
+       "gustKmh": 12,
+       "sunMin": 60,
+       "tempC": 4
+      },
+      {
+       "hour": 11,
+       "stars": 3.5,
+       "score": 71,
+       "gustKmh": 9,
+       "sunMin": 60,
+       "tempC": 4
+      },
+      {
+       "hour": 12,
+       "stars": 3.5,
+       "score": 70,
+       "gustKmh": 5,
+       "sunMin": 60,
+       "tempC": 5
+      },
+      {
+       "hour": 13,
+       "stars": 3.5,
+       "score": 70,
+       "gustKmh": 4,
+       "sunMin": 60,
+       "tempC": 5
+      },
+      {
+       "hour": 14,
+       "stars": 3.5,
+       "score": 69,
+       "gustKmh": 5,
+       "sunMin": 60,
+       "tempC": 5
+      },
+      {
+       "hour": 15,
+       "stars": 3.5,
+       "score": 69,
+       "gustKmh": 8,
+       "sunMin": 56,
+       "tempC": 5
+      },
+      {
+       "hour": 16,
+       "stars": 2,
+       "score": 44,
+       "gustKmh": 12,
+       "sunMin": 1,
+       "tempC": 6
+      }
+     ],
+     "best": {
+      "from": 9,
+      "to": 16,
+      "allDay": false,
+      "note": null,
+      "noteHour": null
+     }
+    }
+   ],
+   "lifts": {
+    "open": 6,
+    "total": 12,
+    "checkedAt": "2026-12-14T13:41:27.702698+01:00"
+   },
+   "avalanche": {
+    "level": 3,
+    "regionName": "Montana",
+    "validUntil": "2026-12-14T16:00:00Z"
+   }
+  },
+  {
+   "id": "leukerbad",
+   "days": [
+    {
+     "date": "2026-12-14",
+     "state": "open",
+     "fresh72Cm": 1.8,
+     "sunHours": 2.2,
+     "gustKmh": 39,
+     "tempC": 0.1,
+     "rainMm": 0,
+     "snowDepthCm": 125,
+     "crowd": 1,
+     "score": 59,
+     "stars": 3,
+     "reasons": [
+      {
+       "key": "quiet",
+       "good": true
+      },
+      {
+       "key": "littleSnow",
+       "good": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "state": "expected",
+     "fresh72Cm": 1.1,
+     "sunHours": 6.9,
+     "gustKmh": 12,
+     "tempC": 5.6,
+     "rainMm": 0,
+     "snowDepthCm": 125,
+     "crowd": 1,
+     "score": 67,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 7
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "state": "expected",
+     "fresh72Cm": 1.1,
+     "sunHours": 6.4,
+     "gustKmh": 25,
+     "tempC": 4.9,
+     "rainMm": 0,
+     "snowDepthCm": 125,
+     "crowd": 1,
+     "score": 68,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 6
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "state": "expected",
+     "fresh72Cm": 0,
+     "sunHours": 6.4,
+     "gustKmh": 32,
+     "tempC": 1.3,
+     "rainMm": 0,
+     "snowDepthCm": 125,
+     "crowd": 1,
+     "score": 73,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 6
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "state": "expected",
+     "fresh72Cm": 0,
+     "sunHours": 4,
+     "gustKmh": 49,
+     "tempC": -0.8,
+     "rainMm": 0,
+     "snowDepthCm": 125,
+     "crowd": 2,
+     "score": 56,
+     "stars": 3,
+     "reasons": [
+      {
+       "key": "littleSnow",
+       "good": false
+      },
+      {
+       "key": "goodTemp",
+       "good": true,
+       "value": -1
+      }
+     ]
+    }
+   ],
+   "hourly": [
+    {
+     "date": "2026-12-14",
+     "hours": [
+      {
+       "hour": 8,
+       "stars": 2.5,
+       "score": 50,
+       "gustKmh": 41,
+       "sunMin": 1,
+       "tempC": -2
+      },
+      {
+       "hour": 9,
+       "stars": 3.5,
+       "score": 66,
+       "gustKmh": 39,
+       "sunMin": 32,
+       "tempC": -2
+      },
+      {
+       "hour": 10,
+       "stars": 3,
+       "score": 58,
+       "gustKmh": 36,
+       "sunMin": 15,
+       "tempC": -1
+      },
+      {
+       "hour": 11,
+       "stars": 3.5,
+       "score": 73,
+       "gustKmh": 35,
+       "sunMin": 44,
+       "tempC": -1
+      },
+      {
+       "hour": 12,
+       "stars": 2.5,
+       "score": 53,
+       "gustKmh": 37,
+       "sunMin": 4,
+       "tempC": 0
+      },
+      {
+       "hour": 13,
+       "stars": 3.5,
+       "score": 66,
+       "gustKmh": 39,
+       "sunMin": 35,
+       "tempC": 0
+      },
+      {
+       "hour": 14,
+       "stars": 2.5,
+       "score": 50,
+       "gustKmh": 35,
+       "sunMin": 0,
+       "tempC": 1
+      },
+      {
+       "hour": 15,
+       "stars": 2.5,
+       "score": 51,
+       "gustKmh": 29,
+       "sunMin": 0,
+       "tempC": 1
+      },
+      {
+       "hour": 16,
+       "stars": 2.5,
+       "score": 51,
+       "gustKmh": 29,
+       "sunMin": 0,
+       "tempC": 1
+      }
+     ],
+     "best": {
+      "from": 9,
+      "to": 12,
+      "allDay": false,
+      "note": "cloudAfter",
+      "noteHour": 14
+     }
+    },
+    {
+     "date": "2026-12-15",
+     "hours": [
+      {
+       "hour": 8,
+       "stars": 2.5,
+       "score": 49,
+       "gustKmh": 13,
+       "sunMin": 5,
+       "tempC": 3
+      },
+      {
+       "hour": 9,
+       "stars": 3.5,
+       "score": 71,
+       "gustKmh": 12,
+       "sunMin": 60,
+       "tempC": 3
+      },
+      {
+       "hour": 10,
+       "stars": 3.5,
+       "score": 70,
+       "gustKmh": 9,
+       "sunMin": 60,
+       "tempC": 4
+      },
+      {
+       "hour": 11,
+       "stars": 3.5,
+       "score": 69,
+       "gustKmh": 6,
+       "sunMin": 60,
+       "tempC": 4
+      },
+      {
+       "hour": 12,
+       "stars": 3.5,
+       "score": 67,
+       "gustKmh": 5,
+       "sunMin": 60,
+       "tempC": 6
+      },
+      {
+       "hour": 13,
+       "stars": 3.5,
+       "score": 67,
+       "gustKmh": 2,
+       "sunMin": 60,
+       "tempC": 6
+      },
+      {
+       "hour": 14,
+       "stars": 3.5,
+       "score": 67,
+       "gustKmh": 2,
+       "sunMin": 60,
+       "tempC": 7
+      },
+      {
+       "hour": 15,
+       "stars": 3.5,
+       "score": 67,
+       "gustKmh": 4,
+       "sunMin": 52,
+       "tempC": 6
+      },
+      {
+       "hour": 16,
+       "stars": 2,
+       "score": 42,
+       "gustKmh": 5,
+       "sunMin": 0,
+       "tempC": 6
+      }
+     ],
+     "best": {
+      "from": 9,
+      "to": 16,
+      "allDay": false,
+      "note": null,
+      "noteHour": null
+     }
+    }
+   ],
+   "lifts": {
+    "open": 5,
+    "total": 7,
+    "checkedAt": "2026-12-14T13:41:27.703265+01:00"
+   },
+   "avalanche": {
+    "level": 3,
+    "regionName": "Leukerbad - Lötschental",
+    "validUntil": "2026-12-14T16:00:00Z"
+   }
+  },
+  {
+   "id": "belalp",
+   "days": [
+    {
+     "date": "2026-12-14",
+     "state": "open",
+     "fresh72Cm": 5.4,
+     "sunHours": 1.5,
+     "gustKmh": 98,
+     "tempC": 0.4,
+     "rainMm": 0.5,
+     "snowDepthCm": 102,
+     "crowd": 1,
+     "score": 48,
+     "stars": 1.5,
+     "reasons": [
+      {
+       "key": "liftsMayClose",
+       "good": false,
+       "value": 98
+      },
+      {
+       "key": "rain",
+       "good": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "state": "expected",
+     "fresh72Cm": 3.2,
+     "sunHours": 6.9,
+     "gustKmh": 8,
+     "tempC": 3.7,
+     "rainMm": 0,
+     "snowDepthCm": 102,
+     "crowd": 1,
+     "score": 72,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 7
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "state": "expected",
+     "fresh72Cm": 3.2,
+     "sunHours": 6.9,
+     "gustKmh": 36,
+     "tempC": 3.8,
+     "rainMm": 0,
+     "snowDepthCm": 102,
+     "crowd": 1,
+     "score": 70,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 7
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "state": "expected",
+     "fresh72Cm": 0,
+     "sunHours": 5.7,
+     "gustKmh": 44,
+     "tempC": -1.1,
+     "rainMm": 0,
+     "snowDepthCm": 102,
+     "crowd": 1,
+     "score": 70,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 6
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "state": "expected",
+     "fresh72Cm": 1.3,
+     "sunHours": 0.4,
+     "gustKmh": 57,
+     "tempC": -3.3,
+     "rainMm": 0,
+     "snowDepthCm": 102,
+     "crowd": 1,
+     "score": 44,
+     "stars": 2,
+     "reasons": [
+      {
+       "key": "cloudy",
+       "good": false
+      },
+      {
+       "key": "littleSnow",
+       "good": false
+      }
+     ]
+    }
+   ],
+   "hourly": [
+    {
+     "date": "2026-12-14",
+     "hours": [
+      {
+       "hour": 8,
+       "stars": 1.5,
+       "score": 42,
+       "gustKmh": 106,
+       "sunMin": 0,
+       "tempC": -3
+      },
+      {
+       "hour": 9,
+       "stars": 1.5,
+       "score": 42,
+       "gustKmh": 98,
+       "sunMin": 0,
+       "tempC": -3
+      },
+      {
+       "hour": 10,
+       "stars": 1.5,
+       "score": 60,
+       "gustKmh": 89,
+       "sunMin": 37,
+       "tempC": -1
+      },
+      {
+       "hour": 11,
+       "stars": 1.5,
+       "score": 59,
+       "gustKmh": 90,
+       "sunMin": 35,
+       "tempC": 0
+      },
+      {
+       "hour": 12,
+       "stars": 1.5,
+       "score": 48,
+       "gustKmh": 88,
+       "sunMin": 11,
+       "tempC": 0
+      },
+      {
+       "hour": 13,
+       "stars": 1.5,
+       "score": 42,
+       "gustKmh": 85,
+       "sunMin": 5,
+       "tempC": 1
+      },
+      {
+       "hour": 14,
+       "stars": 2,
+       "score": 40,
+       "gustKmh": 79,
+       "sunMin": 0,
+       "tempC": 1
+      },
+      {
+       "hour": 15,
+       "stars": 2,
+       "score": 41,
+       "gustKmh": 75,
+       "sunMin": 0,
+       "tempC": 1
+      },
+      {
+       "hour": 16,
+       "stars": 2,
+       "score": 41,
+       "gustKmh": 77,
+       "sunMin": 0,
+       "tempC": 1
+      }
+     ],
+     "best": {
+      "from": 8,
+      "to": 17,
+      "allDay": true,
+      "note": null,
+      "noteHour": null
+     }
+    },
+    {
+     "date": "2026-12-15",
+     "hours": [
+      {
+       "hour": 8,
+       "stars": 2.5,
+       "score": 55,
+       "gustKmh": 10,
+       "sunMin": 3,
+       "tempC": 1
+      },
+      {
+       "hour": 9,
+       "stars": 4,
+       "score": 76,
+       "gustKmh": 8,
+       "sunMin": 58,
+       "tempC": 2
+      },
+      {
+       "hour": 10,
+       "stars": 3.5,
+       "score": 75,
+       "gustKmh": 5,
+       "sunMin": 60,
+       "tempC": 3
+      },
+      {
+       "hour": 11,
+       "stars": 3.5,
+       "score": 75,
+       "gustKmh": 4,
+       "sunMin": 60,
+       "tempC": 3
+      },
+      {
+       "hour": 12,
+       "stars": 3.5,
+       "score": 73,
+       "gustKmh": 3,
+       "sunMin": 60,
+       "tempC": 3
+      },
+      {
+       "hour": 13,
+       "stars": 3.5,
+       "score": 72,
+       "gustKmh": 3,
+       "sunMin": 60,
+       "tempC": 4
+      },
+      {
+       "hour": 14,
+       "stars": 3.5,
+       "score": 71,
+       "gustKmh": 1,
+       "sunMin": 60,
+       "tempC": 5
+      },
+      {
+       "hour": 15,
+       "stars": 3.5,
+       "score": 70,
+       "gustKmh": 4,
+       "sunMin": 53,
+       "tempC": 5
+      },
+      {
+       "hour": 16,
+       "stars": 2.5,
+       "score": 46,
+       "gustKmh": 7,
+       "sunMin": 0,
+       "tempC": 5
+      }
+     ],
+     "best": {
+      "from": 9,
+      "to": 16,
+      "allDay": false,
+      "note": null,
+      "noteHour": null
+     }
+    }
+   ],
+   "lifts": {
+    "open": 7,
+    "total": 10,
+    "checkedAt": "2026-12-14T13:41:27.702735+01:00"
+   },
+   "avalanche": {
+    "level": 3,
+    "regionName": "Riederalp",
+    "validUntil": "2026-12-14T16:00:00Z"
+   }
+  },
+  {
+   "id": "lauchernalp",
+   "days": [
+    {
+     "date": "2026-12-14",
+     "state": "open",
+     "fresh72Cm": 9.1,
+     "sunHours": 5.9,
+     "gustKmh": 74,
+     "tempC": -1.4,
+     "rainMm": 0,
+     "snowDepthCm": 155,
+     "crowd": 1,
+     "score": 72,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 6
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "state": "expected",
+     "fresh72Cm": 5.6,
+     "sunHours": 6.3,
+     "gustKmh": 18,
+     "tempC": 4.8,
+     "rainMm": 0,
+     "snowDepthCm": 155,
+     "crowd": 1,
+     "score": 73,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 6
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "state": "expected",
+     "fresh72Cm": 5.3,
+     "sunHours": 7,
+     "gustKmh": 56,
+     "tempC": 2.5,
+     "rainMm": 0,
+     "snowDepthCm": 155,
+     "crowd": 1,
+     "score": 68,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 7
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "state": "expected",
+     "fresh72Cm": 0.4,
+     "sunHours": 5.1,
+     "gustKmh": 64,
+     "tempC": -0.5,
+     "rainMm": 0,
+     "snowDepthCm": 155,
+     "crowd": 1,
+     "score": 60,
+     "stars": 3,
+     "reasons": [
+      {
+       "key": "quiet",
+       "good": true
+      },
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 5
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "state": "expected",
+     "fresh72Cm": 0.1,
+     "sunHours": 5.2,
+     "gustKmh": 67,
+     "tempC": -3.1,
+     "rainMm": 0,
+     "snowDepthCm": 155,
+     "crowd": 1,
+     "score": 59,
+     "stars": 3,
+     "reasons": [
+      {
+       "key": "quiet",
+       "good": true
+      },
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 5
+      }
+     ]
+    }
+   ],
+   "hourly": [
+    {
+     "date": "2026-12-14",
+     "hours": [
+      {
+       "hour": 8,
+       "stars": 1.5,
+       "score": 47,
+       "gustKmh": 83,
+       "sunMin": 0,
+       "tempC": -4
+      },
+      {
+       "hour": 9,
+       "stars": 3.5,
+       "score": 69,
+       "gustKmh": 74,
+       "sunMin": 45,
+       "tempC": -4
+      },
+      {
+       "hour": 10,
+       "stars": 3.5,
+       "score": 74,
+       "gustKmh": 65,
+       "sunMin": 60,
+       "tempC": -2
+      },
+      {
+       "hour": 11,
+       "stars": 3.5,
+       "score": 75,
+       "gustKmh": 62,
+       "sunMin": 60,
+       "tempC": -2
+      },
+      {
+       "hour": 12,
+       "stars": 3.5,
+       "score": 73,
+       "gustKmh": 68,
+       "sunMin": 60,
+       "tempC": -1
+      },
+      {
+       "hour": 13,
+       "stars": 3.5,
+       "score": 72,
+       "gustKmh": 73,
+       "sunMin": 60,
+       "tempC": -1
+      },
+      {
+       "hour": 14,
+       "stars": 3.5,
+       "score": 73,
+       "gustKmh": 67,
+       "sunMin": 60,
+       "tempC": -1
+      },
+      {
+       "hour": 15,
+       "stars": 2.5,
+       "score": 54,
+       "gustKmh": 61,
+       "sunMin": 7,
+       "tempC": -1
+      },
+      {
+       "hour": 16,
+       "stars": 2.5,
+       "score": 53,
+       "gustKmh": 54,
+       "sunMin": 0,
+       "tempC": -2
+      }
+     ],
+     "best": {
+      "from": 9,
+      "to": 15,
+      "allDay": false,
+      "note": null,
+      "noteHour": null
+     }
+    },
+    {
+     "date": "2026-12-15",
+     "hours": [
+      {
+       "hour": 8,
+       "stars": 2.5,
+       "score": 52,
+       "gustKmh": 21,
+       "sunMin": 0,
+       "tempC": 3
+      },
+      {
+       "hour": 9,
+       "stars": 3.5,
+       "score": 74,
+       "gustKmh": 18,
+       "sunMin": 44,
+       "tempC": 3
+      },
+      {
+       "hour": 10,
+       "stars": 4,
+       "score": 76,
+       "gustKmh": 14,
+       "sunMin": 60,
+       "tempC": 3
+      },
+      {
+       "hour": 11,
+       "stars": 3.5,
+       "score": 75,
+       "gustKmh": 10,
+       "sunMin": 60,
+       "tempC": 4
+      },
+      {
+       "hour": 12,
+       "stars": 3.5,
+       "score": 73,
+       "gustKmh": 7,
+       "sunMin": 60,
+       "tempC": 5
+      },
+      {
+       "hour": 13,
+       "stars": 3.5,
+       "score": 73,
+       "gustKmh": 4,
+       "sunMin": 60,
+       "tempC": 5
+      },
+      {
+       "hour": 14,
+       "stars": 3.5,
+       "score": 73,
+       "gustKmh": 4,
+       "sunMin": 60,
+       "tempC": 6
+      },
+      {
+       "hour": 15,
+       "stars": 3,
+       "score": 64,
+       "gustKmh": 7,
+       "sunMin": 34,
+       "tempC": 6
+      },
+      {
+       "hour": 16,
+       "stars": 2.5,
+       "score": 48,
+       "gustKmh": 9,
+       "sunMin": 0,
+       "tempC": 5
+      }
+     ],
+     "best": {
+      "from": 9,
+      "to": 15,
+      "allDay": false,
+      "note": null,
+      "noteHour": null
+     }
+    }
+   ],
+   "lifts": {
+    "open": 6,
+    "total": 7,
+    "checkedAt": "2026-12-14T13:41:27.703170+01:00"
+   },
+   "avalanche": {
+    "level": 3,
+    "regionName": "Leukerbad - Lötschental",
+    "validUntil": "2026-12-14T16:00:00Z"
+   }
+  },
+  {
+   "id": "graechen",
+   "days": [
+    {
+     "date": "2026-12-14",
+     "state": "open",
+     "fresh72Cm": 0.1,
+     "sunHours": 3.6,
+     "gustKmh": 55,
+     "tempC": -0.1,
+     "rainMm": 0,
+     "snowDepthCm": 40,
+     "crowd": 1,
+     "score": 57,
+     "stars": 3,
+     "reasons": [
+      {
+       "key": "quiet",
+       "good": true
+      },
+      {
+       "key": "littleSnow",
+       "good": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "state": "expected",
+     "fresh72Cm": 0.1,
+     "sunHours": 5.1,
+     "gustKmh": 10,
+     "tempC": 3.2,
+     "rainMm": 0,
+     "snowDepthCm": 40,
+     "crowd": 1,
+     "score": 66,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "quiet",
+       "good": true
+      },
+      {
+       "key": "littleSnow",
+       "good": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "state": "expected",
+     "fresh72Cm": 0.1,
+     "sunHours": 6.6,
+     "gustKmh": 38,
+     "tempC": 0.9,
+     "rainMm": 0,
+     "snowDepthCm": 40,
+     "crowd": 1,
+     "score": 71,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 7
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "state": "expected",
+     "fresh72Cm": 0,
+     "sunHours": 4.4,
+     "gustKmh": 26,
+     "tempC": -2.5,
+     "rainMm": 0,
+     "snowDepthCm": 40,
+     "crowd": 1,
+     "score": 69,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "quiet",
+       "good": true
+      },
+      {
+       "key": "littleSnow",
+       "good": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "state": "expected",
+     "fresh72Cm": 0.7,
+     "sunHours": 4.4,
+     "gustKmh": 45,
+     "tempC": -3.9,
+     "rainMm": 0,
+     "snowDepthCm": 40,
+     "crowd": 2,
+     "score": 60,
+     "stars": 3,
+     "reasons": [
+      {
+       "key": "littleSnow",
+       "good": false
+      },
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 4
+      }
+     ]
+    }
+   ],
+   "hourly": [
+    {
+     "date": "2026-12-14",
+     "hours": [
+      {
+       "hour": 8,
+       "stars": 2,
+       "score": 39,
+       "gustKmh": 62,
+       "sunMin": 0,
+       "tempC": -2
+      },
+      {
+       "hour": 9,
+       "stars": 2,
+       "score": 42,
+       "gustKmh": 55,
+       "sunMin": 0,
+       "tempC": -2
+      },
+      {
+       "hour": 10,
+       "stars": 2.5,
+       "score": 47,
+       "gustKmh": 48,
+       "sunMin": 5,
+       "tempC": -1
+      },
+      {
+       "hour": 11,
+       "stars": 3.5,
+       "score": 70,
+       "gustKmh": 46,
+       "sunMin": 60,
+       "tempC": -1
+      },
+      {
+       "hour": 12,
+       "stars": 3.5,
+       "score": 73,
+       "gustKmh": 38,
+       "sunMin": 60,
+       "tempC": 0
+      },
+      {
+       "hour": 13,
+       "stars": 4,
+       "score": 75,
+       "gustKmh": 30,
+       "sunMin": 60,
+       "tempC": 0
+      },
+      {
+       "hour": 14,
+       "stars": 3,
+       "score": 64,
+       "gustKmh": 32,
+       "sunMin": 30,
+       "tempC": 1
+      },
+      {
+       "hour": 15,
+       "stars": 2.5,
+       "score": 46,
+       "gustKmh": 39,
+       "sunMin": 0,
+       "tempC": 1
+      },
+      {
+       "hour": 16,
+       "stars": 2.5,
+       "score": 48,
+       "gustKmh": 39,
+       "sunMin": 0,
+       "tempC": 0
+      }
+     ],
+     "best": {
+      "from": 11,
+      "to": 14,
+      "allDay": false,
+      "note": null,
+      "noteHour": null
+     }
+    },
+    {
+     "date": "2026-12-15",
+     "hours": [
+      {
+       "hour": 8,
+       "stars": 2.5,
+       "score": 48,
+       "gustKmh": 10,
+       "sunMin": 0,
+       "tempC": 2
+      },
+      {
+       "hour": 9,
+       "stars": 2.5,
+       "score": 53,
+       "gustKmh": 10,
+       "sunMin": 12,
+       "tempC": 2
+      },
+      {
+       "hour": 10,
+       "stars": 2.5,
+       "score": 49,
+       "gustKmh": 8,
+       "sunMin": 4,
+       "tempC": 2
+      },
+      {
+       "hour": 11,
+       "stars": 3.5,
+       "score": 71,
+       "gustKmh": 8,
+       "sunMin": 60,
+       "tempC": 3
+      },
+      {
+       "hour": 12,
+       "stars": 3.5,
+       "score": 71,
+       "gustKmh": 8,
+       "sunMin": 60,
+       "tempC": 3
+      },
+      {
+       "hour": 13,
+       "stars": 3.5,
+       "score": 70,
+       "gustKmh": 9,
+       "sunMin": 60,
+       "tempC": 3
+      },
+      {
+       "hour": 14,
+       "stars": 3.5,
+       "score": 69,
+       "gustKmh": 9,
+       "sunMin": 60,
+       "tempC": 4
+      },
+      {
+       "hour": 15,
+       "stars": 3.5,
+       "score": 67,
+       "gustKmh": 5,
+       "sunMin": 48,
+       "tempC": 4
+      },
+      {
+       "hour": 16,
+       "stars": 2,
+       "score": 43,
+       "gustKmh": 3,
+       "sunMin": 0,
+       "tempC": 4
+      }
+     ],
+     "best": {
+      "from": 11,
+      "to": 16,
+      "allDay": false,
+      "note": null,
+      "noteHour": null
+     }
+    }
+   ],
+   "lifts": {
+    "open": 2,
+    "total": 12,
+    "checkedAt": "2026-12-14T13:41:27.703013+01:00"
+   },
+   "avalanche": {
+    "level": 3,
+    "regionName": "Lower Visp valleys",
+    "validUntil": "2026-12-14T16:00:00Z"
+   }
+  },
+  {
+   "id": "champery",
+   "days": [
+    {
+     "date": "2026-12-14",
+     "state": "open",
+     "fresh72Cm": 4.4,
+     "sunHours": 4.6,
+     "gustKmh": 16,
+     "tempC": 1.1,
+     "rainMm": 0,
+     "snowDepthCm": 84,
+     "crowd": 1,
+     "score": 73,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "quiet",
+       "good": true
+      },
+      {
+       "key": "calm",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "state": "expected",
+     "fresh72Cm": 3.3,
+     "sunHours": 6.7,
+     "gustKmh": 19,
+     "tempC": 5.9,
+     "rainMm": 0,
+     "snowDepthCm": 84,
+     "crowd": 1,
+     "score": 70,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 7
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "state": "expected",
+     "fresh72Cm": 3.3,
+     "sunHours": 6.8,
+     "gustKmh": 52,
+     "tempC": 8,
+     "rainMm": 0,
+     "snowDepthCm": 84,
+     "crowd": 1,
+     "score": 62,
+     "stars": 3,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 7
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "state": "expected",
+     "fresh72Cm": 0,
+     "sunHours": 5.4,
+     "gustKmh": 26,
+     "tempC": 3.9,
+     "rainMm": 0,
+     "snowDepthCm": 84,
+     "crowd": 1,
+     "score": 66,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 5
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "state": "expected",
+     "fresh72Cm": 0,
+     "sunHours": 6.2,
+     "gustKmh": 23,
+     "tempC": 2.4,
+     "rainMm": 0,
+     "snowDepthCm": 84,
+     "crowd": 2,
+     "score": 66,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 6
+      },
+      {
+       "key": "littleSnow",
+       "good": false
+      }
+     ]
+    }
+   ],
+   "hourly": [
+    {
+     "date": "2026-12-14",
+     "hours": [
+      {
+       "hour": 8,
+       "stars": 3,
+       "score": 56,
+       "gustKmh": 17,
+       "sunMin": 0,
+       "tempC": -1
+      },
+      {
+       "hour": 9,
+       "stars": 3.5,
+       "score": 68,
+       "gustKmh": 16,
+       "sunMin": 25,
+       "tempC": -1
+      },
+      {
+       "hour": 10,
+       "stars": 4,
+       "score": 78,
+       "gustKmh": 14,
+       "sunMin": 44,
+       "tempC": 0
+      },
+      {
+       "hour": 11,
+       "stars": 4,
+       "score": 77,
+       "gustKmh": 14,
+       "sunMin": 44,
+       "tempC": 0
+      },
+      {
+       "hour": 12,
+       "stars": 4,
+       "score": 76,
+       "gustKmh": 15,
+       "sunMin": 45,
+       "tempC": 1
+      },
+      {
+       "hour": 13,
+       "stars": 4,
+       "score": 78,
+       "gustKmh": 15,
+       "sunMin": 60,
+       "tempC": 2
+      },
+      {
+       "hour": 14,
+       "stars": 4,
+       "score": 78,
+       "gustKmh": 12,
+       "sunMin": 55,
+       "tempC": 2
+      },
+      {
+       "hour": 15,
+       "stars": 2.5,
+       "score": 53,
+       "gustKmh": 13,
+       "sunMin": 0,
+       "tempC": 2
+      },
+      {
+       "hour": 16,
+       "stars": 2.5,
+       "score": 53,
+       "gustKmh": 8,
+       "sunMin": 0,
+       "tempC": 2
+      }
+     ],
+     "best": {
+      "from": 10,
+      "to": 15,
+      "allDay": false,
+      "note": null,
+      "noteHour": null
+     }
+    },
+    {
+     "date": "2026-12-15",
+     "hours": [
+      {
+       "hour": 8,
+       "stars": 2.5,
+       "score": 53,
+       "gustKmh": 23,
+       "sunMin": 0,
+       "tempC": 1
+      },
+      {
+       "hour": 9,
+       "stars": 4,
+       "score": 76,
+       "gustKmh": 19,
+       "sunMin": 49,
+       "tempC": 1
+      },
+      {
+       "hour": 10,
+       "stars": 3.5,
+       "score": 74,
+       "gustKmh": 17,
+       "sunMin": 60,
+       "tempC": 3
+      },
+      {
+       "hour": 11,
+       "stars": 3.5,
+       "score": 70,
+       "gustKmh": 10,
+       "sunMin": 60,
+       "tempC": 6
+      },
+      {
+       "hour": 12,
+       "stars": 3.5,
+       "score": 70,
+       "gustKmh": 3,
+       "sunMin": 60,
+       "tempC": 6
+      },
+      {
+       "hour": 13,
+       "stars": 3.5,
+       "score": 70,
+       "gustKmh": 6,
+       "sunMin": 60,
+       "tempC": 7
+      },
+      {
+       "hour": 14,
+       "stars": 3.5,
+       "score": 70,
+       "gustKmh": 12,
+       "sunMin": 60,
+       "tempC": 7
+      },
+      {
+       "hour": 15,
+       "stars": 3.5,
+       "score": 70,
+       "gustKmh": 17,
+       "sunMin": 54,
+       "tempC": 7
+      },
+      {
+       "hour": 16,
+       "stars": 2,
+       "score": 45,
+       "gustKmh": 23,
+       "sunMin": 0,
+       "tempC": 6
+      }
+     ],
+     "best": {
+      "from": 9,
+      "to": 16,
+      "allDay": false,
+      "note": null,
+      "noteHour": null
+     }
+    }
+   ],
+   "lifts": {
+    "open": 6,
+    "total": 15,
+    "checkedAt": "2026-12-14T13:41:27.702808+01:00"
+   },
+   "avalanche": {
+    "level": 3,
+    "regionName": "Monthey - Val d'Illiez",
+    "validUntil": "2026-12-14T16:00:00Z"
+   }
+  },
+  {
+   "id": "morgins",
+   "days": [
+    {
+     "date": "2026-12-14",
+     "state": "closed",
+     "fresh72Cm": 3.6,
+     "sunHours": 4.5,
+     "gustKmh": 9,
+     "tempC": 1.1,
+     "rainMm": 0,
+     "snowDepthCm": null,
+     "crowd": 1,
+     "score": null,
+     "stars": null,
+     "reasons": []
+    },
+    {
+     "date": "2026-12-15",
+     "state": "unknown",
+     "fresh72Cm": 2.9,
+     "sunHours": 6.2,
+     "gustKmh": 13,
+     "tempC": 5,
+     "rainMm": 0,
+     "snowDepthCm": null,
+     "crowd": 1,
+     "score": 69,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 6
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "state": "unknown",
+     "fresh72Cm": 2.9,
+     "sunHours": 6.8,
+     "gustKmh": 52,
+     "tempC": 8.1,
+     "rainMm": 0,
+     "snowDepthCm": null,
+     "crowd": 1,
+     "score": 61,
+     "stars": 3,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 7
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "state": "unknown",
+     "fresh72Cm": 0,
+     "sunHours": 5.4,
+     "gustKmh": 26,
+     "tempC": 4.1,
+     "rainMm": 0,
+     "snowDepthCm": null,
+     "crowd": 1,
+     "score": 65,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 5
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "state": "unknown",
+     "fresh72Cm": 0,
+     "sunHours": 6.2,
+     "gustKmh": 23,
+     "tempC": 2.6,
+     "rainMm": 0,
+     "snowDepthCm": null,
+     "crowd": 2,
+     "score": 66,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 6
+      },
+      {
+       "key": "littleSnow",
+       "good": false
+      }
+     ]
+    }
+   ],
+   "hourly": [
+    {
+     "date": "2026-12-15",
+     "hours": [
+      {
+       "hour": 8,
+       "stars": 2.5,
+       "score": 51,
+       "gustKmh": 14,
+       "sunMin": 0,
+       "tempC": 2
+      },
+      {
+       "hour": 9,
+       "stars": 3.5,
+       "score": 71,
+       "gustKmh": 13,
+       "sunMin": 40,
+       "tempC": 2
+      },
+      {
+       "hour": 10,
+       "stars": 3.5,
+       "score": 73,
+       "gustKmh": 10,
+       "sunMin": 60,
+       "tempC": 3
+      },
+      {
+       "hour": 11,
+       "stars": 3.5,
+       "score": 71,
+       "gustKmh": 6,
+       "sunMin": 60,
+       "tempC": 4
+      },
+      {
+       "hour": 12,
+       "stars": 3.5,
+       "score": 70,
+       "gustKmh": 2,
+       "sunMin": 60,
+       "tempC": 5
+      },
+      {
+       "hour": 13,
+       "stars": 3.5,
+       "score": 69,
+       "gustKmh": 3,
+       "sunMin": 60,
+       "tempC": 6
+      },
+      {
+       "hour": 14,
+       "stars": 3.5,
+       "score": 69,
+       "gustKmh": 7,
+       "sunMin": 60,
+       "tempC": 6
+      },
+      {
+       "hour": 15,
+       "stars": 3,
+       "score": 61,
+       "gustKmh": 9,
+       "sunMin": 34,
+       "tempC": 6
+      },
+      {
+       "hour": 16,
+       "stars": 2,
+       "score": 44,
+       "gustKmh": 9,
+       "sunMin": 0,
+       "tempC": 6
+      }
+     ],
+     "best": {
+      "from": 9,
+      "to": 15,
+      "allDay": false,
+      "note": null,
+      "noteHour": null
+     }
+    }
+   ],
+   "lifts": {
+    "open": 0,
+    "total": 17,
+    "checkedAt": "2026-12-14T13:41:27.703346+01:00"
+   },
+   "avalanche": {
+    "level": 3,
+    "regionName": "Monthey - Val d'Illiez",
+    "validUntil": "2026-12-14T16:00:00Z"
+   }
+  },
+  {
+   "id": "ovronnaz",
+   "days": [
+    {
+     "date": "2026-12-14",
+     "state": "open",
+     "fresh72Cm": 13.3,
+     "sunHours": 5.7,
+     "gustKmh": 53,
+     "tempC": 2.5,
+     "rainMm": 0,
+     "snowDepthCm": 110,
+     "crowd": 1,
+     "score": 77,
+     "stars": 4,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 6
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "state": "expected",
+     "fresh72Cm": 4.3,
+     "sunHours": 5.9,
+     "gustKmh": 13,
+     "tempC": 6,
+     "rainMm": 0,
+     "snowDepthCm": 110,
+     "crowd": 1,
+     "score": 71,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 6
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "state": "expected",
+     "fresh72Cm": 4.3,
+     "sunHours": 7,
+     "gustKmh": 26,
+     "tempC": 6.4,
+     "rainMm": 0,
+     "snowDepthCm": 110,
+     "crowd": 1,
+     "score": 71,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 7
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "state": "expected",
+     "fresh72Cm": 0,
+     "sunHours": 6.6,
+     "gustKmh": 36,
+     "tempC": 2.7,
+     "rainMm": 0,
+     "snowDepthCm": 110,
+     "crowd": 1,
+     "score": 68,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 7
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "state": "expected",
+     "fresh72Cm": 0,
+     "sunHours": 2.9,
+     "gustKmh": 38,
+     "tempC": 0.1,
+     "rainMm": 0,
+     "snowDepthCm": 110,
+     "crowd": 2,
+     "score": 55,
+     "stars": 2.5,
+     "reasons": [
+      {
+       "key": "littleSnow",
+       "good": false
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    }
+   ],
+   "hourly": [
+    {
+     "date": "2026-12-14",
+     "hours": [
+      {
+       "hour": 8,
+       "stars": 3.5,
+       "score": 68,
+       "gustKmh": 43,
+       "sunMin": 12,
+       "tempC": 0
+      },
+      {
+       "hour": 9,
+       "stars": 4.5,
+       "score": 87,
+       "gustKmh": 42,
+       "sunMin": 59,
+       "tempC": 0
+      },
+      {
+       "hour": 10,
+       "stars": 4,
+       "score": 84,
+       "gustKmh": 42,
+       "sunMin": 48,
+       "tempC": 1
+      },
+      {
+       "hour": 11,
+       "stars": 4.5,
+       "score": 87,
+       "gustKmh": 36,
+       "sunMin": 60,
+       "tempC": 1
+      },
+      {
+       "hour": 12,
+       "stars": 4,
+       "score": 82,
+       "gustKmh": 45,
+       "sunMin": 60,
+       "tempC": 2
+      },
+      {
+       "hour": 13,
+       "stars": 4,
+       "score": 76,
+       "gustKmh": 53,
+       "sunMin": 60,
+       "tempC": 4
+      },
+      {
+       "hour": 14,
+       "stars": 4,
+       "score": 77,
+       "gustKmh": 51,
+       "sunMin": 55,
+       "tempC": 4
+      },
+      {
+       "hour": 15,
+       "stars": 2.5,
+       "score": 54,
+       "gustKmh": 45,
+       "sunMin": 0,
+       "tempC": 4
+      },
+      {
+       "hour": 16,
+       "stars": 3,
+       "score": 58,
+       "gustKmh": 40,
+       "sunMin": 0,
+       "tempC": 3
+      }
+     ],
+     "best": {
+      "from": 9,
+      "to": 13,
+      "allDay": false,
+      "note": null,
+      "noteHour": null
+     }
+    },
+    {
+     "date": "2026-12-15",
+     "hours": [
+      {
+       "hour": 8,
+       "stars": 2.5,
+       "score": 51,
+       "gustKmh": 14,
+       "sunMin": 5,
+       "tempC": 4
+      },
+      {
+       "hour": 9,
+       "stars": 3.5,
+       "score": 73,
+       "gustKmh": 13,
+       "sunMin": 59,
+       "tempC": 4
+      },
+      {
+       "hour": 10,
+       "stars": 3.5,
+       "score": 72,
+       "gustKmh": 13,
+       "sunMin": 60,
+       "tempC": 5
+      },
+      {
+       "hour": 11,
+       "stars": 3.5,
+       "score": 71,
+       "gustKmh": 13,
+       "sunMin": 60,
+       "tempC": 6
+      },
+      {
+       "hour": 12,
+       "stars": 3.5,
+       "score": 71,
+       "gustKmh": 9,
+       "sunMin": 60,
+       "tempC": 6
+      },
+      {
+       "hour": 13,
+       "stars": 3.5,
+       "score": 71,
+       "gustKmh": 8,
+       "sunMin": 60,
+       "tempC": 7
+      },
+      {
+       "hour": 14,
+       "stars": 3.5,
+       "score": 71,
+       "gustKmh": 6,
+       "sunMin": 57,
+       "tempC": 7
+      },
+      {
+       "hour": 15,
+       "stars": 2.5,
+       "score": 46,
+       "gustKmh": 8,
+       "sunMin": 0,
+       "tempC": 6
+      },
+      {
+       "hour": 16,
+       "stars": 2.5,
+       "score": 46,
+       "gustKmh": 9,
+       "sunMin": 0,
+       "tempC": 6
+      }
+     ],
+     "best": {
+      "from": 9,
+      "to": 15,
+      "allDay": false,
+      "note": null,
+      "noteHour": null
+     }
+    }
+   ],
+   "lifts": {
+    "open": 5,
+    "total": 7,
+    "checkedAt": "2026-12-14T13:41:27.703384+01:00"
+   },
+   "avalanche": {
+    "level": 3,
+    "regionName": "Conthey - Fully",
+    "validUntil": "2026-12-14T16:00:00Z"
+   }
+  },
+  {
+   "id": "bellwald",
+   "days": [
+    {
+     "date": "2026-12-14",
+     "state": "open",
+     "fresh72Cm": 0.8,
+     "sunHours": 1.2,
+     "gustKmh": 53,
+     "tempC": -1.6,
+     "rainMm": 0,
+     "snowDepthCm": 100,
+     "crowd": 1,
+     "score": 48,
+     "stars": 2.5,
+     "reasons": [
+      {
+       "key": "quiet",
+       "good": true
+      },
+      {
+       "key": "littleSnow",
+       "good": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "state": "expected",
+     "fresh72Cm": 0.5,
+     "sunHours": 6.4,
+     "gustKmh": 8,
+     "tempC": 4.1,
+     "rainMm": 0,
+     "snowDepthCm": 100,
+     "crowd": 1,
+     "score": 68,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 6
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "state": "expected",
+     "fresh72Cm": 0.5,
+     "sunHours": 6.8,
+     "gustKmh": 23,
+     "tempC": 3.5,
+     "rainMm": 0,
+     "snowDepthCm": 100,
+     "crowd": 1,
+     "score": 70,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 7
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "state": "expected",
+     "fresh72Cm": 0,
+     "sunHours": 0.4,
+     "gustKmh": 23,
+     "tempC": -0.7,
+     "rainMm": 0,
+     "snowDepthCm": 100,
+     "crowd": 1,
+     "score": 53,
+     "stars": 2.5,
+     "reasons": [
+      {
+       "key": "cloudy",
+       "good": false
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "state": "expected",
+     "fresh72Cm": 3.4,
+     "sunHours": 0,
+     "gustKmh": 37,
+     "tempC": -2.7,
+     "rainMm": 0,
+     "snowDepthCm": 100,
+     "crowd": 1,
+     "score": 52,
+     "stars": 2.5,
+     "reasons": [
+      {
+       "key": "cloudy",
+       "good": false
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    }
+   ],
+   "hourly": [
+    {
+     "date": "2026-12-14",
+     "hours": [
+      {
+       "hour": 8,
+       "stars": 2.5,
+       "score": 49,
+       "gustKmh": 38,
+       "sunMin": 0,
+       "tempC": -3
+      },
+      {
+       "hour": 9,
+       "stars": 2.5,
+       "score": 52,
+       "gustKmh": 30,
+       "sunMin": 0,
+       "tempC": -2
+      },
+      {
+       "hour": 10,
+       "stars": 3.5,
+       "score": 74,
+       "gustKmh": 21,
+       "sunMin": 45,
+       "tempC": -2
+      },
+      {
+       "hour": 11,
+       "stars": 3,
+       "score": 64,
+       "gustKmh": 29,
+       "sunMin": 25,
+       "tempC": -2
+      },
+      {
+       "hour": 12,
+       "stars": 2.5,
+       "score": 48,
+       "gustKmh": 41,
+       "sunMin": 0,
+       "tempC": -2
+      },
+      {
+       "hour": 13,
+       "stars": 2,
+       "score": 43,
+       "gustKmh": 53,
+       "sunMin": 0,
+       "tempC": -2
+      },
+      {
+       "hour": 14,
+       "stars": 2.5,
+       "score": 45,
+       "gustKmh": 48,
+       "sunMin": 0,
+       "tempC": -1
+      },
+      {
+       "hour": 15,
+       "stars": 2.5,
+       "score": 52,
+       "gustKmh": 28,
+       "sunMin": 0,
+       "tempC": -1
+      },
+      {
+       "hour": 16,
+       "stars": 2.5,
+       "score": 50,
+       "gustKmh": 35,
+       "sunMin": 0,
+       "tempC": -1
+      }
+     ],
+     "best": {
+      "from": 10,
+      "to": 12,
+      "allDay": false,
+      "note": "windAfter",
+      "noteHour": 12
+     }
+    },
+    {
+     "date": "2026-12-15",
+     "hours": [
+      {
+       "hour": 8,
+       "stars": 2.5,
+       "score": 51,
+       "gustKmh": 12,
+       "sunMin": 0,
+       "tempC": 0
+      },
+      {
+       "hour": 9,
+       "stars": 3.5,
+       "score": 71,
+       "gustKmh": 8,
+       "sunMin": 42,
+       "tempC": 1
+      },
+      {
+       "hour": 10,
+       "stars": 3.5,
+       "score": 73,
+       "gustKmh": 6,
+       "sunMin": 60,
+       "tempC": 2
+      },
+      {
+       "hour": 11,
+       "stars": 3.5,
+       "score": 73,
+       "gustKmh": 5,
+       "sunMin": 60,
+       "tempC": 2
+      },
+      {
+       "hour": 12,
+       "stars": 3.5,
+       "score": 69,
+       "gustKmh": 6,
+       "sunMin": 60,
+       "tempC": 4
+      },
+      {
+       "hour": 13,
+       "stars": 3.5,
+       "score": 67,
+       "gustKmh": 3,
+       "sunMin": 60,
+       "tempC": 5
+      },
+      {
+       "hour": 14,
+       "stars": 3.5,
+       "score": 67,
+       "gustKmh": 5,
+       "sunMin": 60,
+       "tempC": 6
+      },
+      {
+       "hour": 15,
+       "stars": 3,
+       "score": 63,
+       "gustKmh": 5,
+       "sunMin": 44,
+       "tempC": 6
+      },
+      {
+       "hour": 16,
+       "stars": 2,
+       "score": 42,
+       "gustKmh": 6,
+       "sunMin": 0,
+       "tempC": 5
+      }
+     ],
+     "best": {
+      "from": 9,
+      "to": 15,
+      "allDay": false,
+      "note": null,
+      "noteHour": null
+     }
+    }
+   ],
+   "lifts": {
+    "open": 3,
+    "total": 5,
+    "checkedAt": "2026-12-14T13:41:27.702751+01:00"
+   },
+   "avalanche": {
+    "level": 3,
+    "regionName": "Reckingen",
+    "validUntil": "2026-12-14T16:00:00Z"
+   }
+  },
+  {
+   "id": "les-marecottes",
+   "days": [
+    {
+     "date": "2026-12-14",
+     "state": "open",
+     "fresh72Cm": 1.8,
+     "sunHours": 3.8,
+     "gustKmh": 20,
+     "tempC": 1,
+     "rainMm": 0,
+     "snowDepthCm": 145,
+     "crowd": 1,
+     "score": 67,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "quiet",
+       "good": true
+      },
+      {
+       "key": "calm",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "state": "expected",
+     "fresh72Cm": 1.3,
+     "sunHours": 6.5,
+     "gustKmh": 13,
+     "tempC": 5,
+     "rainMm": 0,
+     "snowDepthCm": 145,
+     "crowd": 1,
+     "score": 68,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 7
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "state": "expected",
+     "fresh72Cm": 1.3,
+     "sunHours": 6.8,
+     "gustKmh": 54,
+     "tempC": 8,
+     "rainMm": 0,
+     "snowDepthCm": 145,
+     "crowd": 1,
+     "score": 59,
+     "stars": 3,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 7
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "state": "expected",
+     "fresh72Cm": 0,
+     "sunHours": 5.5,
+     "gustKmh": 36,
+     "tempC": 3.2,
+     "rainMm": 0,
+     "snowDepthCm": 145,
+     "crowd": 1,
+     "score": 65,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 6
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "state": "expected",
+     "fresh72Cm": 0,
+     "sunHours": 6,
+     "gustKmh": 36,
+     "tempC": 1,
+     "rainMm": 0,
+     "snowDepthCm": 145,
+     "crowd": 2,
+     "score": 67,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 6
+      },
+      {
+       "key": "littleSnow",
+       "good": false
+      }
+     ]
+    }
+   ],
+   "hourly": [
+    {
+     "date": "2026-12-14",
+     "hours": [
+      {
+       "hour": 8,
+       "stars": 2.5,
+       "score": 53,
+       "gustKmh": 21,
+       "sunMin": 0,
+       "tempC": -1
+      },
+      {
+       "hour": 9,
+       "stars": 3.5,
+       "score": 65,
+       "gustKmh": 19,
+       "sunMin": 25,
+       "tempC": -1
+      },
+      {
+       "hour": 10,
+       "stars": 3,
+       "score": 62,
+       "gustKmh": 17,
+       "sunMin": 18,
+       "tempC": -1
+      },
+      {
+       "hour": 11,
+       "stars": 3.5,
+       "score": 67,
+       "gustKmh": 16,
+       "sunMin": 29,
+       "tempC": 0
+      },
+      {
+       "hour": 12,
+       "stars": 3.5,
+       "score": 69,
+       "gustKmh": 17,
+       "sunMin": 35,
+       "tempC": 1
+      },
+      {
+       "hour": 13,
+       "stars": 3.5,
+       "score": 74,
+       "gustKmh": 19,
+       "sunMin": 60,
+       "tempC": 2
+      },
+      {
+       "hour": 14,
+       "stars": 3.5,
+       "score": 74,
+       "gustKmh": 20,
+       "sunMin": 55,
+       "tempC": 2
+      },
+      {
+       "hour": 15,
+       "stars": 2.5,
+       "score": 52,
+       "gustKmh": 17,
+       "sunMin": 3,
+       "tempC": 2
+      },
+      {
+       "hour": 16,
+       "stars": 2.5,
+       "score": 50,
+       "gustKmh": 16,
+       "sunMin": 0,
+       "tempC": 2
+      }
+     ],
+     "best": {
+      "from": 11,
+      "to": 15,
+      "allDay": false,
+      "note": null,
+      "noteHour": null
+     }
+    },
+    {
+     "date": "2026-12-15",
+     "hours": [
+      {
+       "hour": 8,
+       "stars": 2.5,
+       "score": 51,
+       "gustKmh": 13,
+       "sunMin": 6,
+       "tempC": 2
+      },
+      {
+       "hour": 9,
+       "stars": 3.5,
+       "score": 73,
+       "gustKmh": 13,
+       "sunMin": 60,
+       "tempC": 2
+      },
+      {
+       "hour": 10,
+       "stars": 3.5,
+       "score": 70,
+       "gustKmh": 12,
+       "sunMin": 60,
+       "tempC": 4
+      },
+      {
+       "hour": 11,
+       "stars": 3.5,
+       "score": 68,
+       "gustKmh": 12,
+       "sunMin": 60,
+       "tempC": 5
+      },
+      {
+       "hour": 12,
+       "stars": 3.5,
+       "score": 68,
+       "gustKmh": 7,
+       "sunMin": 60,
+       "tempC": 6
+      },
+      {
+       "hour": 13,
+       "stars": 3.5,
+       "score": 68,
+       "gustKmh": 5,
+       "sunMin": 60,
+       "tempC": 5
+      },
+      {
+       "hour": 14,
+       "stars": 3.5,
+       "score": 68,
+       "gustKmh": 7,
+       "sunMin": 60,
+       "tempC": 5
+      },
+      {
+       "hour": 15,
+       "stars": 3,
+       "score": 58,
+       "gustKmh": 10,
+       "sunMin": 32,
+       "tempC": 6
+      },
+      {
+       "hour": 16,
+       "stars": 2,
+       "score": 43,
+       "gustKmh": 12,
+       "sunMin": 0,
+       "tempC": 5
+      }
+     ],
+     "best": {
+      "from": 9,
+      "to": 15,
+      "allDay": false,
+      "note": null,
+      "noteHour": null
+     }
+    }
+   ],
+   "lifts": {
+    "open": 4,
+    "total": 4,
+    "checkedAt": "2026-12-14T13:41:27.703226+01:00"
+   },
+   "avalanche": {
+    "level": 3,
+    "regionName": "Emosson",
+    "validUntil": "2026-12-14T16:00:00Z"
+   }
+  },
+  {
+   "id": "torgon",
+   "days": [
+    {
+     "date": "2026-12-14",
+     "state": "unknown",
+     "fresh72Cm": 3.8,
+     "sunHours": 4.2,
+     "gustKmh": 12,
+     "tempC": -0.4,
+     "rainMm": 0,
+     "snowDepthCm": null,
+     "crowd": 1,
+     "score": 73,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "quiet",
+       "good": true
+      },
+      {
+       "key": "calm",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "state": "unknown",
+     "fresh72Cm": 2.9,
+     "sunHours": 7,
+     "gustKmh": 20,
+     "tempC": 5.5,
+     "rainMm": 0,
+     "snowDepthCm": null,
+     "crowd": 1,
+     "score": 69,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 7
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "state": "unknown",
+     "fresh72Cm": 2.9,
+     "sunHours": 6.8,
+     "gustKmh": 35,
+     "tempC": 5.7,
+     "rainMm": 0,
+     "snowDepthCm": null,
+     "crowd": 1,
+     "score": 68,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 7
+      },
+      {
+       "key": "quiet",
+       "good": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "state": "unknown",
+     "fresh72Cm": 0,
+     "sunHours": 5.2,
+     "gustKmh": 16,
+     "tempC": 2.1,
+     "rainMm": 0,
+     "snowDepthCm": null,
+     "crowd": 1,
+     "score": 68,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "quiet",
+       "good": true
+      },
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 5
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "state": "unknown",
+     "fresh72Cm": 0,
+     "sunHours": 6.2,
+     "gustKmh": 20,
+     "tempC": 2.1,
+     "rainMm": 0,
+     "snowDepthCm": null,
+     "crowd": 2,
+     "score": 67,
+     "stars": 3.5,
+     "reasons": [
+      {
+       "key": "sunny",
+       "good": true,
+       "value": 6
+      },
+      {
+       "key": "littleSnow",
+       "good": false
+      }
+     ]
+    }
+   ],
+   "hourly": [
+    {
+     "date": "2026-12-14",
+     "hours": [
+      {
+       "hour": 8,
+       "stars": 3,
+       "score": 56,
+       "gustKmh": 11,
+       "sunMin": 0,
+       "tempC": -3
+      },
+      {
+       "hour": 9,
+       "stars": 3,
+       "score": 64,
+       "gustKmh": 9,
+       "sunMin": 18,
+       "tempC": -4
+      },
+      {
+       "hour": 10,
+       "stars": 3.5,
+       "score": 73,
+       "gustKmh": 7,
+       "sunMin": 35,
+       "tempC": -3
+      },
+      {
+       "hour": 11,
+       "stars": 4,
+       "score": 75,
+       "gustKmh": 7,
+       "sunMin": 40,
+       "tempC": -2
+      },
+      {
+       "hour": 12,
+       "stars": 4,
+       "score": 80,
+       "gustKmh": 7,
+       "sunMin": 59,
+       "tempC": 0
+      },
+      {
+       "hour": 13,
+       "stars": 4,
+       "score": 80,
+       "gustKmh": 7,
+       "sunMin": 60,
+       "tempC": 0
+      },
+      {
+       "hour": 14,
+       "stars": 3.5,
+       "score": 72,
+       "gustKmh": 11,
+       "sunMin": 37,
+       "tempC": 1
+      },
+      {
+       "hour": 15,
+       "stars": 2.5,
+       "score": 55,
+       "gustKmh": 12,
+       "sunMin": 0,
+       "tempC": 0
+      },
+      {
+       "hour": 16,
+       "stars": 2.5,
+       "score": 55,
+       "gustKmh": 7,
+       "sunMin": 0,
+       "tempC": 0
+      }
+     ],
+     "best": {
+      "from": 10,
+      "to": 15,
+      "allDay": false,
+      "note": null,
+      "noteHour": null
+     }
+    },
+    {
+     "date": "2026-12-15",
+     "hours": [
+      {
+       "hour": 8,
+       "stars": 2.5,
+       "score": 50,
+       "gustKmh": 22,
+       "sunMin": 6,
+       "tempC": 4
+      },
+      {
+       "hour": 9,
+       "stars": 3.5,
+       "score": 72,
+       "gustKmh": 20,
+       "sunMin": 60,
+       "tempC": 4
+      },
+      {
+       "hour": 10,
+       "stars": 3.5,
+       "score": 71,
+       "gustKmh": 18,
+       "sunMin": 60,
+       "tempC": 4
+      },
+      {
+       "hour": 11,
+       "stars": 3.5,
+       "score": 69,
+       "gustKmh": 16,
+       "sunMin": 60,
+       "tempC": 5
+      },
+      {
+       "hour": 12,
+       "stars": 3.5,
+       "score": 69,
+       "gustKmh": 8,
+       "sunMin": 60,
+       "tempC": 6
+      },
+      {
+       "hour": 13,
+       "stars": 3.5,
+       "score": 69,
+       "gustKmh": 4,
+       "sunMin": 60,
+       "tempC": 6
+      },
+      {
+       "hour": 14,
+       "stars": 3.5,
+       "score": 69,
+       "gustKmh": 7,
+       "sunMin": 60,
+       "tempC": 6
+      },
+      {
+       "hour": 15,
+       "stars": 3.5,
+       "score": 69,
+       "gustKmh": 12,
+       "sunMin": 59,
+       "tempC": 6
+      },
+      {
+       "hour": 16,
+       "stars": 2.5,
+       "score": 46,
+       "gustKmh": 13,
+       "sunMin": 4,
+       "tempC": 5
+      }
+     ],
+     "best": {
+      "from": 9,
+      "to": 16,
+      "allDay": false,
+      "note": null,
+      "noteHour": null
+     }
+    }
+   ],
+   "lifts": null,
+   "avalanche": {
+    "level": 3,
+    "regionName": "Vouvry",
+    "validUntil": "2026-12-14T16:00:00Z"
+   }
+  }
+ ]
+}

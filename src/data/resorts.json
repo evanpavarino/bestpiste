@@ -1,0 +1,712 @@
+[
+  {
+    "id": "zermatt",
+    "name": "Zermatt",
+    "area": null,
+    "villages": [
+      "Zermatt"
+    ],
+    "type": "big",
+    "base": {
+      "lat": 46.01464,
+      "lon": 7.74266,
+      "elevation": 1634
+    },
+    "mid": {
+      "lat": 45.98917,
+      "lon": 7.69909,
+      "elevation": 2766
+    },
+    "top": {
+      "name": "Plateau Breithorn",
+      "lat": 45.924,
+      "lon": 7.735,
+      "elevation": 3898
+    },
+    "trainStation": "Zermatt",
+    "trainHub": "Visp",
+    "website": "https://www.matterhornparadise.ch/en",
+    "webcams": [
+      "https://www.matterhornparadise.ch/en/information/webcams"
+    ],
+    "liftRadarIds": [
+      "zermatt"
+    ],
+    "avalancheRegion": "CH-4222"
+  },
+  {
+    "id": "saas-fee",
+    "name": "Saas-Fee",
+    "area": null,
+    "villages": [
+      "Saas-Fee"
+    ],
+    "type": "big",
+    "base": {
+      "lat": 46.10606,
+      "lon": 7.92817,
+      "elevation": 1780
+    },
+    "mid": {
+      "lat": 46.07713,
+      "lon": 7.92121,
+      "elevation": 2673
+    },
+    "top": {
+      "name": "Mittelallalin",
+      "lat": 46.05144,
+      "lon": 7.89815,
+      "elevation": 3566
+    },
+    "trainStation": "Stalden-Saas",
+    "trainHub": "Visp",
+    "website": "https://www.saas-fee.ch/en",
+    "webcams": [
+      "https://www.saas-fee.ch/en/webcams"
+    ],
+    "liftRadarIds": [
+      "saas-fee"
+    ],
+    "avalancheRegion": "CH-4223"
+  },
+  {
+    "id": "saas-grund",
+    "name": "Saas-Grund",
+    "area": null,
+    "villages": [
+      "Saas-Grund"
+    ],
+    "type": "local",
+    "base": {
+      "lat": 46.12812,
+      "lon": 7.93856,
+      "elevation": 1553
+    },
+    "mid": {
+      "lat": 46.1383,
+      "lon": 7.964,
+      "elevation": 2347
+    },
+    "top": {
+      "name": "Hohsaas",
+      "lat": 46.13974,
+      "lon": 7.99104,
+      "elevation": 3141
+    },
+    "trainStation": "Stalden-Saas",
+    "trainHub": "Visp",
+    "website": "https://www.hohsaas.info",
+    "webcams": [
+      "https://hohsaas.roundshot.com/kreuzboden/"
+    ],
+    "liftRadarIds": [
+      "saas-grund"
+    ],
+    "avalancheRegion": "CH-4223"
+  },
+  {
+    "id": "verbier",
+    "name": "Verbier",
+    "area": "4 Vallées",
+    "villages": [
+      "Verbier",
+      "Le Châble"
+    ],
+    "type": "big",
+    "base": {
+      "lat": 46.09364,
+      "lon": 7.23343,
+      "elevation": 1523
+    },
+    "mid": {
+      "lat": 46.12215,
+      "lon": 7.2123,
+      "elevation": 2414
+    },
+    "top": {
+      "name": "Mont Fort",
+      "lat": 46.08006,
+      "lon": 7.31836,
+      "elevation": 3305
+    },
+    "trainStation": "Le Châble VS",
+    "trainHub": "Le Châble VS",
+    "website": "https://verbier4vallees.ch/en",
+    "webcams": [
+      "https://verbier4vallees.ch/en/useful-information/webcams"
+    ],
+    "liftRadarIds": [
+      "verbier"
+    ],
+    "avalancheRegion": "CH-4115"
+  },
+  {
+    "id": "nendaz-veysonnaz-thyon",
+    "name": "Nendaz / Veysonnaz / Thyon",
+    "area": "4 Vallées",
+    "villages": [
+      "Haute-Nendaz",
+      "Veysonnaz",
+      "Thyon"
+    ],
+    "type": "big",
+    "base": {
+      "lat": 46.17982,
+      "lon": 7.29118,
+      "elevation": 1385
+    },
+    "mid": {
+      "lat": 46.18251,
+      "lon": 7.36152,
+      "elevation": 2016
+    },
+    "top": {
+      "name": "Greppon Blanc",
+      "lat": 46.14488,
+      "lon": 7.35419,
+      "elevation": 2648
+    },
+    "trainStation": "Sion",
+    "trainHub": "Sion",
+    "website": "https://www.nendaz.ch",
+    "webcams": [
+      "https://www.nendaz.ch/fr/Z13326/webcams",
+      "https://www.veysonnaz.ch/fr/Z13615/webcams",
+      "https://www.thyon.ch/hiver/en-live-2/webcam/"
+    ],
+    "liftRadarIds": [
+      "nendaz",
+      "veysonnaz",
+      "thyon"
+    ],
+    "avalancheRegion": "CH-4115"
+  },
+  {
+    "id": "crans-montana",
+    "name": "Crans-Montana",
+    "area": null,
+    "villages": [
+      "Crans",
+      "Montana"
+    ],
+    "type": "big",
+    "base": {
+      "lat": 46.30858,
+      "lon": 7.46731,
+      "elevation": 1504
+    },
+    "mid": {
+      "lat": 46.33532,
+      "lon": 7.47408,
+      "elevation": 2188
+    },
+    "top": {
+      "name": "Plaine Morte",
+      "lat": 46.37018,
+      "lon": 7.48942,
+      "elevation": 2873
+    },
+    "trainStation": "Sierre/Siders",
+    "trainHub": "Sierre",
+    "website": "https://www.crans-montana.ch/en",
+    "webcams": [
+      "https://www.crans-montana.ch/en/webcam"
+    ],
+    "liftRadarIds": [
+      "crans-montana"
+    ],
+    "avalancheRegion": "CH-4121"
+  },
+  {
+    "id": "aletsch-arena",
+    "name": "Aletsch Arena",
+    "area": null,
+    "villages": [
+      "Riederalp",
+      "Bettmeralp",
+      "Fiesch"
+    ],
+    "type": "big",
+    "base": {
+      "lat": 46.38623,
+      "lon": 8.05811,
+      "elevation": 1911
+    },
+    "mid": {
+      "lat": 46.39584,
+      "lon": 8.04827,
+      "elevation": 2389
+    },
+    "top": {
+      "name": "Eggishorn",
+      "lat": 46.42706,
+      "lon": 8.09343,
+      "elevation": 2867
+    },
+    "trainStation": "Bettmeralp Talstation",
+    "trainHub": "Brig",
+    "website": "https://www.aletscharena.ch/en",
+    "webcams": [
+      "https://www.aletscharena.ch/en/here-now/live/webcams"
+    ],
+    "liftRadarIds": [
+      "aletsch-arena"
+    ],
+    "avalancheRegion": "CH-4214"
+  },
+  {
+    "id": "grimentz-zinal",
+    "name": "Grimentz-Zinal",
+    "area": null,
+    "villages": [
+      "Grimentz",
+      "Zinal"
+    ],
+    "type": "mid",
+    "base": {
+      "lat": 46.17629,
+      "lon": 7.57395,
+      "elevation": 1588
+    },
+    "mid": {
+      "lat": 46.18472,
+      "lon": 7.54828,
+      "elevation": 2232
+    },
+    "top": {
+      "name": "Lona",
+      "lat": 46.17105,
+      "lon": 7.52259,
+      "elevation": 2877
+    },
+    "trainStation": "Sierre/Siders",
+    "trainHub": "Sierre",
+    "website": "https://www.valdanniviers.ch/en",
+    "webcams": [
+      "https://www.valdanniviers.ch/en/Z21601/noswebcams-en"
+    ],
+    "liftRadarIds": [
+      "grimentz-zinal"
+    ],
+    "avalancheRegion": "CH-4124"
+  },
+  {
+    "id": "saint-luc-chandolin",
+    "name": "Saint-Luc / Chandolin",
+    "area": null,
+    "villages": [
+      "Saint-Luc",
+      "Chandolin"
+    ],
+    "type": "mid",
+    "base": {
+      "lat": 46.21963,
+      "lon": 7.60252,
+      "elevation": 1682
+    },
+    "mid": {
+      "lat": 46.2299,
+      "lon": 7.62377,
+      "elevation": 2327
+    },
+    "top": {
+      "name": "Bella Tola",
+      "lat": 46.23887,
+      "lon": 7.6546,
+      "elevation": 2972
+    },
+    "trainStation": "Sierre/Siders",
+    "trainHub": "Sierre",
+    "website": "https://www.valdanniviers.ch/en",
+    "webcams": [
+      "https://www.valdanniviers.ch/en/Z21601/noswebcams-en"
+    ],
+    "liftRadarIds": [
+      "st-luc-chandolin"
+    ],
+    "avalancheRegion": "CH-4124"
+  },
+  {
+    "id": "anzere",
+    "name": "Anzère",
+    "area": null,
+    "villages": [
+      "Anzère"
+    ],
+    "type": "local",
+    "base": {
+      "lat": 46.29516,
+      "lon": 7.39492,
+      "elevation": 1548
+    },
+    "mid": {
+      "lat": 46.31059,
+      "lon": 7.39835,
+      "elevation": 1980
+    },
+    "top": {
+      "name": "Le Bâté",
+      "lat": 46.3265,
+      "lon": 7.4019,
+      "elevation": 2413
+    },
+    "trainStation": "Sion",
+    "trainHub": "Sion",
+    "website": "https://www.anzere.ch/en",
+    "webcams": [
+      "https://www.anzere.ch/en/webcams-352"
+    ],
+    "liftRadarIds": [
+      "anzere"
+    ],
+    "avalancheRegion": "CH-4121"
+  },
+  {
+    "id": "leukerbad",
+    "name": "Leukerbad",
+    "area": null,
+    "villages": [
+      "Leukerbad"
+    ],
+    "type": "mid",
+    "base": {
+      "lat": 46.37387,
+      "lon": 7.62912,
+      "elevation": 1385
+    },
+    "mid": {
+      "lat": 46.36167,
+      "lon": 7.63514,
+      "elevation": 1990
+    },
+    "top": {
+      "name": "Schwalbennest",
+      "lat": 46.37438,
+      "lon": 7.66263,
+      "elevation": 2595
+    },
+    "trainStation": "Leuk",
+    "trainHub": "Leuk",
+    "website": "https://leukerbad.ch/en",
+    "webcams": [
+      "https://www.valais.ch/en/destinations/leukerbad-region/webcams"
+    ],
+    "liftRadarIds": [
+      "leukerbad-torrent"
+    ],
+    "avalancheRegion": "CH-4211"
+  },
+  {
+    "id": "belalp",
+    "name": "Belalp",
+    "area": null,
+    "villages": [
+      "Blatten bei Naters"
+    ],
+    "type": "local",
+    "base": {
+      "lat": 46.35888,
+      "lon": 7.98403,
+      "elevation": 1330
+    },
+    "mid": {
+      "lat": 46.38141,
+      "lon": 7.98333,
+      "elevation": 2224
+    },
+    "top": {
+      "name": "Hohstock",
+      "lat": 46.4055,
+      "lon": 7.9637,
+      "elevation": 3117
+    },
+    "trainStation": "Brig",
+    "trainHub": "Brig",
+    "website": "https://www.belalp.ch/en",
+    "webcams": [
+      "https://www.belalp.ch/en/webcams"
+    ],
+    "liftRadarIds": [
+      "belalp"
+    ],
+    "avalancheRegion": "CH-4214"
+  },
+  {
+    "id": "lauchernalp",
+    "name": "Lauchernalp",
+    "area": "Lötschental",
+    "villages": [
+      "Wiler"
+    ],
+    "type": "local",
+    "base": {
+      "lat": 46.40184,
+      "lon": 7.77784,
+      "elevation": 1399
+    },
+    "mid": {
+      "lat": 46.415,
+      "lon": 7.76904,
+      "elevation": 2242
+    },
+    "top": {
+      "name": "Hockenhorngrat",
+      "lat": 46.42985,
+      "lon": 7.74792,
+      "elevation": 3086
+    },
+    "trainStation": "Goppenstein",
+    "trainHub": "Goppenstein",
+    "website": "https://www.loetschental.ch/en",
+    "webcams": [
+      "https://www.loetschental.ch/en/general/webcams"
+    ],
+    "liftRadarIds": [
+      "lauchernalp"
+    ],
+    "avalancheRegion": "CH-4211"
+  },
+  {
+    "id": "graechen",
+    "name": "Grächen",
+    "area": null,
+    "villages": [
+      "Grächen"
+    ],
+    "type": "mid",
+    "base": {
+      "lat": 46.19668,
+      "lon": 7.84153,
+      "elevation": 1619
+    },
+    "mid": {
+      "lat": 46.19646,
+      "lon": 7.86361,
+      "elevation": 2242
+    },
+    "top": {
+      "name": "Seetalhorn",
+      "lat": 46.17567,
+      "lon": 7.85863,
+      "elevation": 2864
+    },
+    "trainStation": "St. Niklaus VS",
+    "trainHub": "Visp",
+    "website": "https://graechen.ch/en",
+    "webcams": [
+      "https://graechen.ch/en/Info-service/Webcams"
+    ],
+    "liftRadarIds": [
+      "graechen"
+    ],
+    "avalancheRegion": "CH-4221"
+  },
+  {
+    "id": "champery",
+    "name": "Champéry",
+    "area": "Portes du Soleil",
+    "villages": [
+      "Champéry"
+    ],
+    "type": "big",
+    "base": {
+      "lat": 46.17498,
+      "lon": 6.87121,
+      "elevation": 1035
+    },
+    "mid": {
+      "lat": 46.18403,
+      "lon": 6.8381,
+      "elevation": 1642
+    },
+    "top": {
+      "name": "Les Mossettes",
+      "lat": 46.1916,
+      "lon": 6.81516,
+      "elevation": 2249
+    },
+    "trainStation": "Champéry",
+    "trainHub": "Aigle",
+    "website": "https://www.regiondentsdumidi.ch/en",
+    "webcams": [
+      "https://www.regiondentsdumidi.ch/en/webcams-28835/"
+    ],
+    "liftRadarIds": [
+      "champery"
+    ],
+    "avalancheRegion": "CH-1312"
+  },
+  {
+    "id": "morgins",
+    "name": "Morgins",
+    "area": "Portes du Soleil",
+    "villages": [
+      "Morgins"
+    ],
+    "type": "mid",
+    "base": {
+      "lat": 46.23669,
+      "lon": 6.85812,
+      "elevation": 1311
+    },
+    "mid": {
+      "lat": 46.20965,
+      "lon": 6.86324,
+      "elevation": 1620
+    },
+    "top": {
+      "name": "Derrière Pertuis",
+      "lat": 46.21562,
+      "lon": 6.8502,
+      "elevation": 1928
+    },
+    "trainStation": "Troistorrents",
+    "trainHub": "Aigle",
+    "website": "https://www.morgins.ch",
+    "webcams": [
+      "https://www.regiondentsdumidi.ch/en/webcams-28835/"
+    ],
+    "liftRadarIds": [
+      "morgins"
+    ],
+    "avalancheRegion": "CH-1312"
+  },
+  {
+    "id": "ovronnaz",
+    "name": "Ovronnaz",
+    "area": null,
+    "villages": [
+      "Ovronnaz"
+    ],
+    "type": "local",
+    "base": {
+      "lat": 46.20464,
+      "lon": 7.16051,
+      "elevation": 1386
+    },
+    "mid": {
+      "lat": 46.20598,
+      "lon": 7.14361,
+      "elevation": 1777
+    },
+    "top": {
+      "name": "Col",
+      "lat": 46.20152,
+      "lon": 7.13151,
+      "elevation": 2168
+    },
+    "trainStation": "Riddes",
+    "trainHub": "Martigny",
+    "website": "https://www.ovronnaz.ch",
+    "webcams": [
+      "https://www.ovronnaz.ch/webcams/"
+    ],
+    "liftRadarIds": [
+      "ovronnaz"
+    ],
+    "avalancheRegion": "CH-4114"
+  },
+  {
+    "id": "bellwald",
+    "name": "Bellwald",
+    "area": null,
+    "villages": [
+      "Bellwald"
+    ],
+    "type": "local",
+    "base": {
+      "lat": 46.423,
+      "lon": 8.16067,
+      "elevation": 1557
+    },
+    "mid": {
+      "lat": 46.44078,
+      "lon": 8.16629,
+      "elevation": 2058
+    },
+    "top": {
+      "name": "Furggulti",
+      "lat": 46.45272,
+      "lon": 8.16308,
+      "elevation": 2558
+    },
+    "trainStation": "Fürgangen-Bellwald Talstation",
+    "trainHub": "Brig",
+    "website": "https://www.bellwald.ch/en",
+    "webcams": [
+      "https://www.bellwald.ch/en/hier-jetzt/live/weather-webcams"
+    ],
+    "liftRadarIds": [
+      "bellwald"
+    ],
+    "avalancheRegion": "CH-4241"
+  },
+  {
+    "id": "les-marecottes",
+    "name": "Les Marécottes",
+    "area": null,
+    "villages": [
+      "Les Marécottes"
+    ],
+    "type": "local",
+    "base": {
+      "lat": 46.11124,
+      "lon": 7.00646,
+      "elevation": 1118
+    },
+    "mid": {
+      "lat": 46.11945,
+      "lon": 6.99663,
+      "elevation": 1656
+    },
+    "top": {
+      "name": "Le Vélard",
+      "lat": 46.12351,
+      "lon": 6.98175,
+      "elevation": 2195
+    },
+    "trainStation": "Les Marécottes",
+    "trainHub": "Martigny",
+    "website": "https://www.verticalp-lesmarecottes.ch/",
+    "webcams": [
+      "https://www.verticalp-lesmarecottes.ch/fr/infos-pratiques/webcams/webcam-telemarecottes"
+    ],
+    "liftRadarIds": [
+      "les-marecottes"
+    ],
+    "avalancheRegion": "CH-4111"
+  },
+  {
+    "id": "torgon",
+    "name": "Torgon",
+    "area": "Portes du Soleil",
+    "villages": [
+      "Torgon"
+    ],
+    "type": "local",
+    "base": {
+      "lat": 46.30535,
+      "lon": 6.85111,
+      "elevation": 1340
+    },
+    "mid": {
+      "lat": 46.30922,
+      "lon": 6.83287,
+      "elevation": 1628
+    },
+    "top": {
+      "name": "Tronchey",
+      "lat": 46.29031,
+      "lon": 6.85119,
+      "elevation": 1915
+    },
+    "trainStation": "Vionnaz",
+    "trainHub": "Aigle",
+    "website": "https://www.torgon.ch",
+    "webcams": [
+      "https://www.torgon.ch/webcams-torgon.html"
+    ],
+    "liftRadarIds": [],
+    "avalancheRegion": "CH-1311"
+  }
+]

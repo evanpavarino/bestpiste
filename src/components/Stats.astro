@@ -1,0 +1,13 @@
+---
+import { useLang, type Key, type Lang } from '../i18n';
+import type { DayScore } from '../lib/types.ts';
+interface Props { day: DayScore; lang: Lang }
+const { day, lang } = Astro.props;
+const { t, num } = useLang(lang);
+---
+<dl class="stats">
+  <div><dt>{t('stat.snow')}</dt><dd>{num(Math.round(day.fresh72Cm))} cm</dd></div>
+  <div><dt>{t('stat.sun')}</dt><dd>{num(day.sunHours)} h</dd></div>
+  <div><dt>{t('stat.wind')}</dt><dd>{num(day.gustKmh)} km/h</dd></div>
+  <div><dt>{t('stat.crowd')}</dt><dd>{t(`crowd.${day.crowd}` as Key)}</dd></div>
+</dl>

@@ -1,0 +1,31 @@
+{
+  "season": "2026-27",
+  "checked": "2026-12-14",
+  "sources": [
+    "Swiss cantons: EDK/CDIP table 'Schulferien 2027' (13.05.2026), https://www.tcs.ch/mam/Corporate-Communication/PDF/Info-Sheet/schulferien-2027.pdf",
+    "Bern (German-speaking schools), France, Germany, Netherlands, Belgium: https://openholidaysapi.org",
+    "England: February half term as published by several councils, e.g. Ealing and Croydon"
+  ],
+  "christmasPeak": { "from": "2026-12-26", "to": "2027-01-02" },
+  "swissSportsHolidays": [
+    { "who": "LU", "from": "2027-01-30", "to": "2027-02-14" },
+    { "who": "VD", "from": "2027-02-06", "to": "2027-02-14" },
+    { "who": "BE (German-speaking schools)", "from": "2027-02-06", "to": "2027-02-14" },
+    { "who": "FR", "from": "2027-02-06", "to": "2027-02-14" },
+    { "who": "BS, BL, SO", "from": "2027-02-06", "to": "2027-02-21" },
+    { "who": "GE", "from": "2027-02-13", "to": "2027-02-21" }
+  ],
+  "foreignHolidays": [
+    { "who": "Christmas: France, Belgium, Netherlands", "from": "2026-12-21", "to": "2027-01-03" },
+    { "who": "Germany: Bavaria (winter week)", "from": "2027-02-08", "to": "2027-02-14" },
+    { "who": "Belgium: Flemish schools", "from": "2027-02-08", "to": "2027-02-14" },
+    { "who": "France: zone C (Paris)", "from": "2027-02-06", "to": "2027-02-21" },
+    { "who": "France: zone A (Lyon)", "from": "2027-02-13", "to": "2027-02-28" },
+    { "who": "Netherlands: south", "from": "2027-02-13", "to": "2027-02-21" },
+    { "who": "England: half term", "from": "2027-02-13", "to": "2027-02-21" },
+    { "who": "Netherlands: north and middle", "from": "2027-02-20", "to": "2027-02-28" },
+    { "who": "France: zone B", "from": "2027-02-20", "to": "2027-03-07" },
+    { "who": "Belgium: French-speaking schools", "from": "2027-02-22", "to": "2027-03-07" },
+    { "who": "Germany: Easter (NRW, Bavaria, Hesse and others)", "from": "2027-03-22", "to": "2027-04-02" }
+  ]
+}

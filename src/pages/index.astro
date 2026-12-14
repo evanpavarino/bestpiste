@@ -1,0 +1,26 @@
+---
+// First visit: go to the browser's language, or English.
+import { SITE_NAME } from '../config/site.ts';
+import { LANGS, href, useLang } from '../i18n';
+const urls = Object.fromEntries(LANGS.map((l) => [l, href(l)]));
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{SITE_NAME}</title>
+    <script is:inline define:vars={{ urls }}>
+      let saved = null;
+      try { saved = localStorage.getItem('lang'); } catch {}
+      const wanted = [saved, ...(navigator.languages || [navigator.language])]
+        .map((l) => (l || '').slice(0, 2).toLowerCase())
+        .find((l) => Object.hasOwn(urls, l));
+      location.replace(urls[wanted || 'en']);
+    </script>
+    <noscript><meta http-equiv="refresh" content={`0;url=${href('en')}`} /></noscript>
+  </head>
+  <body>
+    <ul>{LANGS.map((l) => <li><a href={href(l)} lang={l}>{useLang(l).t('lang.name')}</a></li>)}</ul>
+  </body>
+</html>

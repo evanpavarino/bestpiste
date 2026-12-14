@@ -1,0 +1,129 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import Rating from '../../../components/Rating.astro';
+import { LANGS, useLang, type Key, type Lang } from '../../../i18n';
+import { level, resorts, scoresFor } from '../../../lib/data.ts';
+import type { Resort } from '../../../lib/types.ts';
+
+export const getStaticPaths = () =>
+  LANGS.flatMap((lang) => resorts.map((resort) => ({ params: { lang, id: resort.id }, props: { resort } })));
+const { resort } = Astro.props as { resort: Resort };
+const lang = Astro.params.lang as Lang;
+const { t, num, pair, reason, weekday, dayMonth, dateTime, hour } = useLang(lang);
+const s = scoresFor(resort.id);
+const depth = s.days[0]!.snowDepthCm;
+const columns = [t('resort.day'), t('resort.rating'), t('stat.snow'), t('stat.sun'), t('stat.wind'), t('stat.temp'), t('stat.crowd')];
+const host = (url: string) => new URL(url).host.replace(/^www\./, '');
+---
+
+<Layout lang={lang} title={resort.name} description={`${resort.name}: ${t('home.intro')}`} path={`resort/${resort.id}/`}>
+  <p class="eyebrow">{[resort.area, t('region'), t(`type.${resort.type}`)].filter(Boolean).join(' · ')}</p>
+  <h1>{resort.name}</h1>
+  {s.days.some((d) => d.state === 'unknown') && <p class="notice">{t('resort.unknownHelp')}</p>}
+
+  <h2>{t('resort.forecast')}</h2>
+  {/* The roles keep this a table for screen readers when phones show it as stacked rows. */}
+  <table class="forecast" role="table">
+    <thead role="rowgroup">
+      <tr role="row">
+        {columns.map((c) => <th role="columnheader" scope="col">{c}</th>)}
+      </tr>
+    </thead>
+    <tbody role="rowgroup">
+      {s.days.map((d) => (
+        <tr role="row">
+          <th role="rowheader" scope="row">{weekday(d.date, 'short')} <span>{dayMonth(d.date)}</span></th>
+          <td role="cell" class="cell-rating">
+            <Rating stars={d.stars} lang={lang} />
+            {d.reasons.length > 0 && <span class="why">{d.reasons.map((r) => <span>{reason(r)}</span>)}</span>}
+          </td>
+          {[
+            `${num(Math.round(d.fresh72Cm))} cm`, `${num(d.sunHours)} h`, `${num(d.gustKmh)} km/h`,
+            `${num(Math.round(d.tempC))} °C`, t(`crowd.${d.crowd}` as Key),
+          ].map((text, i) => <td role="cell" data-label={columns[i + 2]}>{text}</td>)}
+        </tr>
+      ))}
+    </tbody>
+  </table>
+
+  <h2>{t('resort.hourly')}</h2>
+  {s.hourly.length === 0 ? <p>{t('resort.hourlyNone')}</p> : <p>{t('resort.hourlyHelp')}</p>}
+  {s.hourly.map((d) => (
+    <div class="hourly">
+      <h3>{weekday(d.date)} {dayMonth(d.date)}</h3>
+      {d.best && (
+        <p class="window">
+          {d.best.allDay ? t('window.allDay') : t('window.best', { from: hour(d.best.from), to: hour(d.best.to) })}{d.best.note
+            && `, ${t(`window.${d.best.note}`, { hour: hour(d.best.noteHour!) })}`}
+        </p>
+      )}
+      <ol class="hours">
+        {d.hours.map((h) => {
+          const b = d.best && !d.best.allDay ? d.best : null;
+          const detail = t('resort.hourDetail', { hour: hour(h.hour), n: h.stars, sun: h.sunMin, gust: h.gustKmh, temp: h.tempC });
+          return (
+            <li class:list={{ in: b && h.hour >= b.from && h.hour < b.to, first: b && h.hour === b.from, last: b && h.hour === b.to - 1 }} title={detail} tabindex="0">
+              <span class="visually-hidden">{detail}</span>
+              <span class="block" data-level={level(h.stars)} aria-hidden="true">{num(h.stars)}</span>
+              <span class="hour-label" aria-hidden="true">{String(h.hour).padStart(2, '0')}</span>
+              <span class="tip" aria-hidden="true">{detail}</span>
+            </li>
+          );
+        })}
+      </ol>
+    </div>
+  ))}
+
+  <div class="columns">
+    <section>
+      <h2>{t('resort.avalanche')}</h2>
+      {s.avalanche ? (
+        <div data-valid-until={s.avalanche.validUntil}>
+          <div data-current>
+            <p class="strong">{t('resort.avalancheLevel', { level: s.avalanche.level, name: t(`avalanche.${s.avalanche.level}` as Key) })}</p>
+            <p>{t('resort.avalancheRegion', { region: s.avalanche.regionName, time: dateTime(s.avalanche.validUntil) })}</p>
+            <p>{t('resort.avalancheOffPiste')}</p>
+          </div>
+          <p data-expired hidden>{t('resort.avalancheExpired')}</p>
+        </div>
+      ) : <p>{t('resort.avalancheNone')}</p>}
+      <p><a href={`https://whiterisk.ch/${lang}/conditions`}>{t('resort.avalancheLink')}</a></p>
+    </section>
+
+    <section>
+      <h2>{t('resort.lifts')}</h2>
+      {s.lifts ? (
+        <>
+          <p class="strong">{t('resort.liftsOpen', { open: s.lifts.open, total: s.lifts.total })}</p>
+          <p>{t('resort.liftsChecked', { time: dateTime(s.lifts.checkedAt) })}</p>
+        </>
+      ) : <p>{t('resort.liftsNone')}</p>}
+      {depth !== null && <p>{pair(t('stat.depth'), `${num(depth)} cm`)}</p>}
+    </section>
+
+    <section>
+      <h2>{t('resort.webcams')}</h2>
+      <ul class="plain">
+        {resort.webcams.map((url) => <li><a href={url}>{t('resort.webcamLink')}</a> <span class="host">{host(url)}</span></li>)}
+      </ul>
+    </section>
+
+    <section>
+      <h2>{t('resort.facts')}</h2>
+      <dl class="facts">
+        <div><dt>{t('resort.elevation')}</dt><dd>{num(resort.base.elevation)}–{num(resort.top.elevation)} m</dd></div>
+        <div><dt>{t('resort.villages')}</dt><dd>{resort.villages.join(', ')}</dd></div>
+        <div><dt>{t('resort.station')}</dt><dd>{resort.trainStation}</dd></div>
+      </dl>
+      <p><a href={resort.website}>{t('resort.website')}</a> <span class="host">{host(resort.website)}</span></p>
+    </section>
+  </div>
+</Layout>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-valid-until]').forEach((el) => {
+    if (Date.parse(el.dataset.validUntil!) > Date.now()) return;
+    el.querySelector<HTMLElement>('[data-current]')!.hidden = true;
+    el.querySelector<HTMLElement>('[data-expired]')!.hidden = false;
+  });
+</script>

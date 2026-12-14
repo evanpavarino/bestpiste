@@ -1,0 +1,109 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Rating from '../../components/Rating.astro';
+import Stats from '../../components/Stats.astro';
+import { href, langPaths, useLang, type Key, type Lang } from '../../i18n';
+import { dates, resorts, scoresFor } from '../../lib/data.ts';
+
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const { t, num, pair, weekday, dayMonth } = useLang(lang);
+---
+
+<Layout lang={lang} title={t('compare.title')} description={t('compare.intro')} path="compare/">
+  <h1>{t('compare.title')}</h1>
+  <p class="lead">{t('compare.intro')}</p>
+  <noscript><p class="notice">{t('compare.noscript')}</p></noscript>
+
+  <fieldset class="picker">
+    <legend>{t('compare.pick')}</legend>
+    <div class="choices">
+      {resorts.map((r) => <label><input type="checkbox" value={r.id} /><span>{r.name}</span></label>)}
+    </div>
+    <p class="picker-status">
+      <span id="count" aria-live="polite" data-text={t('compare.count', { n: '#' })}>{t('compare.count', { n: 0 })}</span>
+      <button type="button" id="clear">{t('compare.clear')}</button>
+    </p>
+  </fieldset>
+  <p id="min">{t('compare.min')}</p>
+
+  <div id="result" hidden>
+    {/* Computer: a table. Every resort is already on the page; the script shows the picked ones. */}
+    <div class="compare-table">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">{t('resort.day')}</th>
+            {resorts.map((r) => <th scope="col" data-resort={r.id}><a href={href(lang, `resort/${r.id}/`)}>{r.name}</a></th>)}
+          </tr>
+        </thead>
+        <tbody>
+          {dates.map((date, i) => (
+            <tr>
+              <th scope="row">{weekday(date, 'short')} <span>{dayMonth(date)}</span></th>
+              {resorts.map((r) => {
+                const d = scoresFor(r.id).days[i]!;
+                return <td data-resort={r.id}><Rating stars={d.stars} lang={lang} />{d.state === 'unknown' && <p class="flag">{t('unknown')}</p>}<Stats day={d} lang={lang} /></td>;
+              })}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    {/* Phone: one card per resort, swipe sideways. */}
+    <div class="compare-cards" tabindex="0" role="region" aria-label={t('compare.title')}>
+      {resorts.map((r) => (
+        <article data-resort={r.id}>
+          <h2><a href={href(lang, `resort/${r.id}/`)}>{r.name}</a></h2>
+          <ul>
+            {scoresFor(r.id).days.map((d) => (
+              <li>
+                <div class="card-day"><strong>{weekday(d.date, 'short')} {dayMonth(d.date)}</strong><Rating stars={d.stars} lang={lang} /></div>
+                {d.state === 'unknown' && <p class="flag">{t('unknown')}</p>}
+                <p>
+                  {pair(t('stat.snow'), `${num(Math.round(d.fresh72Cm))} cm`)}<br />
+                  {pair(t('stat.sun'), `${num(d.sunHours)} h`)}<br />
+                  {pair(t('stat.wind'), `${num(d.gustKmh)} km/h`)}<br />
+                  {pair(t('stat.crowd'), t(`crowd.${d.crowd}` as Key))}
+                </p>
+              </li>
+            ))}
+          </ul>
+        </article>
+      ))}
+    </div>
+  </div>
+</Layout>
+
+<script>
+  const KEY = 'compare';
+  const MAX = 4;
+  const boxes = [...document.querySelectorAll<HTMLInputElement>('.picker input')];
+  const count = document.getElementById('count')!;
+  const cells = document.querySelectorAll<HTMLElement>('[data-resort]');
+
+  function update() {
+    const picked = boxes.filter((b) => b.checked).map((b) => b.value);
+    boxes.forEach((b) => (b.disabled = !b.checked && picked.length >= MAX));
+    count.textContent = count.dataset.text!.replace('#', String(picked.length));
+    document.getElementById('clear')!.hidden = picked.length === 0;
+    document.getElementById('min')!.hidden = picked.length >= 2;
+    document.getElementById('result')!.hidden = picked.length < 2;
+    cells.forEach((c) => (c.hidden = !picked.includes(c.dataset.resort!)));
+    try { localStorage.setItem(KEY, JSON.stringify(picked)); } catch { /* private mode */ }
+  }
+
+  let saved: unknown = [];
+  try { saved = JSON.parse(localStorage.getItem(KEY) ?? '[]'); } catch { /* ignore a broken value */ }
+  const start = Array.isArray(saved) ? saved.slice(0, MAX) : [];
+  boxes.forEach((b) => {
+    b.checked = start.includes(b.value);
+    b.addEventListener('change', update);
+  });
+  document.getElementById('clear')!.addEventListener('click', () => {
+    boxes.forEach((b) => (b.checked = false));
+    update();
+    boxes[0]!.focus();
+  });
+  update();
+</script>
