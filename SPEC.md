@@ -263,6 +263,7 @@ After step 9, use the site yourself for two weekends and compare its stars with 
 
 These come after version 1 works and people use it.
 
+- Filters on the home page, all in one place: day ticket price, season pass (Magic Pass, Snowpass Valais) and others. The data is already collected.
 - A "How busy was it?" button to collect real crowd reports and calibrate the estimate.
 - More regions: Bernese Oberland and Graubünden next, then Austria and France.
 - Powder alerts by email or push notification for favourite resorts.

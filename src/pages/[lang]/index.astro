@@ -41,7 +41,7 @@ const label = (date: string, i: number) => (i === 0 ? t('day.today') : i === 1 ?
               <Rating stars={day.stars} lang={lang} big />
               <h3><a href={link(resort.id)}>{resort.name}</a></h3>
               <ul class="reasons">{day.reasons.map((x) => <li>{reason(x)}</li>)}</ul>
-              <Stats day={day} lang={lang} />
+              <Stats day={day} lang={lang} ticket={resort.dayTicket} />
             </li>
           ))}
         </ol>
@@ -72,7 +72,7 @@ const label = (date: string, i: number) => (i === 0 ? t('day.today') : i === 1 ?
                 {day.state === 'unknown' && <p class="flag">{t('unknown')}</p>}
                 <ul class="reasons">{day.reasons.map((x) => <li>{reason(x)}</li>)}</ul>
               </div>
-              <Stats day={day} lang={lang} />
+              <Stats day={day} lang={lang} ticket={resort.dayTicket} />
             </li>
           ))}
         </ol>

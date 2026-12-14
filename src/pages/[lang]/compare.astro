@@ -8,7 +8,7 @@ import { dates, resorts, scoresFor } from '../../lib/data.ts';
 
 export const getStaticPaths = langPaths;
 const lang = Astro.params.lang as Lang;
-const { t, num, pair, weekday, dayMonth } = useLang(lang);
+const { t, num, chf, pair, weekday, dayMonth } = useLang(lang);
 ---
 
 <Layout lang={lang} title={t('compare.title')} description={t('compare.intro')} path="compare/">
@@ -35,7 +35,7 @@ const { t, num, pair, weekday, dayMonth } = useLang(lang);
         <thead>
           <tr>
             <th scope="col">{t('resort.day')}</th>
-            {resorts.map((r) => <th scope="col" data-resort={r.id}><a href={href(lang, `resort/${r.id}/`)}>{r.name}</a></th>)}
+            {resorts.map((r) => <th scope="col" data-resort={r.id}><a href={href(lang, `resort/${r.id}/`)}>{r.name}</a><span class="ticket">{t('price.label')}<br /><strong>{chf(r.dayTicket!)}</strong></span></th>)}
           </tr>
         </thead>
         <tbody>
@@ -56,6 +56,7 @@ const { t, num, pair, weekday, dayMonth } = useLang(lang);
       {resorts.map((r) => (
         <article data-resort={r.id}>
           <h2><a href={href(lang, `resort/${r.id}/`)}>{r.name}</a></h2>
+          <p class="ticket">{pair(t('price.label'), chf(r.dayTicket!))}</p>
           <ul>
             {scoresFor(r.id).days.map((d) => (
               <li>

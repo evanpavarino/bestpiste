@@ -34,7 +34,34 @@
     "liftRadarIds": [
       "zermatt"
     ],
-    "avalancheRegion": "CH-4222"
+    "avalancheRegion": "CH-4222",
+    "passes": [
+      "snowpass"
+    ],
+    "snowpassNote": "limited",
+    "parking": {
+      "carFree": true,
+      "checked": "2026-12-14",
+      "lots": [
+        {
+          "name": "Matterhorn Terminal, Täsch",
+          "spaces": 2100,
+          "chf8h": 15,
+          "access": "train",
+          "overnight": true,
+          "official": true,
+          "url": "https://www.matterhorngotthardbahn.ch/en/stories/parking-matterhorn-terminal-taesch"
+        }
+      ]
+    },
+    "dayTicket": {
+      "min": 89,
+      "max": null,
+      "note": null,
+      "official": true,
+      "checked": "2026-12-14",
+      "url": "https://www.matterhornparadise.ch/en/information/tickets-prices/ski-passes"
+    }
   },
   {
     "id": "saas-fee",
@@ -71,7 +98,35 @@
     "liftRadarIds": [
       "saas-fee"
     ],
-    "avalancheRegion": "CH-4223"
+    "avalancheRegion": "CH-4223",
+    "passes": [
+      "magic",
+      "snowpass"
+    ],
+    "snowpassNote": null,
+    "parking": {
+      "carFree": true,
+      "checked": "2026-12-14",
+      "lots": [
+        {
+          "name": "Parkhaus Saas-Fee",
+          "spaces": null,
+          "chf8h": 14,
+          "access": "village",
+          "overnight": true,
+          "official": true,
+          "url": "https://www.saas-fee.ch/en/arrival/car-park-saas-fee"
+        }
+      ]
+    },
+    "dayTicket": {
+      "min": 86,
+      "max": 86,
+      "note": null,
+      "official": true,
+      "checked": "2026-12-14",
+      "url": "https://www.saas-fee.ch/en/winter-in-the-saas-valley/ski-pass-prices/saas-fee"
+    }
   },
   {
     "id": "saas-grund",
@@ -146,7 +201,34 @@
     "liftRadarIds": [
       "verbier"
     ],
-    "avalancheRegion": "CH-4115"
+    "avalancheRegion": "CH-4115",
+    "passes": [
+      "snowpass"
+    ],
+    "snowpassNote": "limited",
+    "parking": {
+      "carFree": false,
+      "checked": "2026-12-14",
+      "lots": [
+        {
+          "name": "Curala P1–P3, Le Châble",
+          "spaces": 625,
+          "chf8h": 0,
+          "access": "lift",
+          "overnight": false,
+          "official": true,
+          "url": "https://www.verbier.ch/en/practice/shop-stores-and-boutique/curala-parking-le-chable-en-2793482/"
+        }
+      ]
+    },
+    "dayTicket": {
+      "min": 86,
+      "max": 86,
+      "note": "fourValleys",
+      "official": true,
+      "checked": "2026-12-14",
+      "url": "https://verbier4vallees.ch/en/useful-information/prices-winter"
+    }
   },
   {
     "id": "nendaz-veysonnaz-thyon",
@@ -189,7 +271,52 @@
       "veysonnaz",
       "thyon"
     ],
-    "avalancheRegion": "CH-4115"
+    "avalancheRegion": "CH-4115",
+    "passes": [
+      "snowpass"
+    ],
+    "snowpassNote": "limited",
+    "parking": {
+      "carFree": false,
+      "checked": "2026-12-14",
+      "lots": [
+        {
+          "name": "Siviez",
+          "spaces": 600,
+          "chf8h": 5,
+          "access": "lift",
+          "overnight": true,
+          "official": true,
+          "url": "https://www.nendaz.ch/en/P75924/car-park-in-siviez"
+        },
+        {
+          "name": "Piste de l'Ours, Veysonnaz",
+          "spaces": 200,
+          "chf8h": 0,
+          "access": "lift",
+          "overnight": false,
+          "official": true,
+          "url": "https://www.veysonnaz.ch/en/P75350/the-ours-car-park"
+        },
+        {
+          "name": "Tracouet, Nendaz",
+          "spaces": 55,
+          "chf8h": 10,
+          "access": "lift",
+          "overnight": false,
+          "official": true,
+          "url": "https://www.nendaz.ch/en/P89213/car-park-at-the-gondola-departure-station"
+        }
+      ]
+    },
+    "dayTicket": {
+      "min": 62,
+      "max": 82,
+      "note": "fourValleys",
+      "official": true,
+      "checked": "2026-12-14",
+      "url": "https://shop.nendazveysonnaz.ch/en/tarifs-hiver"
+    }
   },
   {
     "id": "crans-montana",
@@ -227,7 +354,43 @@
     "liftRadarIds": [
       "crans-montana"
     ],
-    "avalancheRegion": "CH-4121"
+    "avalancheRegion": "CH-4121",
+    "passes": [
+      "snowpass"
+    ],
+    "snowpassNote": null,
+    "parking": {
+      "carFree": false,
+      "checked": "2026-12-14",
+      "lots": [
+        {
+          "name": "Cry d'Er, Crans",
+          "spaces": 390,
+          "chf8h": 32,
+          "access": "lift",
+          "overnight": false,
+          "official": false,
+          "url": "https://www.parking.ch/en/parkings/crans-montana/parking-talstation-crans-cry-d-er"
+        },
+        {
+          "name": "Violettes, Barzettes",
+          "spaces": 414,
+          "chf8h": 20,
+          "access": "lift",
+          "overnight": true,
+          "official": false,
+          "url": "https://www.parking.ch/en/parkings/crans-montana/parking-violettes"
+        }
+      ]
+    },
+    "dayTicket": {
+      "min": 79,
+      "max": 94,
+      "note": null,
+      "official": false,
+      "checked": "2026-12-14",
+      "url": "https://shop.mycma.ch/en/"
+    }
   },
   {
     "id": "aletsch-arena",
@@ -266,7 +429,52 @@
     "liftRadarIds": [
       "aletsch-arena"
     ],
-    "avalancheRegion": "CH-4214"
+    "avalancheRegion": "CH-4214",
+    "passes": [
+      "snowpass"
+    ],
+    "snowpassNote": null,
+    "parking": {
+      "carFree": true,
+      "checked": "2026-12-14",
+      "lots": [
+        {
+          "name": "Fiesch",
+          "spaces": 450,
+          "chf8h": 8,
+          "access": "lift",
+          "overnight": true,
+          "official": true,
+          "url": "https://www.aletscharena.ch/en/about-the-region/poi/parking-cable-cars-fiesch-eggishorn"
+        },
+        {
+          "name": "Bettmeralp Talstation, Betten",
+          "spaces": 1568,
+          "chf8h": 10,
+          "access": "lift",
+          "overnight": true,
+          "official": true,
+          "url": "https://www.aletscharena.ch/en/about-the-region/poi/car-park-bettmeralp-valley-station"
+        },
+        {
+          "name": "Mörel",
+          "spaces": 440,
+          "chf8h": 10,
+          "access": "lift",
+          "overnight": true,
+          "official": true,
+          "url": "https://www.aletscharena.ch/en/about-the-region/poi/car-park-moerel-riederalp-ag"
+        }
+      ]
+    },
+    "dayTicket": {
+      "min": 53,
+      "max": 84,
+      "note": "noValleyLift",
+      "official": true,
+      "checked": "2026-12-14",
+      "url": "https://www.aletscharena.ch/en/planning-booking/offers-experiences/ski-pass"
+    }
   },
   {
     "id": "grimentz-zinal",
@@ -304,7 +512,35 @@
     "liftRadarIds": [
       "grimentz-zinal"
     ],
-    "avalancheRegion": "CH-4124"
+    "avalancheRegion": "CH-4124",
+    "passes": [
+      "magic",
+      "snowpass"
+    ],
+    "snowpassNote": null,
+    "parking": {
+      "carFree": false,
+      "checked": "2026-12-14",
+      "lots": [
+        {
+          "name": "Grimentz, Zinal",
+          "spaces": null,
+          "chf8h": 10,
+          "access": null,
+          "overnight": true,
+          "official": true,
+          "url": "https://www.valdanniviers.ch/en/Z15461/parkings-publics"
+        }
+      ]
+    },
+    "dayTicket": {
+      "min": 75,
+      "max": 75,
+      "note": null,
+      "official": true,
+      "checked": "2026-12-14",
+      "url": "https://www.valdanniviers.ch/en/Z33617/ski-rates-grimentz-zinal"
+    }
   },
   {
     "id": "saint-luc-chandolin",
@@ -342,7 +578,35 @@
     "liftRadarIds": [
       "st-luc-chandolin"
     ],
-    "avalancheRegion": "CH-4124"
+    "avalancheRegion": "CH-4124",
+    "passes": [
+      "magic",
+      "snowpass"
+    ],
+    "snowpassNote": null,
+    "parking": {
+      "carFree": false,
+      "checked": "2026-12-14",
+      "lots": [
+        {
+          "name": "Saint-Luc, Chandolin",
+          "spaces": null,
+          "chf8h": 10,
+          "access": null,
+          "overnight": true,
+          "official": true,
+          "url": "https://www.valdanniviers.ch/en/Z15461/parkings-publics"
+        }
+      ]
+    },
+    "dayTicket": {
+      "min": 68,
+      "max": 68,
+      "note": null,
+      "official": true,
+      "checked": "2026-12-14",
+      "url": "https://www.valdanniviers.ch/en/Z15395/st-luc-chandolin-passes"
+    }
   },
   {
     "id": "anzere",
@@ -416,7 +680,35 @@
     "liftRadarIds": [
       "leukerbad-torrent"
     ],
-    "avalancheRegion": "CH-4211"
+    "avalancheRegion": "CH-4211",
+    "passes": [
+      "magic",
+      "snowpass"
+    ],
+    "snowpassNote": "exchange",
+    "parking": {
+      "carFree": false,
+      "checked": "2026-12-14",
+      "lots": [
+        {
+          "name": "Torrentbahn",
+          "spaces": 28,
+          "chf8h": null,
+          "access": "lift",
+          "overnight": true,
+          "official": false,
+          "url": "https://www.parking.ch/en/parkings/leukerbad/parking-talstation-torrentbahn-leukerbad"
+        }
+      ]
+    },
+    "dayTicket": {
+      "min": 68,
+      "max": null,
+      "note": null,
+      "official": false,
+      "checked": "2026-12-14",
+      "url": "https://leukerbad.ch/en/skiing"
+    }
   },
   {
     "id": "belalp",
@@ -564,7 +856,43 @@
     "liftRadarIds": [
       "champery"
     ],
-    "avalancheRegion": "CH-1312"
+    "avalancheRegion": "CH-1312",
+    "passes": [
+      "snowpass"
+    ],
+    "snowpassNote": null,
+    "parking": {
+      "carFree": false,
+      "checked": "2026-12-14",
+      "lots": [
+        {
+          "name": "Téléphérique de Champéry",
+          "spaces": 250,
+          "chf8h": 5,
+          "access": "lift",
+          "overnight": false,
+          "official": true,
+          "url": "https://www.regiondentsdumidi.ch/en/551655-car-park-champery-cable-car-5645/"
+        },
+        {
+          "name": "Grand Paradis",
+          "spaces": 820,
+          "chf8h": 0,
+          "access": "shuttle",
+          "overnight": false,
+          "official": true,
+          "url": "https://www.regiondentsdumidi.ch/en/551660-car-park-champery-grand-paradis-5654/"
+        }
+      ]
+    },
+    "dayTicket": {
+      "min": 75,
+      "max": 75,
+      "note": null,
+      "official": true,
+      "checked": "2026-12-14",
+      "url": "https://skipass-pds-ch.ch/en/pricing"
+    }
   },
   {
     "id": "morgins",
@@ -785,7 +1113,34 @@
     "liftRadarIds": [
       "villars"
     ],
-    "avalancheRegion": "CH-1114"
+    "avalancheRegion": "CH-1114",
+    "passes": [
+      "magic"
+    ],
+    "snowpassNote": null,
+    "parking": {
+      "carFree": false,
+      "checked": "2026-12-14",
+      "lots": [
+        {
+          "name": "Roc d'Orsay",
+          "spaces": 130,
+          "chf8h": null,
+          "access": "lift",
+          "overnight": true,
+          "official": false,
+          "url": "https://map.magicpass.ch/fr/mobilites/parking-station-inferieure-roc-dorsay-villars-gryon"
+        }
+      ]
+    },
+    "dayTicket": {
+      "min": 75,
+      "max": 75,
+      "note": null,
+      "official": true,
+      "checked": "2026-12-14",
+      "url": "https://www.tvgd.ch/en-US/pricing-ski/"
+    }
   },
   {
     "id": "les-diablerets",
@@ -822,6 +1177,33 @@
     "liftRadarIds": [
       "les-diablerets"
     ],
-    "avalancheRegion": "CH-1114"
+    "avalancheRegion": "CH-1114",
+    "passes": [
+      "magic"
+    ],
+    "snowpassNote": null,
+    "parking": {
+      "carFree": false,
+      "checked": "2026-12-14",
+      "lots": [
+        {
+          "name": "Ski les Diablerets",
+          "spaces": 135,
+          "chf8h": null,
+          "access": null,
+          "overnight": true,
+          "official": false,
+          "url": "https://www.parking.ch/en/parkings/les-diablerets/parking-ski-les-diablerets"
+        }
+      ]
+    },
+    "dayTicket": {
+      "min": 75,
+      "max": 75,
+      "note": null,
+      "official": true,
+      "checked": "2026-12-14",
+      "url": "https://www.tvgd.ch/en-US/pricing-ski/"
+    }
   }
 ]

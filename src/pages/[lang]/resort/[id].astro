@@ -1,6 +1,7 @@
 ---
 import Layout from '../../../layouts/Layout.astro';
 import Rating from '../../../components/Rating.astro';
+import Plan from '../../../components/Plan.astro';
 import Weather from '../../../components/Weather.astro';
 import { LANGS, useLang, type Key, type Lang } from '../../../i18n';
 import { level, resorts, scoresFor } from '../../../lib/data.ts';
@@ -76,6 +77,8 @@ const host = (url: string) => new URL(url).host.replace(/^www\./, '');
       </ol>
     </div>
   ))}
+
+  <Plan resort={resort} lang={lang} />
 
   <div class="columns">
     <section>

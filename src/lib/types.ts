@@ -18,6 +18,47 @@ export interface Resort {
   webcams: string[];
   liftRadarIds: string[];
   avalancheRegion: string;
+  /** Needed for every active resort. Check once a season. */
+  passes?: PassId[];
+  /** limited: the cheaper Snowpass allows 4 visits a season. exchange: swap it for a day ticket at the ticket office. */
+  snowpassNote?: 'limited' | 'exchange' | null;
+  parking?: Parking;
+  dayTicket?: DayTicket;
+}
+
+/** Adult day ticket in the main winter season, in CHF. Check once a season. */
+export interface DayTicket {
+  /** Lowest price, usually online and booked early. */
+  min: number;
+  /** Highest price, usually at the ticket office. Same as min = fixed price, null = not published. */
+  max: number | null;
+  note: 'fourValleys' | 'noValleyLift' | null;
+  /** false = we could not check it on the resort's own website. */
+  official: boolean;
+  /** YYYY-MM-DD */
+  checked: string;
+  url: string;
+}
+
+
+export type PassId = 'magic' | 'snowpass';
+export interface Parking {
+  /** The village is car-free: leave the car at one of these car parks. */
+  carFree: boolean;
+  /** Date of the last check, YYYY-MM-DD. */
+  checked: string;
+  lots: CarPark[];
+}
+export interface CarPark {
+  name: string;
+  spaces: number | null;
+  /** Winter price in CHF for a ski day of about 8 hours. 0 = free, null = not known. */
+  chf8h: number | null;
+  access: 'lift' | 'train' | 'shuttle' | 'village' | null;
+  overnight: boolean;
+  /** false = the details come from a parking directory, not from the resort. */
+  official: boolean;
+  url: string;
 }
 
 export type Part = 'snow' | 'sun' | 'wind' | 'temp' | 'crowd';

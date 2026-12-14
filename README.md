@@ -15,5 +15,7 @@ Where to change things:
 - Site name: `src/config/site.ts`
 - Weights and limits: `src/config/scoring.ts`
 - Resorts: `src/data/resorts.json` (set `active` to `true` or `false` to show or hide one)
+- Day ticket prices and parking (once per season): `dayTicket` and `parking` in `src/data/resorts.json`
+- Season passes (once per season): prices in `src/config/passes.ts`, which resorts they cover in `passes` in `src/data/resorts.json`
 - School holidays (once per season): `src/data/holidays.json`
 - Texts: `src/i18n/`

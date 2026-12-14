@@ -1,14 +1,15 @@
 ---
 import { useLang, type Key, type Lang } from '../i18n';
 import Weather from './Weather.astro';
-import type { DayScore } from '../lib/types.ts';
-interface Props { day: DayScore; lang: Lang }
-const { day, lang } = Astro.props;
-const { t, num } = useLang(lang);
+import type { DayScore, DayTicket } from '../lib/types.ts';
+interface Props { day: DayScore; lang: Lang; ticket?: DayTicket }
+const { day, lang, ticket } = Astro.props;
+const { t, num, chf } = useLang(lang);
 ---
 <dl class="stats">
   <div><dt>{t('stat.weather')}</dt><dd><Weather kind={day.weather} lang={lang} /></dd></div>
   <div><dt>{t('stat.snow')}</dt><dd>{num(Math.round(day.fresh72Cm))} cm</dd></div>
   <div><dt>{t('stat.wind')}</dt><dd>{num(day.gustKmh)} km/h</dd></div>
   <div><dt>{t('stat.crowd')}</dt><dd>{t(`crowd.${day.crowd}` as Key)}</dd></div>
+  {ticket && <div><dt>{t('price.label')}</dt><dd>{chf(ticket)}</dd></div>}
 </dl>
