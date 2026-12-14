@@ -8,6 +8,8 @@ const { resort, lang } = Astro.props;
 const { t, num, chf, fullDate } = useLang(lang);
 const parking = resort.parking!;
 const ticket = resort.dayTicket!;
+// Only passes that are valid here.
+const passes = PASSES.filter((p) => resort.passes!.includes(p.id));
 // Parking is still being improved: it shows on your own computer (npm run dev), not on the live site.
 const showParking = import.meta.env.DEV;
 /** How many day tickets cost as much as the pass: "13", or "12–16" when the ticket price varies. */
@@ -34,28 +36,25 @@ const price = (lot: CarPark) =>
     <p><a href={ticket.url}>{t('price.link')}</a></p>
     <p class="detail">{t('parking.checked', { date: fullDate(ticket.checked) })}</p>
   </section>
-  <section>
+  {passes.length > 0 && <section>
     <h3>{t('pass.title')}</h3>
     <ul class="lots">
-      {PASSES.map((p) => {
-        const valid = resort.passes!.includes(p.id);
+      {passes.map((p) => {
         const note = p.id === 'snowpass' ? resort.snowpassNote : null;
         return (
           <li>
             <p><a href={p.url}>{p.name}</a></p>
-            <p>{valid ? t('pass.yes', { chf: num(p.chf) }) : t('pass.no')}</p>
-            {valid && (
-              <p class="detail">
-                {note === 'limited' ? t('pass.limited', { chf: num(SNOWPASS_UNLIMITED_CHF) }) : t('pass.payoff', { n: payoff(p.chf) })}
-                {note === 'exchange' && ` ${t('pass.exchange')}`}
-              </p>
-            )}
+            <p>{t('pass.yes', { chf: num(p.chf) })}</p>
+            <p class="detail">
+              {note === 'limited' ? t('pass.limited', { chf: num(SNOWPASS_UNLIMITED_CHF) }) : t('pass.payoff', { n: payoff(p.chf) })}
+              {note === 'exchange' && ` ${t('pass.exchange')}`}
+            </p>
           </li>
         );
       })}
     </ul>
     <p class="detail">{t('pass.check')}</p>
-  </section>
+  </section>}
   {showParking && <section>
     <h3>{t('parking.title')}</h3>
     {parking.carFree && <p>{t('parking.carFree')}</p>}
